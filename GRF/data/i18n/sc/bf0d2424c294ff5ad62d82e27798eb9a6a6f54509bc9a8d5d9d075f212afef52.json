@@ -6,7 +6,7 @@
     },
     "waQyDg": {
         "en-US": "<Mega Booster Call>",
-        "pt-BR": "<Apoio da Mega Evolução>",
+        "pt-BR": "[Evento de Apoio]",
         "es-ES": "<Apoyo a la Mega Evolución>"
     },
     "wqQyDg": {
@@ -16,12 +16,12 @@
     },
     "w6QyDg": {
         "en-US": "[Lime Evenor]\nThe Booster Bell you are currently using is of Normal grade. If you wish, you can ^4D4DFFexchange 150x Nyangvine to switch to the Premium Grade^000000.",
-        "pt-BR": "[Lenore]\nO Sino de Apoio que você está usando atualmente é da categoria Normal. Se desejar, é possível ^4D4DFFusar 150x MiauMiau para trocar para a categoria Premium^000000.",
+        "pt-BR": "[Lenore]\nO Sino de Apoio que você está usando é o comum. Se desejar, pode ^4D4DFFtrocar para o Sino Premium usar ao custo de 150x MiauMiau^000000.",
         "es-ES": "[Lime Evenor]\nLa Campana de Apoyo que estás usando actualmente es de categoría Normal. Si lo deseas, puedes ^4D4DFFusar 150 Miaufrutos para cambiar a la categoría Premium^000000."
     },
     "xKQyDg": {
         "en-US": "[Lime Evenor]\nUpgrading to Premium grants more benefits, such as rewards for completing episodes and additional items at the shop.\nIf you would like to upgrade, please request a Booster Bell Upgrade.",
-        "pt-BR": "[Lenore]\nSe você fizer a melhoria para Premium, terá mais benefícios, como recompensas por conclusão de episódios e itens adicionais na loja.\nSe desejar fazer a melhoria, por favor solicite o Melhoria do Sino de Apoio.",
+        "pt-BR": "[Lenore]\nSe você fizer a melhoria para Premium, terá mais benefícios, como recompensas por conclusão de episódios e itens adicionais na loja de trocas.\nSe desejar fazer a melhoria, por favor selecione a opção correspondente.",
         "es-ES": "[Lime Evenor]\nSi actualizas a Premium, tendrás más beneficios, como recompensas por completar episodios e objetos adicionales en la tienda.\nSi deseas actualizar, por favor solicita la Actualización de la Campana de Apoyo."
     },
     "xaQyDg": {
@@ -31,12 +31,12 @@
     },
     "xqQyDg": {
         "en-US": "[Lime Evenor]\nYou have completed the Episode 17.1 main quest, haven't you?\nAs a reward for clearing the episode, I will give you EXP and an Illusion Equipment Exchange Ticket.",
-        "pt-BR": "[Lenore]\nVocê completou a missão principal do Episódio 17.1, não foi?\nComo recompensa pela conclusão do episódio, vou lhe dar pontos de experiência e um Cupom de Troca de Equipamento Ilusión.",
+        "pt-BR": "[Lenore]\nVocê completou a missão principal do Episódio 17.1, não foi?\nComo recompensa pela conclusão do episódio, vou lhe dar pontos de experiência e 5x Ticket de Ilusión.",
         "es-ES": "[Lime Evenor]\nHas completado la misión principal del Episodio 17.1, ¿verdad?\nComo recompensa por completar el episodio, te daré EXP y un Cupón de Intercambio de Equipo Ilusión."
     },
     "x6QyDg": {
         "en-US": "[Lime Evenor]\nI will give you the Premium commemorative reward for completing Episode 17.1.",
-        "pt-BR": "[Lenore]\nVou lhe dar a recompensa comemorativa Premium pela conclusão do Episódio 17.1.",
+        "pt-BR": "[Lenore]\n^4D4DFFComo você está usando o Sino Premium,^000000 vou lhe dar uma recompensa adicional pela conclusão do Episódio 17.1.",
         "es-ES": "[Lime Evenor]\nTe daré la recompensa Premium conmemorativa por completar el Episodio 17.1."
     },
     "yKQyDg": {
@@ -46,7 +46,7 @@
     },
     "yaQyDg": {
         "en-US": "[Lime Evenor]\nI will give you the Premium commemorative reward for completing Episode 17.2.",
-        "pt-BR": "[Lenore]\nVou lhe dar a recompensa comemorativa Premium pela conclusão do Episódio 17.2.",
+        "pt-BR": "[Lenore]\n^4D4DFFComo você está usando o Sino Premium,^000000 vou lhe dar uma recompensa adicional pela conclusão do Episódio 17.2.",
         "es-ES": "[Lime Evenor]\nTe daré la recompensa Premium conmemorativa por completar el Episodio 17.2."
     },
     "yqQyDg": {
@@ -56,7 +56,7 @@
     },
     "y6QyDg": {
         "en-US": "[Lime Evenor]\nI will give you the Premium commemorative reward for completing Episode 18.",
-        "pt-BR": "[Lenore]\nVou lhe dar a recompensa comemorativa Premium pela conclusão do Episódio 18.",
+        "pt-BR": "[Lenore]\n^4D4DFFComo você está usando o Sino Premium,^000000 vou lhe dar uma recompensa adicional pela conclusão do Episódio 18.",
         "es-ES": "[Lime Evenor]\nTe daré la recompensa Premium conmemorativa por completar el Episodio 18."
     },
     "zKQyDg": {
@@ -66,42 +66,42 @@
     },
     "zaQyDg": {
         "en-US": "[Lime Evenor]\nI will give you the Premium commemorative reward for completing Episode 19.",
-        "pt-BR": "[Lenore]\nVou lhe dar a recompensa comemorativa Premium pela conclusão do Episódio 19.",
+        "pt-BR": "[Lenore]\n^4D4DFFComo você está usando o Sino Premium,^000000 vou lhe dar uma recompensa adicional pela conclusão do Episódio 19.",
         "es-ES": "[Lime Evenor]\nTe daré la recompensa Premium conmemorativa por completar el Episodio 19."
     },
     "zqQyDg": {
         "en-US": "[Lime Evenor]\nCongratulations on reaching Level 230!\nAs a level achievement gift, I will give you a Booster Gift Box.",
-        "pt-BR": "[Lenore]\nParabéns por alcançar o Nível 230!\nComo recompensa pela conquista, vou lhe dar uma Recompensa de Apoio.",
+        "pt-BR": "[Lenore]\nParabéns por alcançar o Nível 230!  \nComo recompensa pela conquista, vou lhe dar uma caixa chamada Recompensa de Apoio.",
         "es-ES": "[Lime Evenor]\n¡Felicidades por alcanzar el Nivel 230~!\nComo regalo por alcanzar el nivel, te daré una Recompensa de Apoyo."
     },
     "z6QyDg": {
         "en-US": "[Lime Evenor]\nI will give you the Premium commemorative reward for reaching the Level 230.",
-        "pt-BR": "[Lenore]\nVou lhe dar a recompensa comemorativa Premium por alcançar o Nível 230.",
+        "pt-BR": "[Lenore]\n^4D4DFFComo você está usando o Sino Premium,^000000 vou lhe dar uma recompensa adicional por alcançar o Nível 230.",
         "es-ES": "[Lime Evenor]\nTe daré la recompensa Premium conmemorativa por alcanzar el Nivel 230."
     },
     "0KQyDg": {
         "en-US": "[Lime Evenor]\nCongratulations on reaching Level 250!\nAs a level achievement gift, I will give you a Booster Gift Box and a Ticket.",
-        "pt-BR": "[Lenore]\nParabéns por alcançar o Nível 250!\nComo recompensa pela conquista, vou lhe dar uma Recompensa de Apoio e um Cupom.",
+        "pt-BR": "[Lenore]\nParabéns por alcançar o Nível 250!\nComo recompensa pela conquista, vou lhe dar uma caixa chamada Recompensa de Apoio.",
         "es-ES": "[Lime Evenor]\n¡Felicidades por alcanzar el Nivel 250~!\nPor tu logro, te daré una Recompensa de Apoyo y un Cupón."
     },
     "0aQyDg": {
         "en-US": "[Lime Evenor]\nI will give you the Premium commemorative reward for reaching the Level 250.",
-        "pt-BR": "[Lenore]\nVou lhe dar a recompensa comemorativa Premium por alcançar o Nível 250.",
+        "pt-BR": "[Lenore]\n^4D4DFFComo você está usando o Sino Premium,^000000 vou lhe dar uma recompensa adicional por alcançar o Nível 250.",
         "es-ES": "[Lime Evenor]\nTe daré la recompensa Premium conmemorativa por alcanzar el Nivel 250."
     },
     "0qQyDg": {
         "en-US": "Booster Shop",
-        "pt-BR": "Loja de Evolução",
+        "pt-BR": "Lojas de Apoio",
         "es-ES": "Tienda de Evolución"
     },
     "06QyDg": {
         "en-US": "Booster Mission",
-        "pt-BR": "Missão de Evolução",
+        "pt-BR": "Missões Especiais",
         "es-ES": "Misión de Evolución"
     },
     "1KQyDg": {
         "en-US": "Booster Enchant",
-        "pt-BR": "Encantamento de Evolução",
+        "pt-BR": "Abrir interface de Encanto",
         "es-ES": "Encantamiento de Evolución"
     },
     "1aQyDg": {
@@ -116,7 +116,7 @@
     },
     "16QyDg": {
         "en-US": "Booster Bell Upgrade",
-        "pt-BR": "Melhoria do Sino de Apoio",
+        "pt-BR": "Aprimorar para Sino Premium",
         "es-ES": "Actualización de la Campana de Apoyo"
     },
     "2KQyDg": {
@@ -126,17 +126,17 @@
     },
     "2aQyDg": {
         "en-US": "Booster Coin Shop",
-        "pt-BR": "Loja de Moedas de Evolução",
+        "pt-BR": "Trocar Moedas de Apoio",
         "es-ES": "Tienda de Monedas de Apoyo"
     },
     "2qQyDg": {
         "en-US": "Exchange Service",
-        "pt-BR": "Serviço de Troca de Moedas",
+        "pt-BR": "Comprar Recursos Selecionáveis",
         "es-ES": "Servicio de Intercambio"
     },
     "26QyDg": {
         "en-US": "Booster Mission Shop",
-        "pt-BR": "Loja de Missões de Evolução",
+        "pt-BR": "Trocar Certificados de Apoio",
         "es-ES": "Tienda de Misiones de Evolución"
     },
     "3KQyDg": {
@@ -146,12 +146,12 @@
     },
     "3aQyDg": {
         "en-US": "[Lime Evenor]\n<ITEM>[Booster Coin]<INFO>1000254</INFO></ITEM> can be obtained in certain quantities from Booster Boxes.\nYou can use Booster Coins to purchase the Equipment Exchange Tickets you need.",
-        "pt-BR": "[Lenore]\n<ITEM>[Moeda de Apoio]<INFO>1000254</INFO></ITEM> podem ser obtidas em certas quantidades nas Caixas Evolutivas.\nVocê pode usar Moeda de Apoio para comprar os Cupons de Troca de Equipamento que desejar.",
+        "pt-BR": "[Lenore]\nAs Caixas Evolutivas fornecem uma quantidade de <ITEM>[Moeda de Apoio]<INFO>1000254</INFO></ITEM>.\nVocê pode usá-las para comprar os materiais listados na loja.",
         "es-ES": "[Lime Evenor]\n<ITEM>[Moneda de Apoyo]<INFO>1000254</INFO></ITEM> se puede obtener en cierta cantidad en las Cajas Evolutivas.\nPuedes usar Monedas de Apoyo para comprar los Cupones de Intercambio de Equipo que necesites."
     },
     "3qQyDg": {
         "en-US": "[Lime Evenor]\nPremium users get access to additional shop items, so please consider upgrading to Premium.\nNow, shall we exchange for what you need?",
-        "pt-BR": "[Lenore]\nUsuários Premium têm acesso a itens adicionais na loja, então considere fazer a melhoria para Premium.\nAgora, vamos prosseguir com as trocas?",
+        "pt-BR": "[Lenore]\n^4D4DFFUsuários do Sino Premium Premium^000000 têm acesso a itens adicionais na loja, então considere fazer a melhoria para Premium.\nAgora, vamos prosseguir com as trocas?",
         "es-ES": "[Lime Evenor]\nLos usuarios Premium tienen acceso a objetos adicionales en la tienda, así que considera actualizar a Premium.\nAhora, ¿intercambiamos por lo que necesitas?"
     },
     "36QyDg": {
@@ -161,17 +161,17 @@
     },
     "4KQyDg": {
         "en-US": "[Lime Evenor]\nYou can exchange the Level Up Tickets you possess for a Coin Pouch.\nIf you have unused Level Up Tickets, how about exchanging them for currency?",
-        "pt-BR": "[Lenore]\nVocê pode trocar os Cupons de Nível que possui por uma Bolsa de Moedas.\nSe você tem Cupons de Nível sem uso, que tal trocá-los por moedas?",
+        "pt-BR": "[Lenore]\nVocê pode trocar os Cupons de Nível que possui por uma Bolsa de Recursos Selecionáveis.\nSe você tem Cupons de Nível sem uso, que tal trocá-los?",
         "es-ES": "[Lime Evenor]\nPuedes intercambiar los Cupones de Nivel que posees por una Bolsa de Monedas.\nSi tienes Cupones de Nivel sin usar, ¿qué tal intercambiarlos por moneda?"
     },
     "4aQyDg": {
         "en-US": "[Lime Evenor]\nThe Exchange Service is available for adventurers who have completed Episode 19.\nPlease hang in there and try to clear Episode 19.",
-        "pt-BR": "[Lenore]\nO Serviço de Troca de Moedas está disponível para aventureiros que concluíram o Episódio 19.\nPor favor, se esforce um pouco mais e tente concluir o Episódio 19.",
+        "pt-BR": "[Lenore]\nEste serviço está disponível para viajantes que concluíram o Episódio 19.\nPor favor, se esforce um pouco mais e tente concluir o Episódio 19.",
         "es-ES": "[Lime Evenor]\nEl Servicio de Intercambio está disponible para aventureros que hayan completado el Episodio 19.\nPor favor, esfuérzate un poco más e intenta completar el Episodio 19."
     },
     "4qQyDg": {
         "en-US": "[Lime Evenor]\n<ITEM>[Booster Mission Ticket]<INFO>1000984</INFO></ITEM> can be obtained through Booster Missions.\nComplete Booster Missions and exchange the collected tickets for items you need.",
-        "pt-BR": "[Lenore]\n<ITEM>[Cupom de Missão de Apoio]<INFO>1000984</INFO></ITEM> pode ser obtido através das Missões de Evolução.\nComplete as Missões de Evolução e troque os cupons adquiridos por itens.",
+        "pt-BR": "[Lenore]\nAo Concluir as missões especiais, você recebe <ITEM>[Certificados de Missão]<INFO>1000984</INFO></ITEM>.\nComplete-as e troque os certificados por itens.",
         "es-ES": "[Lime Evenor]\n<ITEM>[Moneda de Apoyo]<INFO>1000984</INFO></ITEM> se puede obtener a través de las Misiones de Evolución.\nCompleta las Misiones de Evolución e intercambia los cupones reunidos por los objetos que necesites."
     },
     "46QyDg": {
@@ -181,22 +181,22 @@
     },
     "5KQyDg": {
         "en-US": "[Lime Evenor]\nYour inventory doesn't seem to have enough space.\nCould you please organize it by using the Kafra or Zonda storage service?\nWe can proceed with the quest afterwards.",
-        "pt-BR": "[Lenore]\nSeu inventário não parece ter espaço suficiente.\nPoderia organizar usando o serviço de armazém da Kafra ou Zonda?\nProsseguiremos com a missão depois disso.",
+        "pt-BR": "[Lenore]\nSeu inventário não tem espaço suficiente.\nPoderia organizar usando o serviço de armazém da Kafra ou Zonda?\nProsseguiremos com a missão depois disso.",
         "es-ES": "[Lime Evenor]\nTu inventario no parece tener suficiente espacio.\n¿Podrías organizarte usando el servicio de almacén de Kafra o Zonda?\nContinuaremos con la misión después de eso."
     },
     "5aQyDg": {
         "en-US": "[Lime Evenor]\nBy the way, you've received the 'Mission 1 - EDDA Half Moon by Daylight' mission, right?\nIt's a mission where the difficulty varies depending on your level.",
-        "pt-BR": "[Lenore]\nAliás, você recebeu a missão 'Missão 1 - EDDA Meia Lua à Luz do Dia', certo?\nÉ uma missão em que a dificuldade do desafio varia de acordo com o nível.",
+        "pt-BR": "[Lenore]\nAliás, você recebeu a missão 'Quarto Crescente', certo?\nÉ uma missão em que a dificuldade do desafio varia de acordo com o nível.",
         "es-ES": "[Lime Evenor]\nPor cierto, recibiste la misión 'Misión 1 - EDDA Media Luna a la Luz del Día', ¿verdad?\nEs una misión en la que la dificultad que puedes desafiar varía según tu nivel."
     },
     "5qQyDg": {
         "en-US": "[Lime Evenor]\nI will switch it to a mission appropriate for your current level.\nShall we continue discussing the mission then?",
-        "pt-BR": "[Lenore]\nVou trocar para uma missão adequada ao seu nível atual.\nEntão, vamos continuar falando sobre a missão?",
+        "pt-BR": "[Lenore]\nVou trocar para uma missão adequada ao seu nível atual.\nEntão, vamos continuar falando sobre missões?",
         "es-ES": "[Lime Evenor]\nLa cambiaré por una misión adecuada para tu nivel actual.\nEntonces, ¿continuamos hablando sobre la misión?"
     },
     "56QyDg": {
         "en-US": "Mission 1 - EDDA Half Moon by Daylight",
-        "pt-BR": "Missão 1 - EDDA Meia Lua à Luz do Dia",
+        "pt-BR": "[1] Concluir Quarto Crescente",
         "es-ES": "Misión 1 - EDDA Media Luna a la Luz del Día"
     },
     "6KQyDg": {
@@ -206,7 +206,7 @@
     },
     "6aQyDg": {
         "en-US": "^4D4DFFMission 1 - EDDA Half Moon by Daylight - Success!^000000",
-        "pt-BR": "^4D4DFFMissão 1 - EDDA Meia Lua à Luz do Dia - Sucesso!^000000",
+        "pt-BR": "^4D4DFF[1] Concluir Quarto Crescente^000000",
         "es-ES": "^4D4DFFMisión 1 - EDDA Media Luna a la Luz del Día - ¡Éxito!^000000"
     },
     "6qQyDg": {
@@ -216,22 +216,22 @@
     },
     "66QyDg": {
         "en-US": "^CCCCCCMission 1 - EDDA Half Moon by Daylight - In Progress!^000000",
-        "pt-BR": "^CCCCCCMissão 1 - EDDA Meia Lua à Luz do Dia - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[Em curso] Concluir Quarto Crescente^000000",
         "es-ES": "^CCCCCCMisión 1 - EDDA Media Luna a la Luz del Día - ¡En Progreso!^000000"
     },
     "7KQyDg": {
         "en-US": "^CCCCCCMission 1 - EDDA Half Moon by Daylight - Complete!^000000",
-        "pt-BR": "^CCCCCCMissão 1 - EDDA Meia Lua à Luz do Dia - Completa!^000000",
+        "pt-BR": "^CCCCCC[Completa] Concluir Quarto Crescente^000000",
         "es-ES": "^CCCCCCMisión 1 - EDDA Media Luna a la Luz del Día - ¡Completada!^000000"
     },
     "7aQyDg": {
         "en-US": "Mission 2 - Geffen Magic Tournament Instance",
-        "pt-BR": "Missão 2 - Instância \"Torneio de Magia\"",
+        "pt-BR": "[2] Concluir Torneio de Magia",
         "es-ES": "Misión 2 - Instancia \"Torneo de Magia\""
     },
     "7qQyDg": {
         "en-US": "^4D4DFFMission 2 - Geffen Magic Tournament Instance - Success!^000000",
-        "pt-BR": "^4D4DFFMissão 2 - Instância \"Torneio de Magia\" - Sucesso!^000000",
+        "pt-BR": "^4D4DFF[2] Concluir Torneio de Magia^000000",
         "es-ES": "^4D4DFFMisión 2 - Instancia \"Torneo de Magia\" - ¡Éxito!^000000"
     },
     "76QyDg": {
@@ -241,22 +241,22 @@
     },
     "8KQyDg": {
         "en-US": "^CCCCCCMission 2 - Geffen Magic Tournament Instance - In Progress!^000000",
-        "pt-BR": "^CCCCCCMissão 2 - Instância \"Torneio de Magia\" - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[Em curso] Concluir Torneio de Magia^000000",
         "es-ES": "^CCCCCCMisión 2 - Instancia \"Torneo de Magia\" - ¡En Progreso!^000000"
     },
     "8aQyDg": {
         "en-US": "^CCCCCCMission 2 - Geffen Magic Tournament Instance - Complete!^000000",
-        "pt-BR": "^CCCCCCMissão 2 - Instância \"Torneio de Magia\" - Concluída!^000000",
+        "pt-BR": "^CCCCCC[Completa] Concluir Torneio de Magia^000000",
         "es-ES": "^CCCCCCMisión 2 - Instancia \"Torneo de Magia\" - ¡Completada!^000000"
     },
     "8qQyDg": {
         "en-US": "Mission 3 - Sara's Memory Instance",
-        "pt-BR": "Missão 3 - Instância \"Memórias de Sarah\"",
+        "pt-BR": "[3] Concluir Memórias de Sarah",
         "es-ES": "Misión 3 - Instancia \"Recuerdos de Sarah\""
     },
     "86QyDg": {
         "en-US": "^4D4DFFMission 3 - Sara's Memory Instance - Success!^000000",
-        "pt-BR": "^4D4DFFMissão 3 - Instância \"Memórias de Sarah\" - Sucesso!^000000",
+        "pt-BR": "^4D4DFF[3] Concluir Memórias de Sarah^000000",
         "es-ES": "^4D4DFFMisión 3 - Instancia \"Recuerdos de Sarah\" - ¡Éxito!^000000"
     },
     "9KQyDg": {
@@ -266,22 +266,22 @@
     },
     "9aQyDg": {
         "en-US": "^CCCCCCMission 3 - Sara's Memory Instance - In Progress!^000000",
-        "pt-BR": "^CCCCCCMissão 3 - Instância \"Memórias de Sarah\" - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[Em curso] Concluir Memórias de Sarah^000000",
         "es-ES": "^CCCCCCMisión 3 - Instancia \"Recuerdos de Sarah\" - ¡En Progreso!^000000"
     },
     "9qQyDg": {
         "en-US": "^CCCCCCMission 3 - Sara's Memory Instance - Complete!^000000",
-        "pt-BR": "^CCCCCCMissão 3 - Instância \"Memórias de Sarah\" - Concluída!^000000",
+        "pt-BR": "^CCCCCC[Completa] Concluir Memórias de Sarah^000000",
         "es-ES": "^CCCCCCMisión 3 - Instancia \"Recuerdos de Sarah\" - ¡Completada!^000000"
     },
     "96QyDg": {
         "en-US": "Mission 4 - Complete \"Join the Investigation Team\"",
-        "pt-BR": "Missão 4 - Registrar-se na Equipe de Investigação",
+        "pt-BR": "[4] Registrar na Agência Ilusional",
         "es-ES": "Misión 4 - Registrarse en el Equipo de Investigación"
     },
     "+KQyDg": {
         "en-US": "^4D4DFFMission 4 - Join the Investigation Team - Success!^000000",
-        "pt-BR": "^4D4DFFMissão 4 - Registrar-se na Equipe de Investigação - Sucesso!^000000",
+        "pt-BR": "^4D4DFF[4] Registrar na Agência Ilusional^000000",
         "es-ES": "^4D4DFFMisión 4 - Registrarse en el Equipo de Investigación - ¡Éxito!^000000"
     },
     "+aQyDg": {
@@ -291,22 +291,22 @@
     },
     "+qQyDg": {
         "en-US": "^CCCCCCMission 4 - Join the Investigation Team - In Progress!^000000",
-        "pt-BR": "^CCCCCCMissão 4 - Registrar-se na Equipe de Investigação - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[Em curso] Registrar na Agência Ilusional^000000",
         "es-ES": "^CCCCCCMisión 4 - Registrarse en el Equipo de Investigación - ¡En Progreso!^000000"
     },
     "+6QyDg": {
         "en-US": "^CCCCCCMission 4 - Join the Investigation Team - Mission Complete!^000000",
-        "pt-BR": "^CCCCCCMissão 4 - Registrar-se na Equipe de Investigação - Concluída!^000000",
+        "pt-BR": "^CCCCCC[Completa] Registrar na Agência Ilusional^000000",
         "es-ES": "^CCCCCCMisión 4 - Registrarse en el Equipo de Investigación - ¡Completada!^000000"
     },
     "/KQyDg": {
         "en-US": "Mission 5 - Complete \"Investigation Team: Moonlight\"",
-        "pt-BR": "Missão 5 - Completar \"Equipe de Investigação: Luar\"",
+        "pt-BR": "[5] Investigar Ilusão da Lua",
         "es-ES": "Misión 5 - Completar \"Equipo de Investigación: Luna\""
     },
     "/aQyDg": {
         "en-US": "^4D4DFFMission 5 - Investigation Team: Moonlight - Success!^000000",
-        "pt-BR": "^4D4DFFMissão 5 - Equipe de Investigação: Luar - Sucesso!^000000",
+        "pt-BR": "^4D4DFF[5] Investigar Ilusão da Lua^000000",
         "es-ES": "^4D4DFFMisión 5 - Equipo de Investigación: Luna - ¡Éxito!^000000"
     },
     "/qQyDg": {
@@ -316,22 +316,22 @@
     },
     "/6QyDg": {
         "en-US": "^CCCCCCMission 5 - Investigation Team: Moonlight - In Progress!^000000",
-        "pt-BR": "^CCCCCCMissão 5 - Equipe de Investigação: Luar - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[Em curso] Investigar Ilusão da Lua^000000",
         "es-ES": "^CCCCCCMisión 5 - Equipo de Investigación: Luna - ¡En Progreso!^000000"
     },
     "AKUyDg": {
         "en-US": "^CCCCCCMission 5 - Investigation Team: Moonlight - Mission Complete!^000000",
-        "pt-BR": "^CCCCCCMissão 5 - Equipe de Investigação: Luar - Concluída!^000000",
+        "pt-BR": "^CCCCCC[Completa] Investigar Ilusão da Lua^000000",
         "es-ES": "^CCCCCCMisión 5 - Equipo de Investigación: Luna - ¡Completada!^000000"
     },
     "AaUyDg": {
         "en-US": "Mission 6 - Complete \"Investigation Team: Frozen\"",
-        "pt-BR": "Missão 6 - Completar \"Equipe de Investigação: Congelado\"",
+        "pt-BR": "[6] Investigar Ilusão do Gelo",
         "es-ES": "Misión 6 - Completar \"Equipo de Investigación: Hielo\""
     },
     "AqUyDg": {
         "en-US": "^4D4DFFMission 6 - Investigation Team: Frozen - Success!^000000",
-        "pt-BR": "^4D4DFFMissão 6 - Equipe de Investigação: Congelado - Sucesso!^000000",
+        "pt-BR": "^4D4DFF[6] Investigar Ilusão do Gelo^000000",
         "es-ES": "^4D4DFFMisión 6 - Equipo de Investigación: Hielo - ¡Éxito!^000000"
     },
     "A6UyDg": {
@@ -341,22 +341,22 @@
     },
     "BKUyDg": {
         "en-US": "^CCCCCCMission 6 - Investigation Team: Frozen - In Progress!^000000",
-        "pt-BR": "^CCCCCCMissão 6 - Equipe de Investigação: Congelado - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[Em curso] Investigar Ilusão do Gelo^000000",
         "es-ES": "^CCCCCCMisión 6 - Equipo de Investigación: Hielo - ¡En Progreso!^000000"
     },
     "BaUyDg": {
         "en-US": "^CCCCCCMission 6 - Investigation Team: Frozen - Mission Complete!^000000",
-        "pt-BR": "^CCCCCCMissão 6 - Equipe de Investigação: Congelado - Concluída!^000000",
+        "pt-BR": "^CCCCCC[Completa] Investigar Ilusão do Gelo^000000",
         "es-ES": "^CCCCCCMisión 6 - Equipo de Investigación: Hielo - ¡Completada!^000000"
     },
     "BqUyDg": {
         "en-US": "Mission 7 - Complete \"Ghost Palace Instance\"",
-        "pt-BR": "Missão 7 - Completar Instância \"Palácio das Mágoas\"",
+        "pt-BR": "[7] Concluir Palácio das Mágoas",
         "es-ES": "Misión 7 - Completar Instancia \"Palacio Fantasma\""
     },
     "B6UyDg": {
         "en-US": "^4D4DFFMission 7 - Ghost Palace Instance - Success!^000000",
-        "pt-BR": "^4D4DFFMissão 7 - Instância \"Palácio das Mágoas\" - Sucesso!^000000",
+        "pt-BR": "^4D4DFF[7] Concluir Palácio das Mágoas^000000",
         "es-ES": "^4D4DFFMisión 7 - Instancia \"Palacio Fantasma\" - ¡Éxito!^000000"
     },
     "CKUyDg": {
@@ -366,22 +366,22 @@
     },
     "CaUyDg": {
         "en-US": "^CCCCCCMission 7 - Ghost Palace Instance - In Progress!^000000",
-        "pt-BR": "^CCCCCCMissão 7 - Instância \"Palácio das Mágoas\" - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[Em curso] Concluir Palácio das Mágoas^000000",
         "es-ES": "^CCCCCCMisión 7 - Instancia \"Palacio Fantasma\" - ¡En Progreso!^000000"
     },
     "CqUyDg": {
         "en-US": "^CCCCCCMission 7 - Ghost Palace Instance - Mission Complete!^000000",
-        "pt-BR": "^CCCCCCMissão 7 - Instância \"Palácio das Mágoas\" - Concluída!^000000",
+        "pt-BR": "^CCCCCC[Completa] Concluir Palácio das Mágoas^000000",
         "es-ES": "^CCCCCCMisión 7 - Instancia \"Palacio Fantasma\" - ¡Completada!^000000"
     },
     "C6UyDg": {
         "en-US": "Mission 8 - Complete \"Old Glastheim Instance\"",
-        "pt-BR": "Missão 8 - Completar Instância \"A Maldição de Glastheim\"",
+        "pt-BR": "[8] Concluir A Maldição de Glastheim",
         "es-ES": "Misión 8 - Completar Instancia \"Antigua Glastheim\""
     },
     "DKUyDg": {
         "en-US": "^4D4DFFMission 8 - Old Glastheim Instance - Success!^000000",
-        "pt-BR": "^4D4DFFMissão 8 - Instância \"A Maldição de Glastheim\" - Sucesso!^000000",
+        "pt-BR": "^4D4DFF[8] Concluir A Maldição de Glastheim^000000",
         "es-ES": "^4D4DFFMisión 8 - Instancia: Antigua Glastheim - ¡Éxito!^000000"
     },
     "DaUyDg": {
@@ -391,22 +391,22 @@
     },
     "DqUyDg": {
         "en-US": "^CCCCCCMission 8 - Old Glastheim Instance - In Progress!^000000",
-        "pt-BR": "^CCCCCCMissão 8 - Instância A Maldição de Glastheim - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[Em curso] Concluir A Maldição de Glastheim!^000000",
         "es-ES": "^CCCCCCMisión 8 - Instancia: Antigua Glastheim - ¡En Progreso!^000000"
     },
     "D6UyDg": {
         "en-US": "^CCCCCCMission 8 - Old Glastheim Instance - Mission Complete!^000000",
-        "pt-BR": "^CCCCCCMissão 8 - Instância A Maldição de Glastheim - Concluída!^000000",
+        "pt-BR": "^CCCCCC[Completa] Concluir A Maldição de Glastheim^000000",
         "es-ES": "^CCCCCCMisión 8 - Instancia: Antigua Glastheim - ¡Completada!^000000"
     },
     "EKUyDg": {
         "en-US": "Mission 9 - Complete \"Investigation Team: Vampire\"",
-        "pt-BR": "Missão 9 - Completar \"Equipe de Investigação: Vampiro\"",
+        "pt-BR": "[9] Investigar Ilusão do Vampiro",
         "es-ES": "Misión 9 - Completar \"Equipo de Investigación: Vampiro\""
     },
     "EaUyDg": {
         "en-US": "^4D4DFFMission 9 - Investigation Team: Vampire - Success!^000000",
-        "pt-BR": "^4D4DFFMissão 9 - Equipe de Investigação: Vampiro - Sucesso!^000000",
+        "pt-BR": "^4D4DFF[9] Investigar Ilusão do Vampiro^000000",
         "es-ES": "^4D4DFFMisión 9 - Equipo de Investigación: Vampiro - ¡Éxito!^000000"
     },
     "EqUyDg": {
@@ -416,22 +416,22 @@
     },
     "E6UyDg": {
         "en-US": "^CCCCCCMission 9 - Investigation Team: Vampire - In Progress!^000000",
-        "pt-BR": "^CCCCCCMissão 9 - Equipe de Investigação: Vampiro - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[Em curso] Investigar Ilusão do Vampiro^000000",
         "es-ES": "^CCCCCCMisión 9 - Equipo de Investigación: Vampiro - ¡En Progreso!^000000"
     },
     "FKUyDg": {
         "en-US": "^CCCCCCMission 9 - Investigation Team: Vampire - Mission Complete!^000000",
-        "pt-BR": "^CCCCCCMissão 9 - Equipe de Investigação: Vampiro - Concluída!^000000",
+        "pt-BR": "^CCCCCC[Completa] Investigar Ilusão do Vampiro^000000",
         "es-ES": "^CCCCCCMisión 9 - Equipo de Investigación: Vampiro - ¡Completada!^000000"
     },
     "FaUyDg": {
         "en-US": "Mission 10 - Complete Investigation Team: Turtle Palace",
-        "pt-BR": "Missão 10 - Completar \"Equipe de Investigação: Palácio Tartaruga\"",
+        "pt-BR": "[10] Investigar Ilusão da Tartaruga",
         "es-ES": "Misión 10 - Completar \"Equipo de Investigación: Palacio Tortuga\""
     },
     "FqUyDg": {
         "en-US": "^4D4DFFMission 10 - Investigation Team: Turtle Palace - Success!^000000",
-        "pt-BR": "^4D4DFFMissão 10 - Equipe de Investigação: Palácio Tartaruga - Sucesso!^000000",
+        "pt-BR": "^4D4DFF[10] Investigar Ilusão da Tartaruga^000000",
         "es-ES": "^4D4DFFMisión 10 - Equipo de Investigación Palacio Antiguo - ¡Éxito!^000000"
     },
     "F6UyDg": {
@@ -441,22 +441,22 @@
     },
     "GKUyDg": {
         "en-US": "^CCCCCCMission 10 - Investigation Team: Turtle Palace - In Progress!^000000",
-        "pt-BR": "^CCCCCCMissão 10 - Equipe de Investigação: Palácio Tartaruga - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[Em curso] Investigar Ilusão da Tartaruga^000000",
         "es-ES": "^CCCCCCMisión 10 - Equipo de Investigación: Palacio Tortuga - ¡En Progreso!^000000"
     },
     "GaUyDg": {
         "en-US": "^CCCCCCMission 10 - Investigation Team: Turtle Palace - Mission Complete!^000000",
-        "pt-BR": "^CCCCCCMissão 10 - Equipe de Investigação: Palácio Tartaruga - Concluída!^000000",
+        "pt-BR": "^CCCCCC[Completa] Investigar Ilusão da Tartaruga^000000",
         "es-ES": "^CCCCCCMisión 10 - Equipo de Investigación: Palacio Tortuga - ¡Completada!^000000"
     },
     "GqUyDg": {
         "en-US": "Mission 11 - Complete \"Investigation Team: Teddy Bear\"",
-        "pt-BR": "Missão 11 - Completar \"Equipe de Investigação: Ursinho\"",
+        "pt-BR": "[11] Investigar Ilusão do Ursinho",
         "es-ES": "Misión 11 - Completar \"Equipo de Investigación: Osito\""
     },
     "G6UyDg": {
         "en-US": "^4D4DFFMission 11 - Investigation Team: Teddy Bear - Success!^000000",
-        "pt-BR": "^4D4DFFMissão 11 - Equipe de Investigação: Ursinho - Sucesso!^000000",
+        "pt-BR": "^4D4DFF[11] Investigar Ilusão do Ursinho^000000",
         "es-ES": "^4D4DFFMisión 11 - Equipo de Investigación: Osito - ¡Éxito!^000000"
     },
     "HKUyDg": {
@@ -466,22 +466,22 @@
     },
     "HaUyDg": {
         "en-US": "^CCCCCCMission 11 - Investigation Team: Teddy Bear - In Progress!^000000",
-        "pt-BR": "^CCCCCCMissão 11 - Equipe de Investigação: Ursinho - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[Em curso] Investigar Ilusão do Ursinho^000000",
         "es-ES": "^CCCCCCMisión 11 - Equipo de Investigación: Osito - ¡En Progreso!^000000"
     },
     "HqUyDg": {
         "en-US": "^CCCCCCMission 11 - Investigation Team: Teddy Bear - Mission Complete!^000000",
-        "pt-BR": "^CCCCCCMissão 11 - Equipe de Investigação: Ursinho - Concluída!^000000",
+        "pt-BR": "^CCCCCC[Completa] Investigar Ilusão do Ursinho^000000",
         "es-ES": "^CCCCCCMisión 11 - Equipo de Investigación: Osito - ¡Completada!^000000"
     },
     "H6UyDg": {
         "en-US": "Mission 12 - Complete Investigation Team: Luanda",
-        "pt-BR": "Missão 12 - Completar \"Equipe de Investigação: Luanda\"",
+        "pt-BR": "[12] Investigar Ilusão de Luanda",
         "es-ES": "Misión 12 - Completar \"Equipo de Investigación: Luanda\""
     },
     "IKUyDg": {
         "en-US": "^4D4DFFMission 12 - Investigation Team: Luanda - Success!^000000",
-        "pt-BR": "^4D4DFFMissão 12 - Equipe de Investigação: Luanda - Sucesso!^000000",
+        "pt-BR": "^4D4DFF[12] Investigar Ilusão de Luanda^000000",
         "es-ES": "^4D4DFFMisión 12 - Equipo de Investigación: Luanda - ¡Éxito!^000000"
     },
     "IaUyDg": {
@@ -491,22 +491,22 @@
     },
     "IqUyDg": {
         "en-US": "^CCCCCCMission 12 - Investigation Team: Luanda - In Progress!^000000",
-        "pt-BR": "^CCCCCCMissão 12 - Equipe de Investigação: Luanda - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[Em curso] Investigar Ilusão de Luanda^000000",
         "es-ES": "^CCCCCCMisión 12 - Equipo de Investigación: Luanda - ¡En Progreso!^000000"
     },
     "I6UyDg": {
         "en-US": "^CCCCCCMission 12 - Investigation Team: Luanda - Mission Complete!^000000",
-        "pt-BR": "^CCCCCCMissão 12 - Equipe de Investigação: Luanda - Concluída!^000000",
+        "pt-BR": "^CCCCCC[Completa] Investigar Ilusão de Luanda^000000",
         "es-ES": "^CCCCCCMisión 12 - Equipo de Investigación: Luanda - ¡Completada!^000000"
     },
     "JKUyDg": {
         "en-US": "Mission 13 - Complete Investigation Team: Twins",
-        "pt-BR": "Missão 13 - Completar \"Equipe de Investigação: Gêmeos\"",
+        "pt-BR": "[13] Investigar Ilusão das Gêmeas",
         "es-ES": "Misión 13 - Completar \"Equipo de Investigación: Gemelas\""
     },
     "JaUyDg": {
         "en-US": "^4D4DFFMission 13 - Investigation Team: Twins - Success!^000000",
-        "pt-BR": "^4D4DFFMissão 13 - Equipe de Investigação: Gêmeos - Sucesso!^000000",
+        "pt-BR": "^4D4DFF[13] Investigar Ilusão das Gêmeas^000000",
         "es-ES": "^4D4DFFMisión 13 - Equipo de Investigación: Gemelas - ¡Éxito!^000000"
     },
     "JqUyDg": {
@@ -516,22 +516,22 @@
     },
     "J6UyDg": {
         "en-US": "^CCCCCCMission 13 - Investigation Team: Twins - In Progress!^000000",
-        "pt-BR": "^CCCCCCMissão 13 - Equipe de Investigação: Gêmeos - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[Em curso] Investigar Ilusão das Gêmeas^000000",
         "es-ES": "^CCCCCCMisión 13 - Equipo de Investigación: Gemelas - ¡En Progreso!^000000"
     },
     "KKUyDg": {
         "en-US": "^CCCCCCMission 13 - Investigation Team: Twins - Mission Complete!^000000",
-        "pt-BR": "^CCCCCCMissão 13 - Equipe de Investigação: Gêmeos - Concluída!^000000",
+        "pt-BR": "^CCCCCC[Completa] Investigar Ilusão das Gêmeas^000000",
         "es-ES": "^CCCCCCMisión 13 - Equipo de Investigación: Gemelas - ¡Completada!^000000"
     },
     "KaUyDg": {
         "en-US": "Mission 14 - Complete \"Old Glastheim Instance (Advanced)\"",
-        "pt-BR": "Missão 14 - Completar Instância \"Glastheim Sombria\"",
+        "pt-BR": "[14] Concluir Glastheim Sombria",
         "es-ES": "Misión 14 - Completar Instancia \"Glastheim Sombría\""
     },
     "KqUyDg": {
         "en-US": "^4D4DFFMission 14 - Old Glastheim Instance (Advanced) - Success!^000000",
-        "pt-BR": "^4D4DFFMissão 14 - Instância \"Glastheim Sombria\" - Sucesso!^000000",
+        "pt-BR": "^4D4DFF[14] Concluir Glastheim Sombria^000000",
         "es-ES": "^4D4DFFMisión 14 - Instancia: \"Glastheim Sombría\" - ¡Éxito!^000000"
     },
     "K6UyDg": {
@@ -541,22 +541,22 @@
     },
     "LKUyDg": {
         "en-US": "^CCCCCCMission 14 - Old Glastheim Instance (Advanced) - In Progress!^000000",
-        "pt-BR": "^CCCCCCMissão 14 - Instância \"Glastheim Sombria\" - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[Em curso] Concluir Glastheim Sombria^000000",
         "es-ES": "^CCCCCCMisión 14 - Instancia: \"Glastheim Sombría\" - ¡En Progreso!^000000"
     },
     "LaUyDg": {
         "en-US": "^CCCCCCMission 14 - Old Glastheim Instance (Advanced) - Complete!^000000",
-        "pt-BR": "^CCCCCCMissão 14 - Instância \"Glastheim Sombria\" - Concluída!^000000",
+        "pt-BR": "^CCCCCC[Completa] Concluir Glastheim Sombria^000000",
         "es-ES": "^CCCCCCMisión 14 - Instancia: \"Glastheim Sombría\" - ¡Completada!^000000"
     },
     "LqUyDg": {
         "en-US": "Mission 15 - Complete \"Investigation Team: Labyrinth\"",
-        "pt-BR": "Missão 15 - Completar \"Equipe de Investigação: Labirinto\"",
+        "pt-BR": "[15] Investigar Ilusão do Labirinto",
         "es-ES": "Misión 15 - Completar \"Equipo de Investigación: Laberinto\""
     },
     "L6UyDg": {
         "en-US": "^4D4DFFMission 15 - Investigation Team: Labyrinth - Success!^000000",
-        "pt-BR": "^4D4DFFMissão 15 - Equipe de Investigação: Labirinto - Sucesso!^000000",
+        "pt-BR": "^4D4DFF[15] Investigar Ilusão do Labirinto^000000",
         "es-ES": "^4D4DFFMisión 15 - Equipo de Investigación: Laberinto - ¡Éxito!^000000"
     },
     "MKUyDg": {
@@ -566,22 +566,22 @@
     },
     "MaUyDg": {
         "en-US": "^CCCCCCMission 15 - Investigation Team: Labyrinth - In Progress!^000000",
-        "pt-BR": "^CCCCCCMissão 15 - Equipe de Investigação: Labirinto - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[Em curso] Investigar Ilusão do Labirinto^000000",
         "es-ES": "^CCCCCCMisión 15 - Equipo de Investigación: Laberinto - ¡En Progreso!^000000"
     },
     "MqUyDg": {
         "en-US": "^CCCCCCMission 15 - Investigation Team: Labyrinth - Mission Complete!^000000",
-        "pt-BR": "^CCCCCCMissão 15 - Equipe de Investigação: Labirinto - Concluída!^000000",
+        "pt-BR": "^CCCCCC[Completa] Investigar Ilusão do Labirinto^000000",
         "es-ES": "^CCCCCCMisión 15 - Equipo de Investigación: Laberinto - ¡Completada!^000000"
     },
     "M6UyDg": {
         "en-US": "Mission 16 - Complete \"EDDA Glastheim (Normal)\"",
-        "pt-BR": "Missão 16 - Completar Instância \"Edda de Glastheim\"",
+        "pt-BR": "[16] Concluir Edda de Glastheim",
         "es-ES": "Misión 16 - Completar Instancia \"Edda de Glastheim\""
     },
     "NKUyDg": {
         "en-US": "^4D4DFFMission 16 - EDDA Glastheim (Normal) - Success!^000000",
-        "pt-BR": "^4D4DFFMissão 16 - Instância \"Edda de Glastheim\" - Sucesso!^000000",
+        "pt-BR": "^4D4DFF[16] Concluir Edda de Glastheim^000000",
         "es-ES": "^4D4DFFMisión 16 - Instancia \"Edda de Glastheim\" - ¡Éxito!^000000"
     },
     "NaUyDg": {
@@ -591,22 +591,22 @@
     },
     "NqUyDg": {
         "en-US": "^CCCCCCMission 16 - EDDA Glastheim (Normal) - In Progress!^000000",
-        "pt-BR": "^CCCCCCMissão 16 - Instância \"Edda de Glastheim\" - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[Em curso] Concluir Edda de Glastheim^000000",
         "es-ES": "^CCCCCCMisión 16 - Instancia \"Edda de Glastheim\" - ¡En Progreso!^000000"
     },
     "N6UyDg": {
         "en-US": "^CCCCCCMission 16 - EDDA Glastheim (Normal) - Complete!^000000",
-        "pt-BR": "^CCCCCCMissão 16 - Instância \"Edda de Glastheim\" - Concluída!^000000",
+        "pt-BR": "^CCCCCC[Completa] Concluir Edda de Glastheim^000000",
         "es-ES": "^CCCCCCMisión 16 - Instancia \"Edda de Glastheim\" - ¡Completada!^000000"
     },
     "OKUyDg": {
         "en-US": "Mission 17 - Complete \"EDDA Somatology Laboratory (Expedition Mode)\"",
-        "pt-BR": "Missão 17 - Completar \"Edda Arunafeltz\"",
+        "pt-BR": "[17] Concluir Edda do Biolaboratório",
         "es-ES": "Misión 17 - Completar Instancia \"Edda Arunafeltz\""
     },
     "OaUyDg": {
         "en-US": "^4D4DFFMission 17 - EDDA Somatology Laboratory (Expedition Mode) - Success!^000000",
-        "pt-BR": "^4D4DFFMissão 17 - Instância \"Edda Arunafeltz\" - Sucesso!^000000",
+        "pt-BR": "^4D4DFF[17] Concluir Edda do Biolaboratório^000000",
         "es-ES": "^4D4DFFMisión 17 - Instancia \"Edda Arunafeltz\" - ¡Éxito!^000000"
     },
     "OqUyDg": {
@@ -616,22 +616,22 @@
     },
     "O6UyDg": {
         "en-US": "^CCCCCCMission 17 - EDDA Somatology Laboratory (Expedition Mode) - In Progress!^000000",
-        "pt-BR": "^CCCCCCMissão 17 - Instância \"Edda Arunafeltz\" - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[Em curso] Concluir Edda do Biolaboratório^000000",
         "es-ES": "^CCCCCCMisión 17 - Instancia \"Edda Arunafeltz\" - ¡En Progreso!^000000"
     },
     "PKUyDg": {
         "en-US": "^CCCCCCMission 17 - EDDA Somatology Laboratory (Expedition Mode) - Complete!^000000",
-        "pt-BR": "^CCCCCCMissão 17 - Instância \"Edda Arunafeltz\" - Concluída!^000000",
+        "pt-BR": "^CCCCCC[Completa] Concluir Edda do Biolaboratório^000000",
         "es-ES": "^CCCCCCMisión 17 - Instancia \"Edda Arunafeltz\" - ¡Completada!^000000"
     },
     "PaUyDg": {
         "en-US": "Mission 18 - Complete \"Old Glastheim (Challenge)\"",
-        "pt-BR": "Missão 18 - Completar Instância \"Maldição de Glastheim (Desafio)\"",
+        "pt-BR": "[18] Concluir Glastheim Infernal\"",
         "es-ES": "Misión 18 - Completar Instancia \"Antigua Glastheim (Desafío)\""
     },
     "PqUyDg": {
         "en-US": "^4D4DFFMission 18 - Old Glastheim (Challenge) - Success!^000000",
-        "pt-BR": "^4D4DFFMissão 18 - Instância \"Maldição de Glastheim (Desafio)\" - Sucesso!^000000",
+        "pt-BR": "^4D4DFF[18] Concluir Glastheim Infernal^000000",
         "es-ES": "^4D4DFFMisión 18 - Instancia \"Antigua Glastheim (Desafío)\" - ¡Éxito!^000000"
     },
     "P6UyDg": {
@@ -641,22 +641,22 @@
     },
     "QKUyDg": {
         "en-US": "^CCCCCCMission 18 - Old Glastheim (Challenge) - In Progress!^000000",
-        "pt-BR": "^CCCCCCMissão 18 - Instância \"Maldição de Glastheim (Desafio)\" - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[Em curso] Concluir Glastheim Infernal^000000",
         "es-ES": "^CCCCCCMisión 18 - Instancia \"Antigua Glastheim (Desafío)\" - ¡En Progreso!^000000"
     },
     "QaUyDg": {
         "en-US": "^CCCCCCMission 18 - Old Glastheim (Challenge) - Complete!^000000",
-        "pt-BR": "^CCCCCCMissão 18 - Instância \"Maldição de Glastheim (Desafio)\" - Completa!^000000",
+        "pt-BR": "^CCCCCC[Completa] Concluir Glastheim Infernal^000000",
         "es-ES": "^CCCCCCMisión 18 - Instancia \"Antigua Glastheim (Desafío)\" - ¡Completada!^000000"
     },
     "QqUyDg": {
         "en-US": "Mission 19 - Complete the Phantom Survey Corps Underwater Request",
-        "pt-BR": "Missão 19 - Completar \"Equipe de Investigação: Túnel Submarino\"",
+        "pt-BR": "[19] Investigar Ilusão do Mar",
         "es-ES": "Misión 19 - Equipo de Investigación: Submarina"
     },
     "Q6UyDg": {
         "en-US": "^4D4DFFMission 19 - Investigation Team: Underwater - Success!^000000",
-        "pt-BR": "^4D4DFFMissão 19 - Equipe de Investigação: Túnel Submarino - Sucesso!^000000",
+        "pt-BR": "^4D4DFF[19] Investigar Ilusão do Mar^000000",
         "es-ES": "^4D4DFFMisión 19 - Equipo de Investigación: Submarina - ¡Éxito!^000000"
     },
     "RKUyDg": {
@@ -666,22 +666,22 @@
     },
     "RaUyDg": {
         "en-US": "^CCCCCCMission 19 - Investigation Team: Underwater - In Progress!^000000",
-        "pt-BR": "^CCCCCCMissão 19 - Equipe de Investigação: Túnel Submarino - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[Em curso] Investigar Ilusão do Mar^000000",
         "es-ES": "^CCCCCCMisión 19 - Equipo de Investigación: Submarina - ¡En Progreso!^000000"
     },
     "RqUyDg": {
         "en-US": "^CCCCCCMission 19 - Investigation Team: Underwater - Mission Complete!^000000",
-        "pt-BR": "^CCCCCCMissão 19 - Equipe de Investigação: Túnel Submarino - Concluída!^000000",
+        "pt-BR": "^CCCCCC[Completa] Investigar Ilusão do Mar^000000",
         "es-ES": "^CCCCCCMisión 19 - Equipo de Investigación: Submarina - ¡Completada!^000000"
     },
     "R6UyDg": {
         "en-US": "Mission 20 - Complete \"Geffen Night Arena Round 3 Instance\"",
-        "pt-BR": "Missão 20 - Completar Instância \"Arena Noturna Rodada 3\"",
+        "pt-BR": "[20] Round 3 da Arena Noturna",
         "es-ES": "Misión 20 - Completar Instancia \"Arena Nocturna Ronda 3\""
     },
     "SKUyDg": {
         "en-US": "^4D4DFFMission 20 - Geffen Night Arena Round 3 Instance - Success!^000000",
-        "pt-BR": "^4D4DFFMissão 20 - Instância \"Arena Noturna Rodada 3\" - Sucesso!^000000",
+        "pt-BR": "^4D4DFF[20] Round 3 da Arena Noturna^000000",
         "es-ES": "^4D4DFFMisión 20 - Instancia \"Arena Nocturna Ronda 3\" - ¡Éxito!^000000"
     },
     "SaUyDg": {
@@ -691,22 +691,22 @@
     },
     "SqUyDg": {
         "en-US": "^CCCCCCMission 20 - Geffen Night Arena Round 3 Instance - In Progress!^000000",
-        "pt-BR": "^CCCCCCMissão 20 - Instância \"Arena Noturna Rodada 3\" - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[Em curso] Round 3 da Arena Noturna^000000",
         "es-ES": "^CCCCCCMisión 20 - Instancia \"Arena Nocturna Ronda 3\" - ¡En Progreso!^000000"
     },
     "S6UyDg": {
         "en-US": "^CCCCCCMission 20 - Geffen Night Arena Round 3 Instance - Complete!^000000",
-        "pt-BR": "^CCCCCCMissão 20 - Instância \"Arena Noturna Rodada 3\" - Concluída!^000000",
+        "pt-BR": "^CCCCCC[Completa] Round 3 da Arena Noturna^000000",
         "es-ES": "^CCCCCCMisión 20 - Instancia \"Arena Nocturna Ronda 3\" - ¡Completada!^000000"
     },
     "TKUyDg": {
         "en-US": "Mission 21 - Complete \"Tomb of Remorse Instance\"",
-        "pt-BR": "Missão 21 - Completar Instância \"Mausoléu das Mágoas\"",
+        "pt-BR": "[21] Concluir Mausoléu das Mágoas",
         "es-ES": "Misión 21 - Completar Instancia \"Mausoleo Fantasma\""
     },
     "TaUyDg": {
         "en-US": "^4D4DFFMission 21 - Tomb of Remorse Instance - Success!^000000",
-        "pt-BR": "^4D4DFFMissão 21 - Instância \"Mausoléu das Mágoas\" - Sucesso!^000000",
+        "pt-BR": "^4D4DFF[21] Concluir Mausoléu das Mágoas^000000",
         "es-ES": "^4D4DFFMisión 21 - Instancia \"Mausoleo Fantasma\" - ¡Éxito!^000000"
     },
     "TqUyDg": {
@@ -716,22 +716,22 @@
     },
     "T6UyDg": {
         "en-US": "^CCCCCCMission 21 - Tomb of Remorse Instance - In Progress!^000000",
-        "pt-BR": "^CCCCCCMissão 21 - Instância \"Mausoléu das Mágoas\" - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[Em curso] Concluir Mausoléu das Mágoas!^000000",
         "es-ES": "^CCCCCCMisión 21 - Instancia \"Mausoleo Fantasma\" - ¡En Progreso!^000000"
     },
     "UKUyDg": {
         "en-US": "^CCCCCCMission 21 - Tomb of Remorse Instance - Complete!^000000",
-        "pt-BR": "^CCCCCCMissão 21 - Instância \"Mausoléu das Mágoas\" - Concluída!^000000",
+        "pt-BR": "^CCCCCC[Completa] Concluir Mausoléu das Mágoas^000000",
         "es-ES": "^CCCCCCMisión 21 - Instancia \"Mausoleo Fantasma\" - ¡Completada!^000000"
     },
     "UaUyDg": {
         "en-US": "Mission 22 - Complete \"Constellation Tower Instance\"",
-        "pt-BR": "Missão 22 - Completar Instância \"A Torre da Constelação\"",
+        "pt-BR": "[22] Concluir Torre da Constelação",
         "es-ES": "Misión 22 - Completar Instancia \"Torre de la Constelación\""
     },
     "UqUyDg": {
         "en-US": "^4D4DFFMission 22 - Constellation Tower Instance - Success!^000000",
-        "pt-BR": "^4D4DFFMissão 22 - Instância \"A Torre da Constelação\" - Sucesso!^000000",
+        "pt-BR": "^4D4DFF[22] Concluir Torre da Constelação^000000",
         "es-ES": "^4D4DFFMisión 22 - Instancia \"Torre de la Constelación\" - ¡Éxito!^000000"
     },
     "U6UyDg": {
@@ -741,197 +741,197 @@
     },
     "VKUyDg": {
         "en-US": "^CCCCCCMission 22 - Constellation Tower Instance - In Progress!^000000",
-        "pt-BR": "^CCCCCCMissão 22 - Instância \"A Torre da Constelação\" - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[Em curso] Concluir Torre da Constelação^000000",
         "es-ES": "^CCCCCCMisión 22 - Instancia \"Torre de la Constelación\" - ¡En Progreso!^000000"
     },
     "VaUyDg": {
         "en-US": "^CCCCCCMission 22 - Constellation Tower Instance - Complete!^000000",
-        "pt-BR": "^CCCCCCMissão 22 - Instância \"A Torre da Constelação\" - Concluída!^000000",
+        "pt-BR": "^CCCCCC[Completa] Concluir Torre da Constelação^000000",
         "es-ES": "^CCCCCCMisión 22 - Instancia \"Torre de la Constelación\" - ¡Completada!^000000"
     },
     "VqUyDg": {
         "en-US": "Lv1 - Let's Hunt Fabres!",
-        "pt-BR": "Lv1 - Vamos Caçar Fabres!",
+        "pt-BR": "Nv.1 - Vamos Caçar Fabres!",
         "es-ES": "Lv1 - ¡Vamos a cazar Fabres!"
     },
     "V6UyDg": {
         "en-US": "[Lime Evenor]\n{0} You have completed the quest!\nExcellent. I will give you EXP as a mission completion reward.",
-        "pt-BR": "[Lenore]\n{0} Você completou a missão!\nExcelente. Como recompensa por cumprir a tarefa, vou lhe dar pontos de experiência.",
+        "pt-BR": "[Lenore]\n{0} - Concluída.\nExcelente. Como recompensa por cumprir a tarefa, vou lhe dar pontos de experiência.",
         "es-ES": "[Lime Evenor]\n{0} ¡Has completado la misión!\nExcelente. Como recompensa por cumplir la tarea, te daré EXP."
     },
     "WKUyDg": {
         "en-US": "^CCCCCCLv1 - Let's Hunt Fabres! - Complete!^000000",
-        "pt-BR": "^CCCCCCLv1 - Vamos Caçar Fabre! - Concluída!^000000",
+        "pt-BR": "^CCCCCC[Completa] Vamos Caçar Fabre!^000000",
         "es-ES": "^CCCCCCLv1 - ¡Vamos a cazar Fabres! - ¡Completada!^000000"
     },
     "WaUyDg": {
         "en-US": "^CCCCCCLv1 - Let's Hunt Fabres! - In Progress!^000000",
-        "pt-BR": "^CCCCCCLv1 - Vamos Caçar Fabre! - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[Em curso] Vamos Caçar Fabre!^000000",
         "es-ES": "^CCCCCCLv1 - ¡Vamos a cazar Fabres! - ¡En Progreso!^000000"
     },
     "WqUyDg": {
         "en-US": "Lv11 - Payon Field Exploration",
-        "pt-BR": "Lv11 - Exploração do Campo de Payon",
+        "pt-BR": "Nv.11 - Explorar Campo de Payon",
         "es-ES": "Lv11 - Exploración del Campo de Payon"
     },
     "W6UyDg": {
         "en-US": "[Lime Evenor]\n{0} You have completed the quest!\nExcellent. I will give you EXP as a mission completion reward.",
-        "pt-BR": "[Lenore]\n{0} Você completou a missão!\nExcelente. Como recompensa por cumprir a tarefa, vou lhe dar pontos de experiência.",
+        "pt-BR": "[Lenore]\n{0} - Concluída.\nExcelente. Como recompensa por cumprir a tarefa, vou lhe dar pontos de experiência.",
         "es-ES": "[Lime Evenor]\n{0} ¡Has completado la misión!\nExcelente. Como recompensa por cumplir la tarea, te daré EXP."
     },
     "XKUyDg": {
         "en-US": "^CCCCCCLv11 - Payon Field Exploration - Complete!^000000",
-        "pt-BR": "^CCCCCCLv11 - Exploração do Campo de Payon - Concluída!^000000",
+        "pt-BR": "^CCCCCC[Completa] Explorar Campo de Payon^000000",
         "es-ES": "^CCCCCCLv11 - Exploración del Campo de Payon - ¡Completada!^000000"
     },
     "XaUyDg": {
         "en-US": "^CCCCCCLv11 - Payon Field Exploration - In Progress!^000000",
-        "pt-BR": "^CCCCCCLv11 - Exploração do Campo de Payon - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[Em curso] Explorar Campo de Payon^000000",
         "es-ES": "^CCCCCCLv11 - Exploración del Campo de Payon - ¡En Progreso!^000000"
     },
     "XqUyDg": {
         "en-US": "Lv20 - Sewage Exploration",
-        "pt-BR": "Lv20 - Exploração do Esgoto",
+        "pt-BR": "Nv.20 - Explorar Esgotos de Prontera",
         "es-ES": "Lv20 - Exploración de la Alcantarilla"
     },
     "X6UyDg": {
         "en-US": "[Lime Evenor]\n{0} You have completed the quest!\nExcellent. I will give you EXP as a mission completion reward.",
-        "pt-BR": "[Lenore]\n{0} Você completou a missão!\nExcelente. Como recompensa por cumprir a tarefa, vou lhe dar pontos de experiência.",
+        "pt-BR": "[Lenore]\n{0} - Concluída.\nExcelente. Como recompensa por cumprir a tarefa, vou lhe dar pontos de experiência.",
         "es-ES": "[Lime Evenor]\n{0} ¡Has completado la misión!\nExcelente. Como recompensa por cumplir la tarea, te daré EXP."
     },
     "YKUyDg": {
         "en-US": "^CCCCCCLv20 - Sewage Exploration - Complete!^000000",
-        "pt-BR": "^CCCCCCLv20 - Exploração do Esgoto - Concluída!^000000",
+        "pt-BR": "^CCCCCC[Completa] Explorar Esgotos de Prontera^000000",
         "es-ES": "^CCCCCCLv20 - Exploración de la Alcantarilla - ¡Completada!^000000"
     },
     "YaUyDg": {
         "en-US": "^CCCCCCLv20 - Sewage Exploration - In Progress!^000000",
-        "pt-BR": "^CCCCCCLv20 - Exploração do Esgoto - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[Em curso] Explorar Esgotos de Prontera^000000",
         "es-ES": "^CCCCCCLv20 - Exploración de la Alcantarilla - ¡En Progreso!^000000"
     },
     "YqUyDg": {
         "en-US": "Lv35 - Mjolnir Dead Pit Exploration",
-        "pt-BR": "Lv35 - Exploração da Mina Abandonada",
+        "pt-BR": "Nv.35 - Explorar Mina Abandonada",
         "es-ES": "Lv35 - Exploración de la Mina Abandonada"
     },
     "Y6UyDg": {
         "en-US": "[Lime Evenor]\n{0} You have completed the quest!\nExcellent. I will give you EXP as a mission completion reward.",
-        "pt-BR": "[Lenore]\n{0} Você completou a missão!\nExcelente. Como recompensa por cumprir a tarefa, vou lhe dar pontos de experiência.",
+        "pt-BR": "[Lenore]\n{0} - Concluída.\nExcelente. Como recompensa por cumprir a tarefa, vou lhe dar pontos de experiência.",
         "es-ES": "[Lime Evenor]\n{0} ¡Has completado la misión!\nExcelente. Como recompensa por cumplir la tarea, te daré EXP."
     },
     "ZKUyDg": {
         "en-US": "^CCCCCCLv35 - Mjolnir Dead Pit Exploration - Complete!^000000",
-        "pt-BR": "^CCCCCCLv35 - Exploração da Mina Abandonada - Concluída!^000000",
+        "pt-BR": "^CCCCCC[Completa] Explorar Mina Abandonada^000000",
         "es-ES": "^CCCCCCLv35 - Exploración de la Mina Abandonada - ¡Completada!^000000"
     },
     "ZaUyDg": {
         "en-US": "^CCCCCCLv35 - Mjolnir Dead Pit Exploration - In Progress!^000000",
-        "pt-BR": "^CCCCCCLv35 - Exploração da Mina Abandonada - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[Em curso] Explorar Mina Abandonada^000000",
         "es-ES": "^CCCCCCLv35 - Exploración de la Mina Abandonada - ¡En Progreso!^000000"
     },
     "ZqUyDg": {
         "en-US": "Lv50 - Izlude Underwater Cave Exploration",
-        "pt-BR": "Lv50 - Exploração do Túnel Submarino",
+        "pt-BR": "Nv.50 - Explorar Túnel Submarino",
         "es-ES": "Lv50 - Exploración del Túnel Submarino de Izlude"
     },
     "Z6UyDg": {
         "en-US": "[Lime Evenor]\n{0} You have completed the quest!\nExcellent. I will give you EXP as a mission completion reward.",
-        "pt-BR": "[Lenore]\n{0} Você completou a missão!\nExcelente. Como recompensa por cumprir a tarefa, vou lhe dar pontos de experiência.",
+        "pt-BR": "[Lenore]\n{0} - Concluída.\nExcelente. Como recompensa por cumprir a tarefa, vou lhe dar pontos de experiência.",
         "es-ES": "[Lime Evenor]\n{0} ¡Has completado la misión!\nExcelente. Como recompensa por cumplir la tarea, te daré EXP."
     },
     "aKUyDg": {
         "en-US": "^CCCCCCLv50 -Lv50 - Izlude Underwater Cave Exploration - Complete!^000000",
-        "pt-BR": "^CCCCCCLv50 - Exploração do Túnel Submarino - Concluída!^000000",
+        "pt-BR": "^CCCCCC[Completa] Explorar Túnel Submarino^000000",
         "es-ES": "^CCCCCCLv50 - Exploración de la Cueva Submarina - ¡Completada!^000000"
     },
     "aaUyDg": {
         "en-US": "^CCCCCCLv50 - Izlude Underwater Cave Exploration - In Progress!^000000",
-        "pt-BR": "^CCCCCCLv50 - Exploração do Túnel Submarino - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[Em curso] Explorar Túnel Submarino^000000",
         "es-ES": "^CCCCCCLv50 - Exploración de la Cueva Submarina - ¡En Progreso!^000000"
     },
     "aqUyDg": {
         "en-US": "Lv65 - Payon Dungeon Exploration",
-        "pt-BR": "Lv65 - Exploração da Caverna de Payon",
+        "pt-BR": "Nv.65 - Explorar Caverna de Payon",
         "es-ES": "Lv65 - Exploración de la Cueva de Payon"
     },
     "a6UyDg": {
         "en-US": "[Lime Evenor]\n{0} You have completed the quest!\nExcellent. I will give you EXP as a mission completion reward.",
-        "pt-BR": "[Lenore]\n{0} Você completou a missão!\nExcelente. Como recompensa por cumprir a tarefa, vou lhe dar pontos de experiência.",
+        "pt-BR": "[Lenore]\n{0} - Concluída.\nExcelente. Como recompensa por cumprir a tarefa, vou lhe dar pontos de experiência.",
         "es-ES": "[Lime Evenor]\n{0} ¡Has completado la misión!\nExcelente. Como recompensa por cumplir la tarea, te daré EXP."
     },
     "bKUyDg": {
         "en-US": "^CCCCCCLv65 - Payon Dungeon Exploration - Complete!^000000",
-        "pt-BR": "^CCCCCCLv65 - Exploração da Caverna de Payon - Concluída!^000000",
+        "pt-BR": "^CCCCCC[Completa] Explorar Caverna de Payon^000000",
         "es-ES": "^CCCCCCLv65 - Exploración de la Cueva de Payon - ¡Completada!^000000"
     },
     "baUyDg": {
         "en-US": "^CCCCCCLv65 - Payon Dungeon Exploration - In Progress!^000000",
-        "pt-BR": "^CCCCCCLv65 - Exploração da Caverna de Payon - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[Em curso] Explorar Caverna de Payon^000000",
         "es-ES": "^CCCCCCLv65 - Exploración de la Cueva de Payon - ¡En Progreso!^000000"
     },
     "bqUyDg": {
         "en-US": "Lv80 - Al De Baran Clock Tower Exploration",
-        "pt-BR": "Lv80 - Exploração da Torre do Relógio",
+        "pt-BR": "Nv.80 - Explorar Torre do Relógio",
         "es-ES": "Lv80 - Exploración de la Torre del Reloj"
     },
     "b6UyDg": {
         "en-US": "[Lime Evenor]\n{0} You have completed the quest!\nExcellent. I will give you EXP as a mission completion reward.",
-        "pt-BR": "[Lenore]\n{0} Você completou a missão!\nExcelente. Como recompensa por cumprir a tarefa, vou lhe dar pontos de experiência.",
+        "pt-BR": "[Lenore]\n{0} - Concluída.\nExcelente. Como recompensa por cumprir a tarefa, vou lhe dar pontos de experiência.",
         "es-ES": "[Lime Evenor]\n{0} ¡Has completado la misión!\nExcelente. Como recompensa por cumplir la tarea, te daré EXP."
     },
     "cKUyDg": {
         "en-US": "^CCCCCCLv80 - Al De Baran Clock Tower Exploration - Complete!^000000",
-        "pt-BR": "^CCCCCCLv80 - Exploração da Torre do Relógio - Concluída!^000000",
+        "pt-BR": "^CCCCCC[Completa] Explorar Torre do Relógio^000000",
         "es-ES": "^CCCCCCLv80 - Exploración de la Torre del Reloj - ¡Completada!^000000"
     },
     "caUyDg": {
         "en-US": "^CCCCCCLv80 - Al De Baran Clock Tower Exploration - In Progress!^000000",
-        "pt-BR": "^CCCCCCLv80 - Exploração da Torre do Relógio - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[Em curso] Explorar Torre do Relógio^000000",
         "es-ES": "^CCCCCCLv80 - Exploración de la Torre del Reloj - ¡En Progreso!^000000"
     },
     "cqUyDg": {
         "en-US": "[Lime Evenor]\nI am giving you missions that can only be completed once.\nIf you clear the presented mission, you can receive Booster Mission Tickets and various rewards.",
-        "pt-BR": "[Lenore]\nEstou lhe dando missões que podem ser concluídas apenas uma vez.\nSe você completar a missão apresentada, poderá receber Cupons de Missão de Evolução e várias recompensas.",
+        "pt-BR": "[Lenore]\nEssas são missões que podem ser concluídas apenas uma vez.\nQuando completá-las, você recebe Certificados de Missão e outras recompensas.",
         "es-ES": "[Lime Evenor]\nEstoy dándote misiones que solo se pueden completar una vez.\nSi completas la misión presentada, podrás recibir Cupones de Misión de Evolución varias recompensas."
     },
     "c6UyDg": {
         "en-US": "[Lime Evenor]\nHunting requests are also available for those unable to complete Booster Missions.\nInstead of Booster Mission Tickets, you receive EXP as a reward, which will help with your growth.",
-        "pt-BR": "[Lenore]\nPedidos de caça também estão disponíveis para aqueles que não conseguem completar as Missões de Evolução.\nEm vez de Cupons de Missão de Evolução, você recebe pontos de experiência como recompensa, o que ajudará no seu crescimento.",
+        "pt-BR": "[Lenore]\nPedidos de caça também estão disponíveis para aqueles que desejam evoluir rapidamente.\nEm vez de Certificados de Missão, os pedidos de caça fornecem experiência como recompensa.",
         "es-ES": "[Lime Evenor]\nTambién hay solicitudes de caza disponibles para aquellos que no pueden completar las Misiones de Evolución.\nEn lugar de Cupones de Misión de Evolución, recibes EXP como recompensa, lo que ayudará a tu crecimiento."
     },
     "dKUyDg": {
         "en-US": "1 ~ 80 Level Hunting Request",
-        "pt-BR": "Pedido de Caça Nível 1~80",
+        "pt-BR": "[1 a 80] Missões de Caçada",
         "es-ES": "Solicitud de Caza Nivel 1~80"
     },
     "daUyDg": {
         "en-US": "80 ~ 150 Level Booster Mission Challenge",
-        "pt-BR": "Desafio de Missão de Evolução Nível 80~150",
+        "pt-BR": "[80 a 150] Desafio Especial",
         "es-ES": "Desafío de Misión de Evolución Nivel 80~150"
     },
     "dqUyDg": {
         "en-US": "160 ~ 240 Level Booster Mission Challenge",
-        "pt-BR": "Desafio de Missão de Evolução Nível 160~240",
+        "pt-BR": "[150 a 240] Desafio Especial II",
         "es-ES": "Desafío de Misión de Evolución Nivel 160~240"
     },
     "d6UyDg": {
         "en-US": "Are there any other hunting quests?",
-        "pt-BR": "Existem outras missões de caça?",
+        "pt-BR": "Existem outras missões?",
         "es-ES": "¿Hay otras misiones de caza?"
     },
     "eKUyDg": {
         "en-US": "How to find quest monsters",
-        "pt-BR": "Como encontrar os monstros da missão",
+        "pt-BR": "Onde encontrar os monstros da missão?",
         "es-ES": "Cómo encontrar monstruos de misión"
     },
     "eaUyDg": {
         "en-US": "[Lime Evenor]\nThese are hunting requests available from Level 1 to 80.\nEach can be completed once.\nYou can receive plenty of EXP needed for growth as a reward.",
-        "pt-BR": "[Lenore]\nEstes são pedidos de caça disponíveis do Nível 1 ao 80.\nCada um pode ser concluído uma vez.\nVocê pode receber muitos pontos de experiência necessários para o seu crescimento como recompensa.",
+        "pt-BR": "[Lenore]\nEstes são pedidos de caça disponíveis do nível 1 ao 80.\nCada um pode ser concluído apenas uma única vez.\nVocê pode receber como recompensa muitos pontos de experiência necessários para sua evolução.",
         "es-ES": "[Lime Evenor]\nEstas son solicitudes de caza disponibles del Nivel 1 al 80.\nCada una se puede completar una vez.\nPuedes recibir bastante EXP necesaria para el crecimiento como recompensa."
     },
     "eqUyDg": {
         "en-US": "[Lime Evenor]\nWould you like to proceed with the {0} quest?\nIt is a quest to hunt Fabres near Prontera and Geffen.",
-        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão {0}?\nÉ uma missão para caçar Fabres nas proximidades de Prontera e Geffen.",
+        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão ^4D4DFF{0}^000000?\nÉ uma missão para caçar Fabres nas proximidades de Prontera e Geffen.",
         "es-ES": "[Lime Evenor]\n¿Deseas continuar con la misión {0}?\nEs una misión para cazar Fabres en las cercanías de Prontera y Geffen."
     },
     "e6UyDg": {
@@ -951,7 +951,7 @@
     },
     "fqUyDg": {
         "en-US": "^CCCCCCLv1 - Let's Hunt Fabres! - In Progress^000000",
-        "pt-BR": "^CCCCCCLv1 - Vamos Caçar Fabres! - Em Andamento^000000",
+        "pt-BR": "^CCCCCC[Em curso] Vamos Caçar Fabres!^000000",
         "es-ES": "^CCCCCCLv1 - ¡Vamos a cazar Fabres! - En Progreso^000000"
     },
     "f6UyDg": {
@@ -976,62 +976,62 @@
     },
     "g6UyDg": {
         "en-US": "[Lime Evenor]\nWould you like to proceed with the {0} quest?\nIt is a quest to hunt monsters near Payon.",
-        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão {0}?\nÉ uma missão para caçar monstros nas proximidades de Payon.",
+        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão ^4D4DFF{0}^000000?\nÉ uma missão para caçar monstros nas proximidades de Payon.",
         "es-ES": "[Lime Evenor]\n¿Deseas continuar con la misión {0}?\nEs una misión para cazar monstruos en las cercanías de Payon."
     },
     "hKUyDg": {
         "en-US": "^CCCCCCLv11 - Payon Field Exploration - In Progress^000000",
-        "pt-BR": "^CCCCCCLv11 - Exploração do Campo de Payon - Em Andamento^000000",
+        "pt-BR": "^CCCCCC[Em curso] Explorar Campo de Payon^000000",
         "es-ES": "^CCCCCCLv11 - Exploración del Campo de Payon - En Progreso^000000"
     },
     "haUyDg": {
         "en-US": "[Lime Evenor]\nWould you like to proceed with the {0} quest?\nIt is a quest to hunt monsters in the Prontera Sewage.",
-        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão {0}?\nÉ uma missão para caçar monstros no Esgoto de Prontera.",
+        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão ^4D4DFF{0}^000000?\nÉ uma missão para caçar monstros no Esgoto de Prontera.",
         "es-ES": "[Lime Evenor]\n¿Deseas continuar con la misión {0}?\nEs una misión para cazar monstruos en la Alcantarilla de Prontera."
     },
     "hqUyDg": {
         "en-US": "^CCCCCCLv20 - Sewage Exploration - In Progress^000000",
-        "pt-BR": "^CCCCCCLv20 - Exploração do Esgoto - Em Andamento^000000",
+        "pt-BR": "^CCCCCC[Em curso] Explorar Esgotos de Prontera^000000",
         "es-ES": "^CCCCCCLv20 - Exploración de la Alcantarilla - En Progreso^000000"
     },
     "h6UyDg": {
         "en-US": "[Lime Evenor]\nWould you like to proceed with the {0} quest?\nIt is a quest to hunt monsters in the Mjolnir Dead Pit, to the North of Geffen.",
-        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão {0}?\nÉ uma missão para caçar monstros na Mina Abandonada de Mjolnir, ao norte de Geffen.",
+        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão ^4D4DFF{0}^000000?\nÉ uma missão para caçar monstros na Mina Abandonada de Mjolnir, ao norte de Geffen.",
         "es-ES": "[Lime Evenor]\n¿Deseas continuar con la misión {0}?\nEs una misión para cazar monstruos en la Mina Abandonada de Mjolnir, al norte de Geffen."
     },
     "iKUyDg": {
         "en-US": "^CCCCCCLv35 - Mjolnir Dead Pit Exploration - In Progress^000000",
-        "pt-BR": "^CCCCCCLv35 - Exploração da Mina Abandonada - Em Andamento^000000",
+        "pt-BR": "^CCCCCC[Em curso] Explorar Mina Abandonada^000000",
         "es-ES": "^CCCCCCLv35 - Exploración de la Mina Abandonada - En Progreso^000000"
     },
     "iaUyDg": {
         "en-US": "[Lime Evenor]\nWould you like to proceed with the {0} quest?\nIt is a quest to hunt monsters in the Izlude Dungeon on Byalan Island.",
-        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão {0}?\nÉ uma missão para caçar monstros no Túnel Submarino de Izlude, na Ilha Byalan.",
+        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão ^4D4DFF{0}^000000?\nÉ uma missão para caçar monstros no Túnel Submarino de Izlude, na Ilha Byalan.",
         "es-ES": "[Lime Evenor]\n¿Deseas continuar con la misión {0}?\nEs una misión para cazar monstruos en la Dungeon de Izlude, en la Isla Byalan."
     },
     "iqUyDg": {
         "en-US": "^CCCCCCLv50 - Izlude Underwater Cave Exploration - In Progress^000000",
-        "pt-BR": "^CCCCCCLv50 - Exploração do Túnel Submarino - Em Andamento^000000",
+        "pt-BR": "^CCCCCC[Em curso] Explorar Túnel Submarino^000000",
         "es-ES": "^CCCCCCLv50 - Exploración de la Cueva Submarina - En Progreso^000000"
     },
     "i6UyDg": {
         "en-US": "[Lime Evenor]\nWould you like to proceed with the {0} quest?\nIt is a quest to hunt monsters in the abandoned village of Payon Cave, to the north of Payon.",
-        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão {0}?\nÉ uma missão para caçar monstros na vila abandonada da Caverna de Payon, ao norte de Payon.",
+        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão ^4D4DFF{0}^000000?\nÉ uma missão para caçar monstros na vila abandonada da Caverna de Payon, ao norte de Payon.",
         "es-ES": "[Lime Evenor]\n¿Deseas continuar con la misión {0}?\nEs una misión para cazar monstruos en la aldea abandonada de la Cueva de Payon, al norte de Payon."
     },
     "jKUyDg": {
         "en-US": "^CCCCCCLv65 - Payon Dungeon Exploration - In Progress^000000",
-        "pt-BR": "^CCCCCCLv65 - Exploração da Caverna de Payon - Em Andamento^000000",
+        "pt-BR": "^CCCCCC[Em curso] Explorar Caverna de Payon^000000",
         "es-ES": "^CCCCCCLv65 - Exploración de la Cueva de Payon - En Progreso^000000"
     },
     "jaUyDg": {
         "en-US": "[Lime Evenor]\nWould you like to proceed with the {0} quest?\nIt is a quest to hunt monsters in the Aldebaran Clock Tower.",
-        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão {0}?\nÉ uma missão para caçar monstros na Torre do Relógio de Al De Baran.",
+        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão ^4D4DFF{0}^000000?\nÉ uma missão para caçar monstros na Torre do Relógio de Al De Baran.",
         "es-ES": "[Lime Evenor]\n¿Deseas continuar con la misión {0}?\nEs una misión para cazar monstruos en la Torre del Reloj de Al De Baran."
     },
     "jqUyDg": {
         "en-US": "^CCCCCCLv80 - Aldebaran Clock Tower Exploration - In Progress^000000",
-        "pt-BR": "^CCCCCCLv80 - Exploração da Torre do Relógio - Em Andamento^000000",
+        "pt-BR": "^CCCCCC[Em curso] Explorar Torre do Relógio^000000",
         "es-ES": "^CCCCCCLv80 - Exploración de la Torre del Reloj de Al De Baran - En Progreso^000000"
     },
     "j6UyDg": {
@@ -1041,17 +1041,17 @@
     },
     "kKUyDg": {
         "en-US": "[Lime Evenor]\nThese are Booster Missions available for the Levels 80 to 150.",
-        "pt-BR": "[Lenore]\nEstas são as Missões de Evolução disponíveis para os Níveis 80 a 150.",
+        "pt-BR": "[Lenore]\nEstas são as missões especiais disponíveis para os níveis 80 a 150.",
         "es-ES": "[Lime Evenor]\nEstas son Misiones de Evolución disponibles para los Niveles 80 a 150."
     },
     "kaUyDg": {
         "en-US": "[Lime Evenor]\nUnfortunately, your level is too low to undertake this mission.\n^4D4DFFThis mission is recommended for Level 80 or higher.\nWould you like to check another Booster Mission?",
-        "pt-BR": "[Lenore]\nInfelizmente, seu nível é muito baixo para realizar esta missão.\n^4D4DFFEsta missão é recomendada para personagens de Nível 80 ou superior.\nGostaria de ver outra Missão de Evolução?",
+        "pt-BR": "[Lenore]\nInfelizmente, seu nível é muito baixo para realizar esta missão.\n^4D4DFFEsta missão é recomendada para personagens de nível 80 ou superior^000000.\nGostaria de ver outras missões?",
         "es-ES": "[Lime Evenor]\nLamentablemente, tu nivel es demasiado bajo para realizar esta misión.\n^4D4DFFEsta misión recomienda Nivel 80 o superior.\n¿Te gustaría ver otra Misión de Evolución?"
     },
     "kqUyDg": {
         "en-US": "[Lime Evenor]\nWould you like to proceed with the {0} quest?\nFor related information, please refer to <TIPBOX>MD EDDA Half Moon by Daylight (80)<INFO>7138</INFO></TIPBOX>.",
-        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão {0}?\nPara informações relacionadas, consulte <TIPBOX>Instância EDDA Meia Lua à Luz do Dia (80)<INFO>7138</INFO></TIPBOX>.",
+        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão ^4D4DFF{0}^000000?\nPara informações relacionadas, consulte <TIPBOX>Quarto Crescente<INFO>7138</INFO></TIPBOX>.",
         "es-ES": "[Lime Evenor]\n¿Deseas continuar con la misión {0}?\nPara información relacionada, consulta <TIPBOX>Instancia EDDA Media Luna a la Luz del Día (80)<INFO>7138</INFO></TIPBOX>."
     },
     "k6UyDg": {
@@ -1076,12 +1076,12 @@
     },
     "l6UyDg": {
         "en-US": "[Lime Evenor]\nUnfortunately, your level is too low to undertake this mission.\n^4D4DFFThis mission is recommended for Level 90 or higher.\nWould you like to check another Booster Mission?",
-        "pt-BR": "[Lenore]\nInfelizmente, seu nível é muito baixo para realizar esta missão.\n^4D4DFFEsta missão é recomendada para personagens de Nível 90 ou superior.\nGostaria de ver outra Missão de Evolução?",
+        "pt-BR": "[Lenore]\nInfelizmente, seu nível é muito baixo para realizar esta missão.\n^4D4DFFEsta missão é recomendada para personagens de Nível 90 ou superior.^000000\nGostaria de ver outras missões?",
         "es-ES": "[Lime Evenor]\nLamentablemente, tu nivel es demasiado bajo para realizar esta misión.\n^4D4DFFEsta misión recomienda Nivel 90 o superior.\n¿Te gustaría ver otra Misión de Evolución?"
     },
     "mKUyDg": {
         "en-US": "[Lime Evenor]\nWould you like to proceed with the {0} quest?\nFor related information, please refer to <TIPBOX>MD Geffen Magic Tournament (90)<INFO>7130</INFO></TIPBOX>.",
-        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão {0}?\nPara informações relacionadas, consulte <TIPBOX>Instância: Torneio de Magia(90)<INFO>7130</INFO></TIPBOX>.",
+        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão ^4D4DFF{0}^000000?\nPara informações relacionadas, consulte <TIPBOX>Torneio de Magia<INFO>7130</INFO></TIPBOX>.",
         "es-ES": "[Lime Evenor]\n¿Deseas continuar con la misión {0}?\nPara información relacionada, consulta <TIPBOX>Instancia Torneo de Magia (90)<INFO>7130</INFO></TIPBOX>."
     },
     "maUyDg": {
@@ -1091,197 +1091,197 @@
     },
     "mqUyDg": {
         "en-US": "^CCCCCCMission 2 - Play MD Geffen Magic Tournament - In Progress!^000000",
-        "pt-BR": "^CCCCCCMissão 2 - Completar Instância \"Torneio de Magia\" - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[2] Concluir Torneio de Magia^000000",
         "es-ES": "^CCCCCCMisión 2 - Completar Instancia \"Torneo de Magia\" - ¡En Progreso!^000000"
     },
     "m6UyDg": {
         "en-US": "[Lime Evenor]\nUnfortunately, your level is too low to undertake this mission.\n^4D4DFFThis mission is recommended for Level 100 or higher.\nWould you like to check another Booster Mission?",
-        "pt-BR": "[Lenore]\nInfelizmente, seu nível é muito baixo para realizar esta missão.\n^4D4DFFEsta missão é recomendada para personagens de Nível 100 ou superior.\nGostaria de ver outra Missão de Evolução?",
+        "pt-BR": "[Lenore]\nInfelizmente, seu nível é muito baixo para realizar esta missão.\n^4D4DFFEsta missão é recomendada para personagens de Nível 100 ou superior.^000000\nGostaria de ver outras missões?",
         "es-ES": "[Lime Evenor]\nLamentablemente, tu nivel es demasiado bajo para realizar esta misión.\n^4D4DFFEsta misión recomienda Nivel 100 o superior.\n¿Te gustaría ver otra Misión de Evolución?"
     },
     "nKUyDg": {
         "en-US": "[Lime Evenor]\nWould you like to proceed with the {0} quest?\nFor related information, please refer to <TIPBOX>MD Sara's Memory (99)<INFO>7131</INFO></TIPBOX>.",
-        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão {0}?\nPara informações relacionadas, consulte <TIPBOX>Instância: Memórias de Sarah (99)<INFO>7131</INFO></TIPBOX>.",
+        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão ^4D4DFF{0}^000000?\nPara informações relacionadas, consulte <TIPBOX>Memórias de Sarah<INFO>7131</INFO></TIPBOX>.",
         "es-ES": "[Lime Evenor]\n¿Deseas continuar con la misión {0}?\nPara información relacionada, consulta <TIPBOX>Instancia \"Recuerdos de Sarah\" (99)<INFO>7131</INFO></TIPBOX>."
     },
     "naUyDg": {
         "en-US": "^CCCCCCMission 3 - Clear MD Sara's Memory - In Progress!^000000",
-        "pt-BR": "^CCCCCCMissão 3 - Completar Instância \"Memórias de Sarah\" - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[3] Concluir Memórias de Sarah^000000",
         "es-ES": "^CCCCCCMisión 3 - Completar Instancia \"Recuerdos de Sarah\" - ¡En Progreso!^000000"
     },
     "nqUyDg": {
         "en-US": "[Lime Evenor]\nWould you like to proceed with the {0} quest?\nFor related information, please refer to <TIPBOX>Investigation Team<INFO>9126</INFO></TIPBOX>.",
-        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão {0}?\nPara informações relacionadas, consulte <TIPBOX>Equipe de Investigação<INFO>9126</INFO></TIPBOX>.",
+        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão ^4D4DFF{0}^000000?\nPara informações relacionadas, consulte <TIPBOX>Agência Ilusional<INFO>9126</INFO></TIPBOX>.",
         "es-ES": "[Lime Evenor]\n¿Deseas continuar con la misión {0}?\nPara información relacionada, consulta <TIPBOX>Equipo de Investigación<INFO>9126</INFO></TIPBOX>."
     },
     "n6UyDg": {
         "en-US": "^CCCCCCMission 4 - Join the Investigation Team - In Progress!^000000",
-        "pt-BR": "^CCCCCCMissão 4 - Registrar-se na Equipe de Investigação - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[4] Agência Ilusional^000000",
         "es-ES": "^CCCCCCMisión 4 - Registrarse en el Equipo de Investigación - ¡En Progreso!^000000"
     },
     "oKUyDg": {
         "en-US": "[Lime Evenor]\nWould you like to proceed with the {0} quest?\nFor related information, please refer to <TIPBOX>Illusion of Moonlight<INFO>9086</INFO></TIPBOX>.",
-        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão {0}?\nPara informações relacionadas, consulte <TIPBOX>Ilusão da Lua<INFO>9086</INFO></TIPBOX>.",
+        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão ^4D4DFF{0}^000000?\nPara informações relacionadas, consulte <TIPBOX>Ilusão da Lua<INFO>9086</INFO></TIPBOX>.",
         "es-ES": "[Lime Evenor]\n¿Deseas continuar con la misión {0}?\nPara información relacionada, consulta <TIPBOX>Ilusión de la Luna<INFO>9086</INFO></TIPBOX>."
     },
     "oaUyDg": {
         "en-US": "[Lime Evenor]\nUnfortunately, your level is too low to undertake this mission.\n^4D4DFFThis mission is recommended for Level 120 or higher.\nWould you like to check another Booster Mission?",
-        "pt-BR": "[Lenore]\nInfelizmente, seu nível é muito baixo para realizar esta missão.\n^4D4DFFEsta missão é recomendada para personagens de Nível 120 ou superior.\nGostaria de ver outra Missão de Evolução?",
+        "pt-BR": "[Lenore]\nInfelizmente, seu nível é muito baixo para realizar esta missão.\n^4D4DFFEsta missão é recomendada para personagens de Nível 120 ou superior.^000000\nGostaria de ver outras missões?",
         "es-ES": "[Lime Evenor]\nLamentablemente, tu nivel es demasiado bajo para realizar esta misión.\n^4D4DFFEsta misión recomienda Nivel 120 o superior.\n¿Te gustaría ver otra Misión de Evolución?"
     },
     "oqUyDg": {
         "en-US": "[Lime Evenor]\nWould you like to proceed with the {0} quest?\nFor related information, please refer to <TIPBOX>Illusion of Frozen<INFO>9088</INFO></TIPBOX>.",
-        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão {0}?\nPara informações relacionadas, consulte <TIPBOX>Ilusão do Gelo<INFO>9088</INFO></TIPBOX>.",
+        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão ^4D4DFF{0}^000000?\nPara informações relacionadas, consulte <TIPBOX>Ilusão do Gelo<INFO>9088</INFO></TIPBOX>.",
         "es-ES": "[Lime Evenor]\n¿Deseas continuar con la misión {0}?\nPara información relacionada, consulta <TIPBOX>Ilusión del Hielo<INFO>9088</INFO></TIPBOX>."
     },
     "o6UyDg": {
         "en-US": "[Lime Evenor]\nWould you like to proceed with the {0} quest?\nFor related information, please refer to <TIPBOX>MD Ghost Palace (120)<INFO>7132</INFO></TIPBOX>.",
-        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão {0}?\nPara informações relacionadas, consulte <TIPBOX>Instância: Palácio das Mágoas<INFO>7132</INFO></TIPBOX>.",
+        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão ^4D4DFF{0}^000000?\nPara informações relacionadas, consulte <TIPBOX>Palácio das Mágoas<INFO>7132</INFO></TIPBOX>.",
         "es-ES": "[Lime Evenor]\n¿Deseas continuar con la misión {0}?\nPara información relacionada, consulta <TIPBOX>Instancia \"Palacio Fantasma\" (120)<INFO>7132</INFO></TIPBOX>."
     },
     "pKUyDg": {
         "en-US": "^CCCCCCMission 7 - Challenge MD Ghost Palace - In Progress!^000000",
-        "pt-BR": "^CCCCCCMissão 7 - Completar Instância \"Palácio das Mágoas\" - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[7] Palácio das Mágoas^000000",
         "es-ES": "^CCCCCCMisión 7 - Desafiar Instancia \"Palacio Fantasma\" - ¡En Progreso!^000000"
     },
     "paUyDg": {
         "en-US": "[Lime Evenor]\nUnfortunately, your level is too low to undertake this mission.\n^4D4DFFThis mission is recommended for Level 130 or higher.\nWould you like to check another Booster Mission?",
-        "pt-BR": "[Lenore]\nInfelizmente, seu nível é muito baixo para realizar esta missão.\n^4D4DFFEsta missão é recomendada para personagens de Nível 130 ou superior.\nGostaria de ver outra Missão de Evolução?",
+        "pt-BR": "[Lenore]\nInfelizmente, seu nível é muito baixo para realizar esta missão.\n^4D4DFFEsta missão é recomendada para personagens de Nível 130 ou superior.^000000\nGostaria de ver outras missões?",
         "es-ES": "[Lime Evenor]\nLamentablemente, tu nivel es demasiado bajo para realizar esta misión.\n^4D4DFFEsta misión recomienda Nivel 130 o superior.\n¿Te gustaría ver otra Misión de Evolución?"
     },
     "pqUyDg": {
         "en-US": "[Lime Evenor]\nWould you like to proceed with the {0} quest?\nFor related information, please refer to <TIPBOX>Old Glastheim (130)<INFO>7104</INFO></TIPBOX>.",
-        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão {0}?\nPara informações relacionadas, consulte <TIPBOX>Instância: A Maldição de Glastheim<INFO>7104</INFO></TIPBOX>.",
+        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão ^4D4DFF{0}^000000?\nPara informações relacionadas, consulte <TIPBOX>A Maldição de Glastheim<INFO>7104</INFO></TIPBOX>.",
         "es-ES": "[Lime Evenor]\n¿Deseas continuar con la misión {0}?\nPara información relacionada, consulta <TIPBOX>Antigua Glastheim (130)<INFO>7104</INFO></TIPBOX>."
     },
     "p6UyDg": {
         "en-US": "^CCCCCCMission 8 - Challenge MD Old Glastheim - In Progress!^000000",
-        "pt-BR": "^CCCCCCMissão 8 - Completar Instância \"Maldição de Glastheim\" - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[8] Concluir A Maldição de Glastheim^000000",
         "es-ES": "^CCCCCCMisión 8 - Completar Instancia: Antigua Glastheim - ¡En Progreso!^000000"
     },
     "qKUyDg": {
         "en-US": "[Lime Evenor]\nWould you like to proceed with the {0} quest?\nFor related information, please refer to <TIPBOX>Illusion of Vampire<INFO>9087</INFO></TIPBOX>.",
-        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão {0}?\nPara informações relacionadas, consulte <TIPBOX>Ilusão do Vampiro<INFO>9087</INFO></TIPBOX>.",
+        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão ^4D4DFF{0}^000000?\nPara informações relacionadas, consulte <TIPBOX>Ilusão do Vampiro<INFO>9087</INFO></TIPBOX>.",
         "es-ES": "[Lime Evenor]\n¿Deseas continuar con la misión {0}?\nPara información relacionada, consulta <TIPBOX>Ilusión del Vampiro<INFO>9087</INFO></TIPBOX>."
     },
     "qaUyDg": {
         "en-US": "[Lime Evenor]\nUnfortunately, your level is too low to undertake this mission.\n^4D4DFFThis mission is recommended for Level 150 or higher.\nWould you like to check another Booster Mission?",
-        "pt-BR": "[Lenore]\nInfelizmente, seu nível é muito baixo para realizar esta missão.\n^4D4DFFEsta missão é recomendada para personagens de Nível 150 ou superior.\nGostaria de ver outra Missão de Evolução?",
+        "pt-BR": "[Lenore]\nInfelizmente, seu nível é muito baixo para realizar esta missão.\n^4D4DFFEsta missão é recomendada para personagens de Nível 150 ou superior.^000000\nGostaria de ver outras missões?",
         "es-ES": "[Lime Evenor]\nLamentablemente, tu nivel es demasiado bajo para realizar esta misión.\n^4D4DFFEsta misión recomienda Nivel 150 o superior.\n¿Te gustaría ver otra Misión de Evolución?"
     },
     "qqUyDg": {
         "en-US": "[Lime Evenor]\nWould you like to proceed with the {0} quest?\nFor related information, please refer to <TIPBOX>Illusion of Turtle<INFO>9089</INFO></TIPBOX>.",
-        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão {0}?\nPara informações relacionadas, consulte <TIPBOX>Ilusão da Tartaruga<INFO>9089</INFO></TIPBOX>.",
+        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão ^4D4DFF{0}^000000?\nPara informações relacionadas, consulte <TIPBOX>Ilusão da Tartaruga<INFO>9089</INFO></TIPBOX>.",
         "es-ES": "[Lime Evenor]\n¿Deseas continuar con la misión {0}?\nPara información relacionada, consulta <TIPBOX>Ilusión de la Tortuga<INFO>9089</INFO></TIPBOX>."
     },
     "q6UyDg": {
         "en-US": "[Lime Evenor]\nWould you like to proceed with the {0} quest?\nFor related information, please refer to <TIPBOX>Illusion of Teddy Bear<INFO>9090</INFO></TIPBOX>.",
-        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão {0}?\nPara informações relacionadas, consulte <TIPBOX>Ilusão do Ursinho<INFO>9090</INFO></TIPBOX>.",
+        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão ^4D4DFF{0}^000000?\nPara informações relacionadas, consulte <TIPBOX>Ilusão do Ursinho<INFO>9090</INFO></TIPBOX>.",
         "es-ES": "[Lime Evenor]\n¿Deseas continuar con la misión {0}?\nPara información relacionada, consulta <TIPBOX>Ilusión del Osito<INFO>9090</INFO></TIPBOX>."
     },
     "rKUyDg": {
         "en-US": "[Lime Evenor]\nUnfortunately, your level is too low to undertake this mission.\n^4D4DFFThis mission is recommended for Level 160 or higher.\nWould you like to check another Booster Mission?",
-        "pt-BR": "[Lenore]\nInfelizmente, seu nível é muito baixo para realizar esta missão.\n^4D4DFFEsta missão é recomendada para personagens de Nível 160 ou superior.\nGostaria de ver outra Missão de Evolução?",
+        "pt-BR": "[Lenore]\nInfelizmente, seu nível é muito baixo para realizar esta missão.\n^4D4DFFEsta missão é recomendada para personagens de Nível 160 ou superior.^000000\nGostaria de ver outras missões?",
         "es-ES": "[Lime Evenor]\nLamentablemente, tu nivel es demasiado bajo para realizar esta misión.\n^4D4DFFEsta misión recomienda Nivel 160 o superior.\n¿Te gustaría ver otra Misión de Evolución?"
     },
     "raUyDg": {
         "en-US": "[Lime Evenor]\nWould you like to proceed with the {0} quest?\nFor related information, please refer to <TIPBOX>▷Illusion of Luanda<INFO>9091</INFO></TIPBOX>.",
-        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão {0}?\nPara informações relacionadas, consulte <TIPBOX>Ilusão de Luanda<INFO>9091</INFO></TIPBOX>.",
+        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão ^4D4DFF{0}^000000?\nPara informações relacionadas, consulte <TIPBOX>Ilusão de Luanda<INFO>9091</INFO></TIPBOX>.",
         "es-ES": "[Lime Evenor]\n¿Deseas continuar con la misión {0}?\nPara información relacionada, consulta <TIPBOX>Ilusión de Luanda<INFO>9091</INFO></TIPBOX>."
     },
     "rqUyDg": {
         "en-US": "[Lime Evenor]\nWould you like to proceed with the {0} quest?\nFor related information, please refer to <TIPBOX>▷Illusion of Twins<INFO>9157</INFO></TIPBOX>.",
-        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão {0}?\nPara informações relacionadas, consulte <TIPBOX>Ilusão das Gêmeas<INFO>9157</INFO></TIPBOX>.",
+        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão ^4D4DFF{0}^000000?\nPara informações relacionadas, consulte <TIPBOX>Ilusão das Gêmeas<INFO>9157</INFO></TIPBOX>.",
         "es-ES": "[Lime Evenor]\n¿Deseas continuar con la misión {0}?\nPara información relacionada, consulta <TIPBOX>Ilusión de las Gemelas<INFO>9157</INFO></TIPBOX>."
     },
     "r6UyDg": {
         "en-US": "[Lime Evenor]\nWould you like to proceed with the {0} quest?\nFor related information, please refer to <TIPBOX>Old Glastheim Advanced (160)<INFO>7105</INFO></TIPBOX>.",
-        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão {0}?\nPara informações relacionadas, consulte <TIPBOX>Instância: Glastheim Sombria (160)<INFO>7105</INFO></TIPBOX>.",
+        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão ^4D4DFF{0}^000000?\nPara informações relacionadas, consulte <TIPBOX>Glastheim Sombria<INFO>7105</INFO></TIPBOX>.",
         "es-ES": "[Lime Evenor]\n¿Deseas continuar con la misión {0}?\nPara información relacionada, consulta <TIPBOX>Glastheim Sombría (160)<INFO>7105</INFO></TIPBOX>."
     },
     "sKUyDg": {
         "en-US": "[Lime Evenor]\nUnfortunately, your level is too low to undertake this mission.\n^4D4DFFThis mission is recommended for Level 170 or higher.\nWould you like to check another Booster Mission?",
-        "pt-BR": "[Lenore]\nInfelizmente, seu nível é muito baixo para realizar esta missão.\n^4D4DFFEsta missão é recomendada para personagens de Nível 170 ou superior.\nGostaria de ver outra Missão de Evolução?",
+        "pt-BR": "[Lenore]\nInfelizmente, seu nível é muito baixo para realizar esta missão.\n^4D4DFFEsta missão é recomendada para personagens de Nível 170 ou superior.^000000\nGostaria de ver outras missões?",
         "es-ES": "[Lime Evenor]\nLamentablemente, tu nivel es demasiado bajo para realizar esta misión.\n^4D4DFFEsta misión recomienda Nivel 170 o superior.\n¿Te gustaría ver otra Misión de Evolución?"
     },
     "saUyDg": {
         "en-US": "[Lime Evenor]\nWould you like to proceed with the {0} quest?\nFor related information, please refer to <TIPBOX>Illusion of Labyrinth<INFO>9092</INFO></TIPBOX>.",
-        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão {0}?\nPara informações relacionadas, consulte <TIPBOX>Ilusão do Labirinto<INFO>9092</INFO></TIPBOX>.",
+        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão ^4D4DFF{0}^000000?\nPara informações relacionadas, consulte <TIPBOX>Ilusão do Labirinto<INFO>9092</INFO></TIPBOX>.",
         "es-ES": "[Lime Evenor]\n¿Deseas continuar con la misión {0}?\nPara información relacionada, consulta <TIPBOX>Ilusión del Laberinto<INFO>9092</INFO></TIPBOX>."
     },
     "sqUyDg": {
         "en-US": "^CCCCCCMission 15 - Investigation Team: Labyrinth - In Progress!^000000",
-        "pt-BR": "^CCCCCCMissão 15 - Equipe de Investigação: Labirinto - Em Andamento!^000000",
+        "pt-BR": "^CCCCCC[15] Investigar Ilusão do Labirinto^000000",
         "es-ES": "^CCCCCCMisión 15 - Equipo de Investigación: Laberinto - ¡En Progreso!^000000"
     },
     "s6UyDg": {
         "en-US": "[Lime Evenor]\nWould you like to proceed with the {0} quest?\nFor related information, please refer to <TIPBOX>MD EDDA Glastheim (130)<INFO>7139</INFO></TIPBOX>.",
-        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão {0}?\nPara informações relacionadas, consulte <TIPBOX>Instância: Edda de Glastheim (130)<INFO>7139</INFO></TIPBOX>.",
+        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão ^4D4DFF{0}^000000?\nPara informações relacionadas, consulte <TIPBOX>Edda de Glastheim<INFO>7139</INFO></TIPBOX>.",
         "es-ES": "[Lime Evenor]\n¿Deseas continuar con la misión {0}?\nPara información relacionada, consulta <TIPBOX>Instancia Edda de Glastheim (130)<INFO>7139</INFO></TIPBOX>."
     },
     "tKUyDg": {
         "en-US": "[Lime Evenor]\nWould you like to proceed with the {0} quest?\nFor related information, please refer to <TIPBOX>MD EDDA Biological Laboratory - Path of Expedition (170)<INFO>7140</INFO></TIPBOX>.",
-        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão {0}?\nPara informações relacionadas, consulte <TIPBOX>Instância: Edda Arunafeltz (170)<INFO>7140</INFO></TIPBOX>.",
+        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão ^4D4DFF{0}^000000?\nPara informações relacionadas, consulte <TIPBOX>Edda do Biolaboratório<INFO>7140</INFO></TIPBOX>.",
         "es-ES": "[Lime Evenor]\n¿Deseas continuar con la misión {0}?\nPara información relacionada, consulta <TIPBOX>Instancia Edda Arunafeltz (170)<INFO>7140</INFO></TIPBOX>."
     },
     "taUyDg": {
         "en-US": "[Lime Evenor]\nWould you like to proceed with the {0} quest?\nFor related information, please refer to <TIPBOX>Old Glastheim Challenge Mode (170)<INFO>7106</INFO></TIPBOX>.",
-        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão {0}?\nPara informações relacionadas, consulte <TIPBOX>Instância: Maldição de Glastheim (Desafio) (170)<INFO>7106</INFO></TIPBOX>.",
+        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão ^4D4DFF{0}^000000?\nPara informações relacionadas, consulte <TIPBOX>Glastheim Infernal<INFO>7106</INFO></TIPBOX>.",
         "es-ES": "[Lime Evenor]\n¿Deseas continuar con la misión {0}?\nPara información relacionada, consulta <TIPBOX>Antigua Glastheim (Desafío) (170)<INFO>7106</INFO></TIPBOX>."
     },
     "tqUyDg": {
         "en-US": "[Lime Evenor]\nUnfortunately, your level is too low to undertake this mission.\n^4D4DFFThis mission is recommended for Level 180 or higher.\nWould you like to check another Booster Mission?",
-        "pt-BR": "[Lenore]\nInfelizmente, seu nível é muito baixo para realizar esta missão.\n^4D4DFFEsta missão é recomendada para personagens de Nível 180 ou superior.\nGostaria de ver outra Missão de Evolução?",
+        "pt-BR": "[Lenore]\nInfelizmente, seu nível é muito baixo para realizar esta missão.\n^4D4DFFEsta missão é recomendada para personagens de Nível 180 ou superior.^000000\nGostaria de ver outras missões?",
         "es-ES": "[Lime Evenor]\nLamentablemente, tu nivel es demasiado bajo para realizar esta misión.\n^4D4DFFEsta misión recomienda Nivel 180 o superior.\n¿Te gustaría ver otra Misión de Evolución?"
     },
     "t6UyDg": {
         "en-US": "[Lime Evenor]\nWould you like to proceed with the {0} quest?\nFor related information, please refer to <TIPBOX>Illusion of Underwater<INFO>9093</INFO></TIPBOX>.",
-        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão {0}?\nPara informações relacionadas, consulte <TIPBOX>Ilusão do Mar<INFO>9093</INFO></TIPBOX>.",
+        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão ^4D4DFF{0}^000000?\nPara informações relacionadas, consulte <TIPBOX>Ilusão do Mar<INFO>9093</INFO></TIPBOX>.",
         "es-ES": "[Lime Evenor]\n¿Deseas continuar con la misión {0}?\nPara información relacionada, consulta <TIPBOX>Ilusión Submarina<INFO>9093</INFO></TIPBOX>."
     },
     "uKUyDg": {
         "en-US": "[Lime Evenor]\nUnfortunately, your level is too low to undertake this mission.\n^4D4DFFThis mission is recommended for Level 210 or higher.\nWould you like to check another Booster Mission?",
-        "pt-BR": "[Lenore]\nInfelizmente, seu nível é muito baixo para realizar esta missão.\n^4D4DFFEsta missão é recomendada para personagens de Nível 210 ou superior.\nGostaria de ver outra Missão de Evolução?",
+        "pt-BR": "[Lenore]\nInfelizmente, seu nível é muito baixo para realizar esta missão.\n^4D4DFFEsta missão é recomendada para personagens de Nível 210 ou superior.^000000\nGostaria de ver outras missões?",
         "es-ES": "[Lime Evenor]\nLamentablemente, tu nivel es demasiado bajo para realizar esta misión.\n^4D4DFFEsta misión recomienda Nivel 210 o superior.\n¿Te gustaría ver otra Misión de Evolución?"
     },
     "uaUyDg": {
         "en-US": "[Lime Evenor]\nWould you like to proceed with the {0} quest?\nFor related information, please refer to <TIPBOX>MD Geffen Night Arena (210)<INFO>5001</INFO></TIPBOX>.",
-        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão {0}?\nPara informações relacionadas, consulte <TIPBOX>Instância: Arena Noturna (210)<INFO>5001</INFO></TIPBOX>.",
+        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão ^4D4DFF{0}^000000?\nPara informações relacionadas, consulte <TIPBOX>Arena Noturna<INFO>5001</INFO></TIPBOX>.",
         "es-ES": "[Lime Evenor]\n¿Deseas continuar con la misión {0}?\nPara información relacionada, consulta <TIPBOX>Instancia Arena Nocturna (210)<INFO>5001</INFO></TIPBOX>."
     },
     "uqUyDg": {
         "en-US": "[Lime Evenor]\nUnfortunately, your level is too low to undertake this mission.\n^4D4DFFThis mission is recommended for Level 220 or higher.\nWould you like to check another Booster Mission?",
-        "pt-BR": "[Lenore]\nInfelizmente, seu nível é muito baixo para realizar esta missão.\n^4D4DFFEsta missão é recomendada para personagens de Nível 220 ou superior.\nGostaria de ver outra Missão de Evolução?",
+        "pt-BR": "[Lenore]\nInfelizmente, seu nível é muito baixo para realizar esta missão.\n^4D4DFFEsta missão é recomendada para personagens de Nível 220 ou superior.^000000\nGostaria de ver outras missões?",
         "es-ES": "[Lime Evenor]\nLamentablemente, tu nivel es demasiado bajo para realizar esta misión.\n^4D4DFFEsta misión recomienda Nivel 220 o superior.\n¿Te gustaría ver otra Misión de Evolución?"
     },
     "u6UyDg": {
         "en-US": "[Lime Evenor]\nWould you like to proceed with the {0} quest?\nFor related information, please refer to <TIPBOX>MD Tomb of Remorse (220)<INFO>8165</INFO></TIPBOX>.",
-        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão {0}?\nPara informações relacionadas, consulte <TIPBOX>Instância: Mausoléu das Mágoas (220)<INFO>8165</INFO></TIPBOX>.",
+        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão ^4D4DFF{0}^000000?\nPara informações relacionadas, consulte <TIPBOX>Mausoléu das Mágoas<INFO>8165</INFO></TIPBOX>.",
         "es-ES": "[Lime Evenor]\n¿Deseas continuar con la misión {0}?\nPara información relacionada, consulta <TIPBOX>Instancia Mausoleo Fantasma (220)<INFO>8165</INFO></TIPBOX>."
     },
     "vKUyDg": {
         "en-US": "[Lime Evenor]\nUnfortunately, your level is too low to undertake this mission.\n^4D4DFFThis mission is recommended for Level 240 or higher.\nWould you like to check another Booster Mission?",
-        "pt-BR": "[Lenore]\nInfelizmente, seu nível é muito baixo para realizar esta missão.\n^4D4DFFEsta missão é recomendada para personagens de Nível 240 ou superior.\nGostaria de ver outra Missão de Evolução?",
+        "pt-BR": "[Lenore]\nInfelizmente, seu nível é muito baixo para realizar esta missão.\n^4D4DFFEsta missão é recomendada para personagens de Nível 240 ou superior.^000000\nGostaria de ver outras missões?",
         "es-ES": "[Lime Evenor]\nLamentablemente, tu nivel es demasiado bajo para realizar esta misión.\n^4D4DFFEsta misión recomienda Nivel 240 o superior.\n¿Te gustaría ver otra Misión de Evolución?"
     },
     "vaUyDg": {
         "en-US": "[Lime Evenor]\nWould you like to proceed with the {0} quest?\nFor related information, please refer to <TIPBOX>MD Constellation Tower (240)<INFO>5002</INFO></TIPBOX>.",
-        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão {0}?\nPara informações relacionadas, consulte <TIPBOX>Instância: A Torre da Constelação (240)<INFO>5002</INFO></TIPBOX>.",
+        "pt-BR": "[Lenore]\nDeseja prosseguir com a missão ^4D4DFF{0}^000000?\nPara informações relacionadas, consulte <TIPBOX>Torre da Constelação<INFO>5002</INFO></TIPBOX>.",
         "es-ES": "[Lime Evenor]\n¿Deseas continuar con la misión {0}?\nPara información relacionada, consulta <TIPBOX>Instancia Torre de la Constelación (240)<INFO>5002</INFO></TIPBOX>."
     },
     "vqUyDg": {
         "en-US": "[Lime Evenor]\nDo you need combat requests for leveling up?\nIf you look around in various regions, there are many residents who need help from an adventurer.\nPlease listen to their requests or visit the Eden Group.",
-        "pt-BR": "[Lenore]\nVocê precisa de missões para subir de nível?\nSe você procurar em volta, há muitos moradores que precisam da ajuda de um aventureiro.\nPor favor, ouça os pedidos deles ou visite o Grupo Éden.",
+        "pt-BR": "[Lenore]\nVocê precisa de missões para subir de nível?\nSe você procurar em volta, há muitos moradores que precisam da ajuda.\nPor favor, ouça os pedidos deles ou visite o Grupo do Éden.",
         "es-ES": "[Lime Evenor]\n¿Necesitas solicitudes de combate para subir de nivel?\nSi miras alrededor de varias regiones, hay muchos residentes que necesitan la ayuda de un aventurero.\nPor favor, escucha sus solicitudes o visita el Grupo del Edén."
     },
     "v6UyDg": {
         "en-US": "[Lime Evenor]\nThe Eden Group gathers hunting requests from each region and provides them all at once.\nYou can choose requests that match your level, so please check the available requests.",
-        "pt-BR": "[Lenore]\nO Grupo Éden reúne pedidos de caça de cada região e os fornece todos de uma vez.\nVocê pode escolher pedidos que correspondam ao seu nível, então verifique os pedidos disponíveis.",
+        "pt-BR": "[Lenore]\nO Grupo do Éden reúne pedidos de caça de cada região e os fornece todos de uma vez.\nVocê pode escolher pedidos que correspondam ao seu nível, então verifique os pedidos disponíveis.",
         "es-ES": "[Lime Evenor]\nEl Grupo del Edén reúne solicitudes de caza de cada región y las proporciona todas a la vez.\nPuedes elegir solicitudes que se adapten a tu nivel, así que verifica las solicitudes disponibles."
     },
     "wKUyDg": {
         "en-US": "[Lime Evenor]\nYou can go to the Eden Group by using the Eden Group Teleporter in each city or the 'Eden Group Mark'.\nIf you're curious, try using the 'Eden Group Mark'.",
-        "pt-BR": "[Lenore]\nVocê pode ir ao Grupo Éden através do Representante do Grupo Éden em cada cidade ou usando o 'Emblema do Éden'.\nSe estiver curioso, tente usar o 'Emblema do Éden'.",
+        "pt-BR": "[Lenore]\nVocê pode ir ao Grupo do Éden através da Oficial do Grupo do Éden em cada cidade ou usando o 'Emblema do Éden'.\nSe tiver curiosidade, tente usar o 'Emblema do Éden'.",
         "es-ES": "[Lime Evenor]\nPuedes ir al Grupo del Edén usando el Teletransportador del Grupo del Edén en cada ciudad o la 'Marca del Edén'.\nSi tienes curiosidad, intenta usar la 'Marca del Edén'."
     },
     "waUyDg": {
@@ -1316,47 +1316,47 @@
     },
     "x6UyDg": {
         "en-US": "[Lime Evenor]\nYou can enchant Booster Weapons and Booster Costumes.\nYour level must be ^4D4DFF100 or higher^000000 to proceed with the enchant.\nPlease keep this in mind.",
-        "pt-BR": "[Lenore]\nVocê pode encantar Armas e Equipamentos de Evolução.\nSeu nível deve ser ^4D4DFF100 ou superior^000000 para prosseguir com o encantamento.\nPor favor, tenha isso em mente.",
+        "pt-BR": "[Lenore]\nVocê pode encantar Armas e Equipamentos de Apoio.\nSeu nível deve ser ^4D4DFF100 ou superior^000000 para prosseguir com o encantamento.\nPor favor, tenha isso em mente.",
         "es-ES": "[Lime Evenor]\nPuedes encantar Armas de Evolución y Equipos de Evolución.\nTu nivel debe ser ^4D4DFF100 o superior^000000 para realizar el encantamiento.\nPor favor, tenlo en cuenta."
     },
     "yKUyDg": {
         "en-US": "[Lime Evenor]\nYou can grant special options to Booster Weapons and Booster Costume items through enchanting.\nEnchanting is possible if you are ^4D4DFFLevel 100 or higher^000000, and enchanting may require separate items.",
-        "pt-BR": "[Lenore]\nVocê pode conceder opções especiais a Armas e Equipamentos de Evolução através de encantamento.\nO encantamento é possível se você for ^4D4DFFNível 100 ou superior^000000, e o processo de encantamento poderá exigir itens adicionais.",
+        "pt-BR": "[Lenore]\nVocê pode conceder opções especiais a Armas e Equipamentos de Evolução através de encantamento.\nO encantamento é possível se você for ^4D4DFFnível 100 ou superior^000000, e o processo de encantamento poderá exigir itens adicionais.",
         "es-ES": "[Lime Evenor]\nPuedes otorgar opciones especiales a Armas de Evolución y Equipos de Evolución mediante el encantamiento.\nEl encantamiento es posible si tienes ^4D4DFFNivel 100 o superior^000000, y puede requerir objetos adicionales."
     },
     "yaUyDg": {
         "en-US": "Booster Weapon Enchant",
-        "pt-BR": "Encantamento de Arma de Evolução",
+        "pt-BR": "Encantar Arma de Apoio",
         "es-ES": "Encantamiento de Arma de Evolución"
     },
     "yqUyDg": {
         "en-US": "Booster Costume Enchant - Headgear",
-        "pt-BR": "Encantamento de Equipamento de Evolução - Equipamento para Cabeça",
+        "pt-BR": "Encantar Visual inicial",
         "es-ES": "Encantamiento de Equipo de Evolución - Equipo para Cabeza"
     },
     "y6UyDg": {
         "en-US": "Booster Costume Enchant - Garment",
-        "pt-BR": "Encantamento de Equipamento de Evolução - Capa",
+        "pt-BR": "Encantar Mochila Estudantil",
         "es-ES": "Encantamiento de Traje de Evolución - Capa"
     },
     "zKUyDg": {
         "en-US": "[Lime Evenor]\nYou can grant stats to the Booster Weapon you possess.",
-        "pt-BR": "[Lenore]\nVocê pode conceder atributos à Arma de Evolução que possui.",
+        "pt-BR": "[Lenore]\nVocê pode conceder encantos à Arma de Apoio que possui.",
         "es-ES": "[Lime Evenor]\nPuedes otorgar atributos al Arma de Evolución que posees."
     },
     "zaUyDg": {
         "en-US": "[Lime Evenor]\nYou can enchant the Booster Costume Enchant - Headgear obtained from Booster Boxes.",
-        "pt-BR": "[Lenore]\nVocê pode encantar o Equipamento de Evolução - Equipamento para Cabeça obtido nas Caixas Evolutivas.",
+        "pt-BR": "[Lenore]\nVocê pode encantar os visuais de apoio dados inicialmente. São visuais que equipam 3 espaços.",
         "es-ES": "[Lime Evenor]\nPuedes encantar el Equipo de Evolución - Equipo para Cabeza obtenido en las Cajas Evolutivas."
     },
     "zqUyDg": {
         "en-US": "[Lime Evenor]\nYou can enchant the Booster Costume Enchant - Garment obtained from Booster Boxes.",
-        "pt-BR": "[Lenore]\nVocê pode encantar o Equipamento de Evolução - Capa obtido nas Caixas Evolutivas.",
+        "pt-BR": "[Lenore]\nVocê pode encantar o visual Mochila Estudantil de qualquer cor.",
         "es-ES": "[Lime Evenor]\nPuedes encantar el Equipo de Evolución - Capa obtenido en las Cajas Evolutivas."
     },
     "z6UyDg": {
         "en-US": "[Lime Evenor]\nWould you like to use a Level Up Ticket?\nSorry, but it cannot be used while a Homunculus is summoned.\nTo receive full EXP, please cancel the summoning of a Homunculus' before using it.",
-        "pt-BR": "[Lenore]\nDeseja usar um Cupom de Nível?\nDesculpe, mas não pode ser usado enquanto um Homúnculo estiver presente.\nPara receber todos os pontos de experiência, cancele a invocação do Homúnculo antes de usar.",
+        "pt-BR": "[Lenore]\nDeseja usar um Cupom de Nível?\nDesculpe, mas não pode ser usado enquanto um Homúnculo estiver presente.\nPara receber todos os pontos de experiência, vaporize seu Homúnculo antes de usar.",
         "es-ES": "[Lime Evenor]\n¿Deseas usar un Cupón de Nivel?\nLo siento, pero no se puede usar mientras un Homúnculo esté invocado.\nPara recibir EXP completa, por favor cancela la invocación del Homúnculo antes de usarlo."
     },
     "0KUyDg": {
@@ -1416,7 +1416,7 @@
     },
     "26UyDg": {
         "en-US": "[Lime Evenor]\nYou currently have no usable Level Up Tickets.",
-        "pt-BR": "[Lenore]\nVocê não tem Cupons de Nível utilizáveis no momento.",
+        "pt-BR": "[Lenore]\nVocê não tem Cupons de Nível no momento.",
         "es-ES": "[Lime Evenor]\nNo tienes Cupones de Nivel utilizables en este momento."
     },
     "3KUyDg": {
@@ -1431,7 +1431,7 @@
     },
     "3qUyDg": {
         "en-US": "[Lime Evenor]\nI will use 1 {0} you possess to raise your level.\nCongratulations on leveling up.",
-        "pt-BR": "[Lenore]\nVou usar 1 {0} que você possui para aumentar seu nível.\nParabéns por subir de nível.",
+        "pt-BR": "[Lenore]\nVou usar 1x ^4D4DFF{Nv.UpTD}^000000 que você possui para aumentar seu nível.\nParabéns por subir de nível.",
         "es-ES": "[Lime Evenor]\nUsaré 1 {0} que posees para aumentar tu nivel.\nFelicidades por subir de nivel."
     },
     "36UyDg": {
@@ -1446,17 +1446,17 @@
     },
     "4aUyDg": {
         "en-US": "Basic Information Guide",
-        "pt-BR": "Guia de Informações Básicas",
+        "pt-BR": "Informações Básicas",
         "es-ES": "Guía de Información Básica"
     },
     "4qUyDg": {
         "en-US": "How to Move Between Regions",
-        "pt-BR": "Como se mover entre regiões",
+        "pt-BR": "Mover entre mapas",
         "es-ES": "Cómo Moverse Entre Regiones"
     },
     "46UyDg": {
         "en-US": "Move to Prontera Convenience Center",
-        "pt-BR": "Mover para o Centro de Conveniência de Prontera",
+        "pt-BR": "Ir ao Centro de Apoio",
         "es-ES": "Mover al Centro de Conveniencia de Prontera"
     },
     "5KUyDg": {
@@ -1481,17 +1481,17 @@
     },
     "6KUyDg": {
         "en-US": "About Promotion Costumes",
-        "pt-BR": "Sobre Equipamentos de Promoção",
+        "pt-BR": "Sobre equipamentos de apoio",
         "es-ES": "Sobre Equipos de Promoción"
     },
     "6aUyDg": {
         "en-US": "Card and Enchant Combination",
-        "pt-BR": "Encantamento e Combos de Cartas",
+        "pt-BR": "Encantamentos e Cartas",
         "es-ES": "Encantamiento y Combos de Cartas"
     },
     "6qUyDg": {
         "en-US": "Hunting Ground Search",
-        "pt-BR": "Busca pelo Local de Caça",
+        "pt-BR": "Busca por um local de caça",
         "es-ES": "Búsqueda de Lugar de Caza"
     },
     "66UyDg": {
@@ -1506,22 +1506,22 @@
     },
     "7aUyDg": {
         "en-US": "[Lime Evenor]\nCostume items received through the promotion can be granted additional stats through special enchanting.",
-        "pt-BR": "[Lenore]\nEquipamentos conseguidos através da promoção podem receber atributos adicionais através de encantamento especial.",
+        "pt-BR": "[Lenore]\nEquipamentos conseguidos através da promoção podem receber encantos adicionais através de encantamento especial.",
         "es-ES": "[Lime Evenor]\nLos equipos recibidos por la promoción pueden recibir atributos adicionales mediante encantamiento especial."
     },
     "7qUyDg": {
         "en-US": "[Lime Evenor]\nIf you need enchants for Booster Costumes, I can provide support, so please request it anytime.",
-        "pt-BR": "[Lenore]\nSe você precisar de encantamentos para os Equipamentos de Evolução, eu posso fornecer, então sinta-se à vontade em solicitar.",
+        "pt-BR": "[Lenore]\nSe você precisar de encantamentos para os Equipamentos de Apoio, eu posso fornecer, então sinta-se à vontade em solicitar.",
         "es-ES": "[Lime Evenor]\nSi necesitas encantamiento para Equipos de Evolución, yo ofrezco soporte, así que solicítalo en cualquier momento."
     },
     "76UyDg": {
         "en-US": "[Lime Evenor]\nWhen you defeat monsters, you can occasionally obtain 'Cards'.\nThese 'Cards' can be equipped to equipment items with slots to add stats.",
-        "pt-BR": "[Lenore]\nQuando você derrota monstros, ocasionalmente poderá obter 'Cartas'.\nEssas 'Cartas' podem ser equipadas em equipamentos com slots para adicionar atributos.",
+        "pt-BR": "[Lenore]\nQuando você derrota monstros, ocasionalmente poderá obter 'Cartas'.\nEssas 'Cartas' podem ser equipadas em equipamentos com slots para adicionar efeitos.",
         "es-ES": "[Lime Evenor]\nCuando derrotas monstruos, ocasionalmente puedes obtener 'Cartas'.\nEstas 'Cartas' se pueden equipar en equipos con slots para añadir atributos."
     },
     "8KUyDg": {
         "en-US": "[Lime Evenor]\nEach card has different stats, so if there is a card with the stats you want, try equipping it to a weapon or armor.",
-        "pt-BR": "[Lenore]\nCada carta tem atributos diferentes, então se houver uma carta com os atributos que você deseja, tente equipá-la em uma arma ou armadura.",
+        "pt-BR": "[Lenore]\nCada carta tem efeitos diferentes, então se houver uma carta com os efeitos que você deseja, tente equipá-la em uma arma ou armadura.",
         "es-ES": "[Lime Evenor]\nCada carta tiene atributos diferentes, así que si hay una carta con los atributos que deseas, intenta equiparla en un arma o armadura."
     },
     "8aUyDg": {
@@ -1531,12 +1531,12 @@
     },
     "8qUyDg": {
         "en-US": "[Lime Evenor]\nYou can also grant specific stats to equipment through 'Enchants' rather than cards.\nThis promotion also provides special exclusive 'Enchants'.",
-        "pt-BR": "[Lenore]\nVocê também pode conceder atributos específicos a equipamentos através de 'Encantamento' em vez de cartas.\nEsta promoção também oferece 'Encantamentos' exclusivos especiais.",
+        "pt-BR": "[Lenore]\nVocê também pode conceder efeitos específicos a equipamentos através de 'Encantamento' em vez de cartas.\nNós também oferecemos 'Encantamentos' exclusivos especiais.",
         "es-ES": "[Lime Evenor]\nTambién puedes otorgar atributos específicos a equipos mediante 'Encantamiento' en lugar de cartas.\nEsta promoción también ofrece 'Encantamientos' exclusivos especiales."
     },
     "86UyDg": {
         "en-US": "[Lime Evenor]\nIf you have completed Episode 17.1, you can do ^4D4DFFBooster Illusion Enchant^000000.\nEnchanting [Booster] Illusion Equipment is possible through <NAVI>[RS26-1]<INFO>sp_cor,98,136,0,101,0</INFO></NAVI>, so please go take a look.",
-        "pt-BR": "[Lenore]\nSe você completou o Episódio 17.1, poderá realizar o ^4D4DFFEncantamento de Evolução de Ilusión^000000.\nO encantamento de equipamentos Illusion é possível através de <NAVI>[RS26-1]<INFO>sp_cor,98,136,0,101,0</INFO></NAVI>, então vá dar uma conferida.",
+        "pt-BR": "[Lenore]\nSe você completou o Episódio 17.1, poderá realizar o ^4D4DFFencantamento dos Equipamentos Ilusión^000000.\nO encantamento de equipamentos Ilusión é possível através do <NAVI>[Encantador]<INFO>sp_cor,98,136,0,101,0</INFO></NAVI>, então vá dar uma conferida.",
         "es-ES": "[Lime Evenor]\nSi has completado el Episodio 17.1, puedes hacer ^4D4DFFEncantamiento de Evolución de Ilusión^000000.\nEl encantamiento de equipos Ilusión es posible a través de <NAVI>[RS26-1]<INFO>sp_cor,98,136,0,101,0</INFO></NAVI>, así que por favor ve a echar un vistazo."
     },
     "9KUyDg": {
@@ -1556,7 +1556,7 @@
     },
     "96UyDg": {
         "en-US": "[Lime Evenor]\nAfter opening the World Map with ^4D4DFFView World (Ctrl + `)^000000, select the desired region.\nThere is also a way to move using a ^4D4DFFPassport^000000 or specific currency.",
-        "pt-BR": "[Lenore]\nDepois de abrir o Mapa com o botão ^4D4DFFMapa-Múndi (Ctrl + `)^000000, selecione a região desejada.\nVocê também poderá se mover usando um ^4D4DFFPassaporte^000000 ou uma moeda específica.",
+        "pt-BR": "[Lenore]\nDepois de abrir o Mapa com o botão ^4D4DFFMapa-Múndi (Ctrl + `)^000000, selecione a região desejada.\nVocê também poderá se mover usando um ^4D4DFFPassaporte^000000 ou MiauMiau.",
         "es-ES": "[Lime Evenor]\nDespués de abrir el Mapa Mundial con ^4D4DFFVer Mundo (Ctrl + `)^000000, selecciona la región deseada y luego\ntambién hay una forma de moverse usando un ^4D4DFFBoleto de Viaje Mundial^000000 o moneda específica."
     },
     "+KUyDg": {
@@ -1571,22 +1571,22 @@
     },
     "+qUyDg": {
         "en-US": "[Lime Evenor]\nI think you should first visit the Criatura Academy in Izlude.\nThe Creature Academy provides various assistance needed for adventures, so I will guide you there.",
-        "pt-BR": "[Lenore]\nAcho que você deve primeiro visitar a Academia Criatura em Izlude.\nA Academia Criatura fornece várias assistências que você precisará para suas aventuras, então vou guiá-lo até lá.",
+        "pt-BR": "[Lenore]\nAcho que você deve primeiro visitar a Academia Criatura em Izlude.\nA Academia Criatura fornece várias assistências que você precisará para suas aventuras, então vou guiar você até lá.",
         "es-ES": "[Lime Evenor]\nCreo que deberías visitar primero la Academia de Criaturas en Izlude.\nLa Academia de Criaturas proporciona varias asistencias necesarias para las aventuras, así que te guiaré hasta allí."
     },
     "+6UyDg": {
         "en-US": "Move to Izlude",
-        "pt-BR": "Mover-se para Izlude",
+        "pt-BR": "Ir para Izlude",
         "es-ES": "Mover a Izlude"
     },
     "/KUyDg": {
         "en-US": "Move later",
-        "pt-BR": "Ir depois",
+        "pt-BR": "Vou depois",
         "es-ES": "Mover después"
     },
     "/aUyDg": {
         "en-US": "[Lime Evenor]\nPlease go get guidance from Sprakki in Izlude.\nThere might be an opportunity for me to formally greet you.",
-        "pt-BR": "[Lenore]\nPor favor, receba a orientação de Sprakki em Izlude.\nPode haver uma oportunidade de eu cumprimentá-lo formalmente.",
+        "pt-BR": "[Lenore]\nPor favor, receba a orientação de Sprakki em Izlude.\nPode haver uma oportunidade de eu cumprimentar você formalmente.",
         "es-ES": "[Lime Evenor]\nPor favor, recibe orientación de Sprakki en Izlude.\nPuede que haya una oportunidad de que yo te salude formalmente."
     },
     "/qUyDg": {
@@ -1596,7 +1596,7 @@
     },
     "/6UyDg": {
         "en-US": "[Lime Evenor]\nShall I send you to the Prontera's Convenience Center?",
-        "pt-BR": "[Lenore]\nDevo enviá-lo ao Centro de Conveniência de Prontera?",
+        "pt-BR": "[Lenore]\nDevo enviar você ao Centro de Apoio em Prontera?",
         "es-ES": "[Lime Evenor]\n¿Debo enviarte al Centro de Conveniencia del Aventurero de Prontera?"
     },
     "AKYyDg": {
@@ -1621,12 +1621,12 @@
     },
     "BKYyDg": {
         "en-US": "I want to upgrade to Premium Booster Bell.",
-        "pt-BR": "Quero fazer a melhoria para Sino de Apoio Premium.",
+        "pt-BR": "Melhoria para o Sino Premium.",
         "es-ES": "Quiero actualizar a Campana de Apoyo Premium."
     },
     "BaYyDg": {
         "en-US": "I just want to use the regular Booster Bell.",
-        "pt-BR": "Quero continuar usando o Sino de Apoio Normal.",
+        "pt-BR": "Quero continuar com o Normal.",
         "es-ES": "Solo quiero usar la Campana de Apoyo Normal."
     },
     "BqYyDg": {

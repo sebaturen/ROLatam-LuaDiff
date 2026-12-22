@@ -4321,12 +4321,12 @@
     },
     "AIoB": {
         "en-US": "Garden Keeper",
-        "pt-BR": "Guardião",
+        "pt-BR": "Segurança do Jardim",
         "es-ES": "Jardinero"
     },
     "AYoB": {
         "en-US": "Garden Watcher",
-        "pt-BR": "Vigia",
+        "pt-BR": "Vigia do Jardim",
         "es-ES": "Vigilante de Jardines"
     },
     "AooB": {
@@ -5222,12 +5222,12 @@
     "tIoB": {
         "en-US": "Uni-horn Scaraba",
         "pt-BR": "Scaraba Chifre",
-        "es-ES": "Scaraba de un Cuerno"
+        "es-ES": "Scaraba Unicuerno"
     },
     "tYoB": {
         "en-US": "Horn Scaraba",
         "pt-BR": "Chifres Duplos",
-        "es-ES": "Scaraba de dos Cuernos"
+        "es-ES": "Scaraba Cuerno Doble"
     },
     "tooB": {
         "en-US": "Antler Scaraba",
@@ -5936,12 +5936,12 @@
     },
     "Q4sB": {
         "en-US": "Garden Keeper",
-        "pt-BR": "Jardineiro",
+        "pt-BR": "Segurança do Jardim",
         "es-ES": "Jardinero"
     },
     "RIsB": {
         "en-US": "Garden Keeper",
-        "pt-BR": "Jardineiro",
+        "pt-BR": "Segurança do Jardim",
         "es-ES": "Jardinero"
     },
     "RYsB": {
@@ -6170,9 +6170,9 @@
         "es-ES": "Bangungot"
     },
     "cosB": {
-        "en-US": "Book",
+        "en-US": "Caldron",
         "pt-BR": "Gongo",
-        "es-ES": "Libro"
+        "es-ES": "Olla"
     },
     "c4sB": {
         "en-US": "Buwaya's Egg",
@@ -12320,9 +12320,9 @@
         "es-ES": "Espadachín Desconocido"
     },
     "QJAB": {
-        "en-US": "Abyssman",
+        "en-US": "Abyss Man",
         "pt-BR": "Garimpeiros",
-        "es-ES": "Abismano"
+        "es-ES": "Hombre del Abismo"
     },
     "QZAB": {
         "en-US": "Black Acidus",
@@ -12477,7 +12477,7 @@
     "X5AB": {
         "en-US": "White Porcellio",
         "pt-BR": "Porcellio Albino",
-        "es-ES": "Porcellio blanco"
+        "es-ES": "Porcellio Blanco"
     },
     "YJAB": {
         "en-US": "Valkyrie Reginleif",
@@ -12567,7 +12567,7 @@
     "cZAB": {
         "en-US": "Mana Addicted Dolor",
         "pt-BR": "Dolor Viciada",
-        "es-ES": "Dolor Adicta al Mana"
+        "es-ES": "Dolor Adicta"
     },
     "cpAB": {
         "en-US": "Guardian Parts",
@@ -12642,7 +12642,7 @@
     "gJAB": {
         "en-US": "Mana Addicted Plaga",
         "pt-BR": "Plaga Viciada",
-        "es-ES": "Plaga Adicta al Mana"
+        "es-ES": "Plaga Adicta"
     },
     "gZAB": {
         "en-US": "Strong Plasma",
@@ -12667,7 +12667,7 @@
     "hZAB": {
         "en-US": "Mana Addicted Sanare",
         "pt-BR": "Sanare Viciada",
-        "es-ES": "Sanare Adicta al Mana"
+        "es-ES": "Sanare Adicta"
     },
     "hpAB": {
         "en-US": "Hot-water Swordfish",
@@ -13318,8 +13318,8 @@
     },
     "CJEB": {
         "en-US": "Abyss Man",
-        "pt-BR": "Homem do Abismo",
-        "es-ES": "Abyss Man"
+        "pt-BR": "Garimpeiros",
+        "es-ES": "Hombre del Abismo"
     },
     "CZEB": {
         "en-US": "Jewaliant",

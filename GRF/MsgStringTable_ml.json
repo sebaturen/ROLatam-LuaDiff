@@ -26268,5 +26268,17 @@
         "en-US": "our connection attempt has been blocked by the server's security policies.\\n\nAccess to the game is not permitted from the region identified for your connection.",
         "pt-BR": "Sua tentativa de conexão foi bloqueada pelas políticas de segurança do servidor.\\n\nO acesso ao jogo não é permitido a partir da região identificada para sua conexão.",
         "es-ES": "Tu intento de conexión ha sido bloqueado por las políticas de seguridad del servidor.\\n\nNo se permite el acceso al juego desde la región identificada para tu conexión."
+    },
+    "TVNJX0dBTUVfU0VUVElOR1NfUkVOREVSX1NDQUxJTkc=": {
+        "ko-KR": "확대 비율",
+        "en-US": "UI Scale",
+        "pt-BR": "Escala da interface",
+        "es-ES": "Escala de la interfaz"
+    },
+    "TVNJX0dBTUVfU0VUVElOR1NfUkVOREVSX1NDQUxJTkdfVElQ": {
+        "ko-KR": "UI를 확대하여 가독성을 높입니다. 확대 비율에 따라 다소 흐려질 수 있습니다.",
+        "en-US": "Enlarges the UI for better readability. The UI may appear slightly blurry depending on the scale.",
+        "pt-BR": "Amplia a interface para facilitar a leitura. Dependendo da escala, a interface pode ficar um pouco desfocada.",
+        "es-ES": "Amplía la interfaz para facilitar la lectura. Según la escala, la interfaz puede verse un poco borrosa."
     }
 }

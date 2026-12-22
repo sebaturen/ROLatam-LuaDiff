@@ -6835,7 +6835,7 @@ SKILL_DESCRIPT = {
 		"Descripción: ^777777Consume 1 Moneda para activar el estado",
 		"Última línea, en el que el lanzador queda inmovilizado,",
 		"pero tiene ATQ +100 y VELA +20 % por 15 segundos y no puede usarse con",
-		"Pánico de Pistolero, Golpear el barril y Altar platino.^000000"
+		"Pánico de Pistolero, Furor y Altar platino.^000000"
 	},
 	[SKID.GS_ADJUSTMENT] = {
 		"Pánico de Pistolero",
@@ -11732,7 +11732,7 @@ SKILL_DESCRIPT = {
 		"^777777Consume todas tus Monedas y aumenta tu ATQ, según tu nivel de habilidad y la cantidad de Monedas consumidas.^000000",
 		"^777777Además, lanza una barrera a tu alrededor mientras dura y te protege por una cantidad determinada de veces según el nivel de habilidad. Luz sagrada anula esta barrera al instante.^000000",
 		"^777777Altar platino se cancela si cambias de arma o bala antes de que termine. La barrera se mantiene.^000000",
-		"^777777Esta habilidad no se puede usar con [Última línea] ni con [Golpear el barril].^000000",
+		"^777777Esta habilidad no se puede usar con [Última línea] ni con [Furor].^000000",
 		"Nivel l Bloqueo l Duración l HP da Barrera",
 		"[Nv. 1]: ^7777774^000000 l ^77777730 segundos^000000 l ^7777775%^000000",
 		"[Nv. 2]: ^7777775^000000 l ^77777745 segundos^000000 l ^77777710%^000000",
@@ -11812,7 +11812,7 @@ SKILL_DESCRIPT = {
 		"[Nv. 5]: ^7777775.000%^000000 l ^77777740%^000000"
 	},
 	[SKID.RL_HEAT_BARREL] = {
-		"Golpear el Barril",
+		"Furor",
 		"Nv. máx.: 5",
 		"Habilidad requerida: ^777777Moneda de los ricos de nivel 1^000000",
 		"Clase: ^777777Apoyo^000000",

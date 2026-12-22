@@ -25332,14 +25332,15 @@ QuestInfoList = {
 		Summary = ""
 	},
 	[8806] = {
-		Title = "Cultivé una planta",
+		Title = "Cultivar una planta",
 		Description = {
-			"De alguna manera, logré completar un ciclo de cultivo. Se marca al completar 1 vez la práctica de cultivo de plantas del Libro de Ilusiones."
+			"Debes intentar cultivar una planta de principio a fin, al menos una vez. Es necesario para completar el Libro Fantástico \"Plantas de interior:",
+			"cuidado avanzado\"."
 		},
 		Summary = ""
 	},
 	[8807] = {
-		Title = "Libro de Ilusiones: Práctica de cultivo de plantas - Espera",
+		Title = "[Espera] Libro Fantástico: Práctica del cultivo de plantas",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"Esta es una misión diaria. Cuando termine el tiempo de espera, podrás volver a leer <NAVI>[el libro correspondiente]<INFO>prt_elib,59,53,0,101,0</INFO></NAVI>."
@@ -25348,36 +25349,36 @@ QuestInfoList = {
 		CoolTimeQuest = 1
 	},
 	[8808] = {
-		Title = "Para preparar fertilizante",
+		Title = "Preparación del fertilizante",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"Debris dice que hay un libro que resume de forma sencilla las explicaciones demasiado largas y recomienda leerlo."
+			"Devries dice que hay un libro que resume de forma sencilla las explicaciones demasiado largas y recomienda leerlo."
 		},
-		Summary = "Leer Cómo preparar fertilizante para principiantes"
+		Summary = "Leer 'Cómo preparar fertilizante para principiantes'."
 	},
 	[8809] = {
 		Title = "Preparemos fertilizante (1)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"Combina los ingredientes del fertilizante en la mesa de laboratorio preparada, siguiendo las instrucciones de Debris."
+			"Combina los ingredientes del fertilizante en la mesa de laboratorio preparada, siguiendo las instrucciones de Devries."
 		},
-		Summary = "Trabajar en la mesa de laboratorio"
+		Summary = "Trabaja en la mesa de laboratorio."
 	},
 	[8810] = {
 		Title = "Preparemos fertilizante (2)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"Muéstrale el vaso de precipitados a Debris. Es curioso ver cómo las cosas cotidianas pueden utilizarse para fines tan diferentes."
+			"Muéstrale el vaso de precipitados a Devries. Es curioso ver cómo las cosas cotidianas pueden utilizarse para fines tan diferentes."
 		},
-		Summary = "Hablar con Debris"
+		Summary = "Habla con Devries."
 	},
 	[8811] = {
-		Title = "Apliquemos el fertilizante",
+		Title = "Aplicación del fertilizante",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"Mezcla el fertilizante con el sustrato preparado en el centro del laboratorio de Debris. Tocar la tierra parece más agradable de lo que esperaba."
+			"Mezcla el fertilizante con el sustrato preparado en el centro del laboratorio de Devries. Tocar la tierra parece más agradable de lo que esperaba."
 		},
-		Summary = "Aplicar fertilizante al sustrato"
+		Summary = "Aplica fertilizante al sustrato."
 	},
 	[8812] = {
 		Title = "¡Creció un brote!",
@@ -25399,9 +25400,9 @@ QuestInfoList = {
 		Title = "¡Cultivo exitoso!",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"¡Logramos cultivar una planta magnífica! Pidámosle a Debris que evalúe nuestro trabajo."
+			"¡Logramos cultivar una planta magnífica! Pidámosle a Devries que evalúe nuestro trabajo."
 		},
-		Summary = "Hablar con Debris"
+		Summary = "Habla con Devries."
 	},
 	[8815] = {
 		Title = "Regalo de Ink",
@@ -25409,13 +25410,13 @@ QuestInfoList = {
 		Description = {
 			"Recibe la recompensa por completar la misión de Ink. Puedes recibir la experiencia directamente o convertirla en una <ITEM>[poción]<INFO>101404</INFO></ITEM>, aunque perderás parte de su eficiencia."
 		},
-		Summary = "Hablar con Ink"
+		Summary = "Hablar con Ink, la Hada del Libro."
 	},
 	[8816] = {
 		Title = "La alquimia más fácil del mundo",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"Si la alquimia fuera tan fácil, ¿no sería cualquiera alquimista? Pero hoy, un alquimista experimentado se encarga de todo, excepto de tomar las decisiones. Y... como el libro también parece decir que es fácil... ¿Ven qué fácil es?"
+			"Si la alquimia fuera tan fácil, ¿no sería cualquiera alquimista? Hoy un alquimista experimentado se encarga de todo, excepto de tomar las decisiones. Y el libro también lo pinta como algo fácil... ¿Ven? ¡Así de sencillo!"
 		},
 		Summary = "Leer La alquimia más fácil del mundo"
 	},
@@ -25423,7 +25424,7 @@ QuestInfoList = {
 		Title = "Elegir una planta",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"De todos modos, hay que elegir una planta. Consultemos el libro, que no resultó nada fácil de entender, pero contiene información detallada sobre las plantas."
+			"De todos modos, hay que elegir una planta. Consultemos el libro, que no resulta nada fácil de entender, pero contiene información detallada sobre las plantas."
 		},
 		Summary = "Elegir una planta según el contenido del libro"
 	},
@@ -47630,29 +47631,29 @@ QuestInfoList = {
 		CoolTimeQuest = 1
 	},
 	[16664] = {
-		Title = "Elena Bolkova, la Gran Llama - Primera lectura",
+		Title = "Elena Volkova, la gran llama (leído)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> Has comenzado a leer por primera vez [?Elena Bolkova, la Gran Llama]. Termina de leerlo y ve a ver a Ink, el hada del índice."
+			"Comenzaste a leer el <NAVI>[Libro Fantástico]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> [Elena Volkova, la gran llama] por primera vez. Termina de leerlo y encuentra a Ink, el Hada del Libro."
 		},
-		Summary = "Primera lectura de Libro de Ilusiones completada"
+		Summary = "Primera lectura de Libro Fantástico completada"
 	},
 	[16665] = {
-		Title = "Elena Bolkova, la Gran Llama - Espera",
+		Title = "[Espera] Elena Volkova, la gran llama",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> [?Elena Bolkova, la Gran Llama] solo puede leerse una vez al día. Aunque quieras volver a leerlo, tendrás que esperar un poco más."
+			"El <NAVI>[Libro Fantástico]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> [Elena Volkova, la gran llama] solo se puede leer una vez al día. Aunque quieras volver a leerlo, tendrás que esperar un poco más."
 		},
-		Summary = "Se reinicia a las 04:00",
+		Summary = "Reinicio a las 04:00",
 		CoolTimeQuest = 1
 	},
 	[16666] = {
-		Title = "Elena Bolkova, la Gran Llama",
+		Title = "Elena Volkova, la gran llama",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> Has comenzado a leer [?Elena Bolkova, la Gran Llama]. Termina de leerlo y ve a ver a Ink, el hada del índice."
+			"Comenzaste a leer el <NAVI>[Libro Fantástico]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> [Elena Volkova, la gran llama]. Termina de leerlo y encuentra a Ink, el Hada del Libro."
 		},
-		Summary = "Lectura de Libro de Ilusiones completada"
+		Summary = "Lectura de Libro Fantástico completada"
 	},
 	[17000] = {
 		Title = "Crisis en Rekenber",
@@ -50438,28 +50439,28 @@ QuestInfoList = {
 		CoolTimeQuest = 1
 	},
 	[17663] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (1)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,54,61,0,101,0</INFO></NAVI> ¡Experimentando 'La joven noble de cuna privilegiada quiere vivir en paz'!"
+			"Has comenzado la experiencia del <NAVI>[Libro Fantástico-001]<INFO>prt_elib,54,61,0,101,0</INFO></NAVI>: [La cuchara dorada: una dama en busca de paz y tranquilidad]."
 		},
-		Summary = "Experiencia de RV"
+		Summary = "Experiencia de VR"
 	},
 	[17664] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (2)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,54,61,0,101,0</INFO></NAVI> ¡Experimentando 'La joven noble de cuna privilegiada quiere vivir en paz'!"
+			"Has comenzado la experiencia del <NAVI>[Libro Fantástico-001]<INFO>prt_elib,54,61,0,101,0</INFO></NAVI>: [La cuchara dorada: una dama en busca de paz y tranquilidad]."
 		},
-		Summary = "Experiencia de RV"
+		Summary = "Experiencia de VR"
 	},
 	[17665] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz - Espera",
+		Title = "[Espera] La cuchara dorada",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"Después del amanecer, podrás volver a leer <NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI> 'La joven noble de cuna privilegiada quiere vivir en paz'. Regresa entonces."
+			"Una vez transcurrido el tiempo de espera, podrás volver a leer el <NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>: [La cuchara dorada: una dama en busca de paz y tranquilidad]. Vuelve más tarde."
 		},
-		Summary = "Se reinicia a las 04:00",
+		Summary = "Reinicio a las 04:00",
 		CoolTimeQuest = 1
 	},
 	[17849] = {
@@ -50528,378 +50529,378 @@ QuestInfoList = {
 		Summary = ""
 	},
 	[17956] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (3)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI> Has comenzado la experiencia 'La joven noble de cuna privilegiada quiere vivir en paz'. Encuentra a <NAVI>[Ink]<INFO>vr_cas,83,73,0,101,0</INFO></NAVI> en el jardín y escucha sus indicaciones."
+			"Has comenzado la experiencia del <NAVI>[Libro Fantástico-001]<INFO>prt_elib,54,61,0,101,0</INFO></NAVI>: [La cuchara dorada: una dama en busca de paz y tranquilidad]. Encuentra a <NAVI>[Ink]<INFO>vr_cas,83,73,0,101,0</INFO></NAVI> en el jardín y escucha sus indicaciones."
 		},
-		Summary = "Habla con Agnes"
+		Summary = "Encuentra a Ink"
 	},
 	[17957] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (4)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"Hablemos con <NAVI>[Agnes]<INFO>vr_cas,79,72,0,101,0</INFO></NAVI>, que te acompañará en la experiencia del Libro de Ilusiones."
+			"Habla con <NAVI>[Agnes]<INFO>vr_cas,79,72,0,101,0</INFO></NAVI>, del <NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>. Ella participará contigo en la experiencia.",
+			"Hablemos con <NAVI>[Agnes]<INFO>vr_cas,79,72,0,101,0</INFO></NAVI>, que te acompañará en la experiencia del Libro Fantástico."
 		},
-		Summary = "Habla con Agnes"
+		Summary = "Habla con Agnes."
 	},
 	[17958] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (5)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"En el <NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>, <NAVI>[Seraphina]<INFO>vr_cas,83,69,0,101,0</INFO></NAVI> explicará el incidente que habría sufrido Agnes.",
 			"<NAVI>[Seraphina]<INFO>vr_cas,83,69,0,101,0</INFO></NAVI> está a punto de explicar el accidente que Agnes habría sufrido."
 		},
 		Summary = "Habla con Seraphina"
 	},
 	[17959] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (6)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"El Rey busca a Agnes. Sigamos la guía de <NAVI>[Seraphina]<INFO>vr_cas,51,335,0,101,0</INFO></NAVI>."
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"El Rey busca a Agnes. Sigue las indicaciones de <NAVI>[Seraphina]<INFO>vr_cas,51,335,0,101,0</INFO></NAVI>."
 		},
 		Summary = "Guía de Seraphina"
 	},
 	[17960] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (7)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
 			"El grupo de aventureros ha venido a presentarse ante el <NAVI>[Rey]<INFO>vr_cas,236,220,0,101,0</INFO></NAVI>, que busca a Agnes. ¿Para qué la habrá llamado?"
 		},
 		Summary = "Audiencia con el Rey"
 	},
 	[17961] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (8)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
 			"<NAVI>[Blue]<INFO>vr_cas,236,223,0,101,0</INFO></NAVI>, que llegó en pleno transcurso de la audiencia, informa al Rey de un asunto urgente. Parece una noticia siniestra..."
 		},
 		Summary = "Noticias siniestras"
 	},
 	[17962] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (9)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
 			"A <NAVI>[Agnes]<INFO>vr_cas,240,222,0,101,0</INFO></NAVI>, que escuchó lo que dijo el Rey, le brillan los ojos. ¿En qué estará pensando?"
 		},
 		Summary = "Habla con Agnes"
 	},
 	[17963] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (10)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"Agnes quiere saber qué ocurrió en la biblioteca. Necesita la guía de <NAVI>[Selkine]<INFO>vr_cas,49,340,0,101,0</INFO></NAVI>."
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Agnes quiere saber qué ocurrió en la biblioteca. Necesita la orientación de <NAVI>[Selkine]<INFO>vr_cas,49,340,0,101,0</INFO></NAVI>."
 		},
 		Summary = "Con Selkine"
 	},
 	[17964] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (11)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
 			"Agnes y el aventurero decidieron ir a la <NAVI>[Biblioteca]<INFO>vr_cas,348,54,0,101,0</INFO></NAVI>, donde ocurrió el incidente."
 		},
 		Summary = "A la biblioteca"
 	},
 	[17965] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (12)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
 			"Te encontraste con <NAVI>[Blue]<INFO>vr_cas,341,51,0,101,0</INFO></NAVI>, que investigaba el incidente en la biblioteca. Algo parece haber enfurecido a Blue..."
 		},
 		Summary = "Habla con Blue"
 	},
 	[17966] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (13)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
 			"El banquete por fin ha comenzado. <NAVI>[Agnes]<INFO>vr_cas,108,222,0,101,0</INFO></NAVI> ha decidido asistir. Escoltemos a Agnes."
 		},
-		Summary = "Al salón de banquetes"
+		Summary = "Al Salón de Banquetes"
 	},
 	[17967] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (14)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"Agnes quiere obtener información de <NAVI>[Otras personas]<INFO>vr_cas,104,232,0,101,0</INFO></NAVI>."
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Agnes quiere obtener información de <NAVI>[otras personas]<INFO>vr_cas,104,232,0,101,0</INFO></NAVI>."
 		},
 		Summary = "Escuchar conversación 01"
 	},
 	[17968] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (15)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"Agnes quiere obtener información de <NAVI>[Otras personas]<INFO>vr_cas,79,242,0,101,0</INFO></NAVI>."
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Agnes quiere obtener información de <NAVI>[otras personas]<INFO>vr_cas,79,242,0,101,0</INFO></NAVI>."
 		},
 		Summary = "Escuchar conversación 02"
 	},
 	[17969] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (16)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"Agnes quiere obtener información de <NAVI>[Otras personas]<INFO>vr_cas,85,227,0,101,0</INFO></NAVI>."
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Agnes quiere obtener información de <NAVI>[otras personas]<INFO>vr_cas,85,227,0,101,0</INFO></NAVI>."
 		},
 		Summary = "Escuchar conversación 03"
 	},
 	[17970] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (17)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
 			"El <NAVI>[Rey]<INFO>vr_cas,94,247,0,101,0</INFO></NAVI> ha asistido al banquete. Agnes va a encontrarse con el Rey."
 		},
 		Summary = "Al Rey"
 	},
 	[17971] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (18)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
 			"Un individuo sospechoso apareció durante el banquete. <NAVI>[Agnes]<INFO>vr_cas,92,245,0,101,0</INFO></NAVI> muestra curiosidad."
 		},
 		Summary = "Habla con Agnes"
 	},
 	[17972] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (19)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
 			"Por el alboroto causado por el individuo sospechoso durante el banquete, todos los invitados de honor se refugiaron en la <NAVI>[Sala de los Caballeros]<INFO>vr_cas,261,87,0,101,0</INFO></NAVI>."
 		},
-		Summary = "A la sala de los Caballeros"
+		Summary = "A la Sala de los Caballeros"
 	},
 	[17973] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (20)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
 			"Para investigar el incidente, Agnes decide preguntarle al <NAVI>[Rey]<INFO>vr_cas,261,93,0,101,0</INFO></NAVI> lo que le intriga."
 		},
 		Summary = "Habla con el Rey"
 	},
 	[17974] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (21)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[Otras personas]<INFO>vr_cas,251,77,0,101,0</INFO></NAVI> lo que le intriga."
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[otras personas]<INFO>vr_cas,251,77,0,101,0</INFO></NAVI> lo que le intriga."
 		},
 		Summary = "Investigación 01"
 	},
 	[17975] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (22)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[Otras personas]<INFO>vr_cas,243,100,0,101,0</INFO></NAVI> lo que le intriga."
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[otras personas]<INFO>vr_cas,243,100,0,101,0</INFO></NAVI> lo que le intriga."
 		},
 		Summary = "Investigación 02"
 	},
 	[17976] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (23)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[Otras personas]<INFO>vr_cas,251,94,0,101,0</INFO></NAVI> lo que le intriga."
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[otras personas]<INFO>vr_cas,251,94,0,101,0</INFO></NAVI> lo que le intriga."
 		},
 		Summary = "Investigación 03"
 	},
 	[17977] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (24)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"Para investigar el incidente, Agnes quiere ir al <NAVI>[Salón de banquetes]<INFO>vr_cas,104,242,0,101,0</INFO></NAVI>. Escoltemos a Agnes hasta el comedor."
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar el incidente, Agnes quiere ir al <NAVI>[Salón de Banquetes]<INFO>vr_cas,104,242,0,101,0</INFO></NAVI>. Escoltemos a Agnes hasta el comedor."
 		},
-		Summary = "Al salón de banquetes"
+		Summary = "Al Salón de Banquetes"
 	},
 	[17978] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (25)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[Otras personas]<INFO>vr_cas,88,238,0,101,0</INFO></NAVI> lo que le intriga."
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[otras personas]<INFO>vr_cas,88,238,0,101,0</INFO></NAVI> lo que le intriga."
 		},
 		Summary = "Investigación 04"
 	},
 	[17979] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (26)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[Otras personas]<INFO>vr_cas,76,234,0,101,0</INFO></NAVI> lo que le intriga."
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[otras personas]<INFO>vr_cas,76,234,0,101,0</INFO></NAVI> lo que le intriga."
 		},
 		Summary = "Investigación 05"
 	},
 	[17980] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (27)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[Otras personas]<INFO>vr_cas,87,218,0,101,0</INFO></NAVI> lo que le intriga."
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[otras personas]<INFO>vr_cas,87,218,0,101,0</INFO></NAVI> lo que le intriga."
 		},
 		Summary = "Investigación 06"
 	},
 	[17981] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (28)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
 			"Para investigar el incidente, Agnes quiere ir al <NAVI>[Comedor]<INFO>vr_cas,385,138,0,101,0</INFO></NAVI>. Escoltemos a Agnes hasta el comedor."
 		},
 		Summary = "Al comedor"
 	},
 	[17982] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (29)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[Otras personas]<INFO>vr_cas,368,149,0,101,0</INFO></NAVI> lo que le intriga."
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[otras personas]<INFO>vr_cas,368,149,0,101,0</INFO></NAVI> lo que le intriga."
 		},
 		Summary = "Investigación 07"
 	},
 	[17983] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (30)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[Otras personas]<INFO>vr_cas,380,152,0,101,0</INFO></NAVI> lo que le intriga."
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[otras personas]<INFO>vr_cas,380,152,0,101,0</INFO></NAVI> lo que le intriga."
 		},
 		Summary = "Investigación 08"
 	},
 	[17984] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (31)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[Otras personas]<INFO>vr_cas,377,130,0,101,0</INFO></NAVI> lo que le intriga."
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[otras personas]<INFO>vr_cas,377,130,0,101,0</INFO></NAVI> lo que le intriga."
 		},
 		Summary = "Investigación 09"
 	},
 	[17985] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (32)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[Otras personas]<INFO>vr_cas,361,124,0,101,0</INFO></NAVI> lo que le intriga."
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[otras personas]<INFO>vr_cas,361,124,0,101,0</INFO></NAVI> lo que le intriga."
 		},
 		Summary = "Investigación 10"
 	},
 	[17986] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (33)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"Al oír que hay algo importante en la <NAVI>[Habitación privada]<INFO>vr_cas,330,338,0,101,0</INFO></NAVI>, Agnes decide ir allí."
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Al oír que hay algo importante en la <NAVI>[habitación privada]<INFO>vr_cas,330,338,0,101,0</INFO></NAVI>, Agnes decide ir allí."
 		},
 		Summary = "A la habitación privada"
 	},
 	[17987] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (34)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"Investiguemos la <NAVI>[Habitación privada]<INFO>vr_cas,330,338,0,101,0</INFO></NAVI> con Agnes para encontrar pistas."
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Investiguemos la <NAVI>[habitación privada]<INFO>vr_cas,330,338,0,101,0</INFO></NAVI> con Agnes para encontrar pistas."
 		},
-		Summary = "Investigar habitación privada"
+		Summary = "Investiga la habitación privada."
 	},
 	[17988] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (35)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
 			"Se encontró una carta en la habitación privada. A <NAVI>[Agnes]<INFO>vr_cas,330,338,0,101,0</INFO></NAVI> le brillan los ojos."
 		},
-		Summary = "Habla con Agnes"
+		Summary = "Habla con Agnes."
 	},
 	[17989] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (36)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
 			"Mientras hablabas con Agnes, <NAVI>[Selkine]<INFO>vr_cas,332,336,0,101,0</INFO></NAVI> vino a buscarte. ¿Qué habrá pasado?"
 		},
-		Summary = "Habla con Selkine"
+		Summary = "Habla con Selkine."
 	},
 	[17990] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (37)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"Selkine avisó de que la <NAVI>[Reunión de la corte]<INFO>vr_cas,93,293,0,101,0</INFO></NAVI> está por comenzar. Asistamos cuanto antes."
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Selkine avisó de que la <NAVI>[reunión de la corte]<INFO>vr_cas,93,293,0,101,0</INFO></NAVI> está por comenzar. Asistamos cuanto antes."
 		},
 		Summary = "Asistir a la reunión de la corte"
 	},
 	[17991] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (38)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
 			"<NAVI>[Agnes]<INFO>vr_cas,91,291,0,101,0</INFO></NAVI> objetó a lo dicho por Seraphina. ¿Qué querrá decir?"
 		},
 		Summary = "Declaración de Agnes"
 	},
 	[17992] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (39)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
 			"<NAVI>[Seraphina]<INFO>vr_cas,94,287,0,101,0</INFO></NAVI> habló para aclarar las sospechas."
 		},
 		Summary = "Declaración de Seraphina"
 	},
 	[17993] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (40)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
 			"<NAVI>[Agnes]<INFO>vr_cas,91,291,0,101,0</INFO></NAVI> parece contenta por haber resuelto el caso. Hablemos con Agnes."
 		},
 		Summary = "Habla con Agnes"
 	},
 	[17994] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (41)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"Tras resolver el caso, Agnes decide descansar en el <NAVI>[Jardín]<INFO>vr_cas,79,72,0,101,0</INFO></NAVI>."
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Tras resolver el caso, Agnes decide descansar en el <NAVI>[jardín]<INFO>vr_cas,79,72,0,101,0</INFO></NAVI>."
 		},
 		Summary = "Al jardín"
 	},
 	[17995] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (42)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
 			"Tras capturar al ladrón que reveló su verdadera identidad, informemos a <NAVI>[Agnes]<INFO>vr_cas,79,72,0,101,0</INFO></NAVI>."
 		},
-		Summary = "Levy capturado"
+		Summary = "Atrapa a Levy."
 	},
 	[17996] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz - Espera",
+		Title = "[Espera] La cuchara dorada",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"Después del amanecer, podrás volver a leer <NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI> 'La joven noble de cuna privilegiada quiere vivir en paz'. Regresa entonces."
+			"Después del amanecer, podrás volver a leer <NAVI>[Libro Fantástico-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI> 'La joven noble de cuna privilegiada quiere vivir en paz'. Regresa entonces."
 		},
 		Summary = "Se reinicia a las 04:00",
 		CoolTimeQuest = 1
 	},
 	[17997] = {
-		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		Title = "La cuchara dorada: una dama en busca de paz y tranquilidad (43)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"¡Experiencia de 'La joven noble de cuna privilegiada quiere vivir en paz' del Libro de Ilusiones completada!"
+			"¡Experiencia de 'La joven noble de cuna privilegiada quiere vivir en paz' del Libro Fantástico completada!"
 		},
 		Summary = "Experiencia completada"
 	},
@@ -51162,7 +51163,7 @@ QuestInfoList = {
 		Description = {
 			"Esta misión se puede repetir diariamente después de que termine el tiempo de espera."
 		},
-		Summary = "Reseta 4 a.m.",
+		Summary = "Se reinicia a las 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18031] = {
@@ -51179,7 +51180,7 @@ QuestInfoList = {
 		Description = {
 			"Esta misión se puede repetir diariamente después de que termine el tiempo de espera."
 		},
-		Summary = "Reseta 4 a.m.",
+		Summary = "Se reinicia a las 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18033] = {
@@ -51196,7 +51197,7 @@ QuestInfoList = {
 		Description = {
 			"Esta misión se puede repetir diariamente después de que termine el tiempo de espera."
 		},
-		Summary = "Reseta 4 a.m.",
+		Summary = "Se reinicia a las 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18035] = {
@@ -51213,7 +51214,7 @@ QuestInfoList = {
 		Description = {
 			"Esta misión se puede repetir diariamente después de que termine el tiempo de espera."
 		},
-		Summary = "Reseta 4 a.m.",
+		Summary = "Se reinicia a las 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18037] = {
@@ -51230,7 +51231,7 @@ QuestInfoList = {
 		Description = {
 			"Esta misión se puede repetir diariamente después de que termine el tiempo de espera."
 		},
-		Summary = "Reseta 4 a.m.",
+		Summary = "Se reinicia a las 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18039] = {
@@ -51247,7 +51248,7 @@ QuestInfoList = {
 		Description = {
 			"Esta misión se puede repetir diariamente después de que termine el tiempo de espera."
 		},
-		Summary = "Reseta 4 a.m.",
+		Summary = "Se reinicia a las 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18041] = {
@@ -51264,7 +51265,7 @@ QuestInfoList = {
 		Description = {
 			"Esta misión se puede repetir diariamente después de que termine el tiempo de espera."
 		},
-		Summary = "Reseta 4 a.m.",
+		Summary = "Se reinicia a las 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18043] = {
@@ -51281,7 +51282,7 @@ QuestInfoList = {
 		Description = {
 			"Esta misión se puede repetir diariamente después de que termine el tiempo de espera."
 		},
-		Summary = "Reseta 4 a.m.",
+		Summary = "Se reinicia a las 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18045] = {
@@ -51298,7 +51299,7 @@ QuestInfoList = {
 		Description = {
 			"Esta misión se puede repetir diariamente después de que termine el tiempo de espera."
 		},
-		Summary = "Reseta 4 a.m.",
+		Summary = "Se reinicia a las 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18047] = {
@@ -51315,7 +51316,7 @@ QuestInfoList = {
 		Description = {
 			"Esta misión se puede repetir diariamente después de que termine el tiempo de espera."
 		},
-		Summary = "Reseta 4 a.m.",
+		Summary = "Se reinicia a las 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18049] = {
@@ -51332,7 +51333,7 @@ QuestInfoList = {
 		Description = {
 			"Esta misión se puede repetir diariamente después de que termine el tiempo de espera."
 		},
-		Summary = "Reseta 4 a.m.",
+		Summary = "Se reinicia a las 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18051] = {
@@ -51349,7 +51350,7 @@ QuestInfoList = {
 		Description = {
 			"Esta misión se puede repetir diariamente después de que termine el tiempo de espera."
 		},
-		Summary = "Reseta 4 a.m.",
+		Summary = "Se reinicia a las 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18053] = {
@@ -51370,7 +51371,7 @@ QuestInfoList = {
 		Description = {
 			"Esta misión se puede repetir diariamente después de que termine el tiempo de espera."
 		},
-		Summary = "Reseta 4 a.m.",
+		Summary = "Se reinicia a las 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18055] = {
@@ -51391,7 +51392,7 @@ QuestInfoList = {
 		Description = {
 			"Esta misión se puede repetir diariamente después de que termine el tiempo de espera."
 		},
-		Summary = "Reseta 4 a.m.",
+		Summary = "Se reinicia a las 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18057] = {
@@ -51408,7 +51409,7 @@ QuestInfoList = {
 		Description = {
 			"Esta misión se puede repetir diariamente después de que termine el tiempo de espera."
 		},
-		Summary = "Reseta 4 a.m.",
+		Summary = "Se reinicia a las 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18059] = {
@@ -51992,15 +51993,15 @@ QuestInfoList = {
 		CoolTimeQuest = 1
 	},
 	[18145] = {
-		Title = "Registro de escape de cierto científico - En curso",
+		Title = "Memorias de fuga de un científico",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"Estás experimentando Libro de Ilusiones \"Registro de escape de cierto científico\". Para recibir indicaciones, activa el libro que tomaste prestado. (Cómo activarlo: doble clic)"
+			"Estás experimentando el Libro Fantástico 'Memorias de fuga de un científico'. Para recibir indicaciones, activa el libro que tomaste prestado. (Doble clic para activarlo)"
 		},
 		Summary = ""
 	},
 	[18146] = {
-		Title = "Registro de escape de cierto científico-1",
+		Title = "Memorias de fuga de un científico (1)",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"Campo de Hugel <NAVI>[Capítulo 1-1]<INFO>hu_fild02,270,273,0,101,0</INFO></NAVI> En el momento decisivo, Eisen Werner provocó una explosión en el laboratorio y aprovechó el caos para escapar. Aunque tuvo algunos problemas para alejarse de las instalaciones debido al efecto que los Rebelde habían instalado para impedir el desplazamiento durante la operación, en cuanto el objeto se activó, Eisen Werner logró escapar con éxito."
@@ -52008,7 +52009,7 @@ QuestInfoList = {
 		Summary = "Leer Capítulo 1-1"
 	},
 	[18147] = {
-		Title = "Registro de escape de cierto científico-2",
+		Title = "Memorias de fuga de un científico (2)",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"Campo de Hugel <NAVI>[Capítulo 1-1]<INFO>hu_fild02,270,273,0,101,0</INFO></NAVI> \"Nos moveremos cuando la zona sea segura.\" Eisen Werner se lo ordenó con indiferencia a Navi. Mientras Navi se ocupaba de los Novus cercanos, Eisen Werner permanecería oculto y a salvo cerca de un árbol."
@@ -52016,15 +52017,15 @@ QuestInfoList = {
 		Summary = "Asegurar la zona"
 	},
 	[18148] = {
-		Title = "Registro de escape de cierto científico-3",
+		Title = "Memorias de fuga de un científico (3)",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"Campo de Hugel <NAVI>[Capítulo 1-2]<INFO>hu_fild04,307,379,0,101,0</INFO></NAVI> Tras utilizar a Navi para derrotar a los Novus de los alrededores, Eisen Werner comenzó a avanzar por la ruta establecida. En la mente de Eisen solo había un pensamiento: llegar cuanto antes a Hugel y disfrutar de un cálido descanso."
 		},
-		Summary = "Leer Capítulo 1-2"
+		Summary = "Lee el capítulo 1-2."
 	},
 	[18149] = {
-		Title = "Registro de escape de cierto científico-4",
+		Title = "Memorias de fuga de un científico (4)",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"Campo de Hugel <NAVI>[Capítulo 1-2]<INFO>hu_fild04,307,379,0,101,0</INFO></NAVI> \"¡Si me encuentras hierba feérica por aquí, te mostraré un atajo seguro!\" Un niño descarado le propuso un trato. Eisen Werner dio una orden a Navi sin dudarlo. \"Navi, encuentra una planta que coincida con la descripción.\""
@@ -52032,7 +52033,7 @@ QuestInfoList = {
 		Summary = "Buscar hierba feérica"
 	},
 	[18150] = {
-		Title = "Registro de escape de cierto científico-5",
+		Title = "Memorias de fuga de un científico (5)",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"Taberna de Hugel <NAVI>[Capítulo 1-3]<INFO>hu_in01,352,168,0,101,0</INFO></NAVI> Eisen Werner añoraba una comida caliente. \"Descansaré aquí y luego tomaré la aeronave. Tengo que llegar hasta Einbroch.\""
@@ -52040,7 +52041,7 @@ QuestInfoList = {
 		Summary = "Leer Capítulo 1-3"
 	},
 	[18151] = {
-		Title = "Registro de escape de cierto científico-6",
+		Title = "Memorias de fuga de un científico (6)",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"Taberna de Hugel <NAVI>[Capítulo 1-3]<INFO>hu_in01,352,168,0,101,0</INFO></NAVI> \"Ya es hora de ponerse en marcha.\" Tras terminar tranquilamente su comida y descansar, Werner ordenó a Navi explorar los alrededores por si acaso."
@@ -52048,7 +52049,7 @@ QuestInfoList = {
 		Summary = "Explorar el primer piso"
 	},
 	[18152] = {
-		Title = "Registro de escape de cierto científico-7",
+		Title = "Memorias de fuga de un científico (7)",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"Taberna de Hugel <NAVI>[Capítulo 1-3]<INFO>hu_in01,352,168,0,101,0</INFO></NAVI> En el primer piso de la taberna, un grupo de Rebelde está comiendo. De vez en cuando se oyen comentarios sobre un científico fugitivo, el dueño del Laboratorio Werner, y descripciones de su apariencia. Navi, su fiel asistente, se puso en marcha para informar de todo esto a su amo."
@@ -52056,7 +52057,7 @@ QuestInfoList = {
 		Summary = "Informar a Eisen del resultado de la exploración"
 	},
 	[18153] = {
-		Title = "Registro de escape de cierto científico-8",
+		Title = "Memorias de fuga de un científico (8)",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"Posada de Hugel <NAVI>[Capítulo 1-4]<INFO>hu_in01,321,20,0,101,0</INFO></NAVI> Eisen Werner estaba sentado en el borde de la cama de la habitación, sumido en sus pensamientos. Revisó los datos de investigación almacenados en Navi, pero seguía sin entender cómo había terminado en aquella situación."
@@ -52064,7 +52065,7 @@ QuestInfoList = {
 		Summary = "Leer Capítulo 1-4"
 	},
 	[18154] = {
-		Title = "Registro de escape de cierto científico-9",
+		Title = "Memorias de fuga de un científico (9)",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"Campo de Hugel <NAVI>[Capítulo 2-1]<INFO>hu_fild04,64,363,0,101,0</INFO></NAVI> \"No hay otra opción. No hay otra opción.\" Eisen Werner murmuró como si tratara de convencerse a sí mismo mientras contemplaba el sendero montañoso que tenía delante. \"Malditos Rebelde.\" Maldiciendo a los responsables de que no pudiera usar la aeronave, avanzó pesadamente montaña arriba."
@@ -52072,7 +52073,7 @@ QuestInfoList = {
 		Summary = "Leer Capítulo 2-1"
 	},
 	[18155] = {
-		Title = "Registro de escape de cierto científico-10",
+		Title = "Memorias de fuga de un científico (10)",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"Campo de Hugel <NAVI>[Capítulo 2-2]<INFO>hu_fild04,267,205,0,101,0</INFO></NAVI> El viento frío volaba como una daga y se clavaba en su cuerpo acalorado. Mientras se frotaba los brazos para aliviar el escalofrío y observaba la cima de la montaña, se encontró con una vista espectacular... ¡o eso habría querido! Eisen Werner se enfureció, algo poco habitual en él. \"¡¡¡¡Navi!!!!\""
@@ -52080,7 +52081,7 @@ QuestInfoList = {
 		Summary = "Leer Capítulo 2-2"
 	},
 	[18156] = {
-		Title = "Registro de escape de cierto científico-11",
+		Title = "Memorias de fuga de un científico (11)",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"Campo de Hugel <NAVI>[Capítulo 2-2]<INFO>hu_fild04,267,205,0,101,0</INFO></NAVI> Escaneo del terreno ni qué nada: Eisen Werner ya no tenía fuerzas para seguir avanzando. No quería hacerlo, pero tendría que acampar. No había otra opción. Eisen Werner decidió hacer trabajar a su fiel Navi, que tanto lo había hecho sufrir. Navi tuvo que moverse sin descanso para ahuyentar a los monstruos de los alrededores del campamento."
@@ -52088,7 +52089,7 @@ QuestInfoList = {
 		Summary = "Derrotar a los monstruos e informar a Eisen"
 	},
 	[18157] = {
-		Title = "Registro de escape de cierto científico-12",
+		Title = "Memorias de fuga de un científico (12)",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"Campo de Hugel <NAVI>[Capítulo 2-2]<INFO>hu_fild04,267,205,0,101,0</INFO></NAVI> Una vez asegurada la zona, Eisen Werner comenzó a revisar uno por uno los registros de investigación almacenados en Navi. ¿Por qué había empezado a investigar la regresión temporal? Bueno... simplemente no quería ver morir así a aquella niña..."
@@ -52096,7 +52097,7 @@ QuestInfoList = {
 		Summary = "Manipular la fogata segura"
 	},
 	[18158] = {
-		Title = "Registro de escape de cierto científico-13",
+		Title = "Memorias de fuga de un científico (13)",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"Campo de Juno <NAVI>[Capítulo 2-3]<INFO>yuno_fild06,41,321,0,101,0</INFO></NAVI> La aburrida caminata por la montaña y el terreno accidentado parecían no tener fin. Con el cuerpo ya hecho pedazos, Eisen Werner apenas lograba avanzar arrastrando los pies. Solo le quedaban algunas pociones y hierbas. Sin motivo alguno, terminó descargando su frustración con Navi."
@@ -52104,32 +52105,32 @@ QuestInfoList = {
 		Summary = "Leer Capítulo 2-3"
 	},
 	[18159] = {
-		Title = "Registro de escape de cierto científico-14",
+		Title = "Memorias de fuga de un científico (14)",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"Campo de Juno <NAVI>[Capítulo 2-4]<INFO>yuno_fild06,308,172,0,101,0</INFO></NAVI> Hay gente. ¡Hay gente! ¡Y hasta hay un excelente campamento! A pesar de ser un fugitivo que debía evitar a los demás, Eisen Werner se alegró de ver personas por primera vez en varios días."
 		},
-		Summary = "Leer Capítulo 2-4"
+		Summary = "Lee el Capítulo 2-4."
 	},
 	[18160] = {
-		Title = "Registro de escape de cierto científico-end",
+		Title = "Memorias de fuga de un científico (Fin)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"Has terminado de experimentar Registro de escape de cierto científico. Regresa a la Biblioteca Este de Prontera, devuelve el libro en el <NAVI>[soporte]<INFO>prt_elib,59,60,0,101,0</INFO></NAVI> de 'Registro de escape de cierto científico' y recibe de Ink, el hada del índice, la recompensa por completar la lectura."
+			"Has terminado de experimentar Memorias de fuga de un científico. Regresa a la Biblioteca Este de Prontera, devuelve el libro en el <NAVI>[Expositor]<INFO>prt_elib,59,60,0,101,0</INFO></NAVI> y recibe de Ink, el Hada del Libro, la recompensa por completar la lectura."
 		},
-		Summary = "Devolver el libro en la biblioteca",
+		Summary = "Devuelve el libro a la biblioteca.",
 		NpcSpr = "4_VR_BOOK_BLUE",
 		NpcNavi = "prt_elib",
 		NpcPosX = 59,
 		NpcPosY = 60
 	},
 	[18161] = {
-		Title = "Registro de escape de cierto científico-Espera",
+		Title = "[Espera] Memorias de fuga de un científico",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"Aún queda un registro de préstamo de Libro de Ilusiones 'Registro de escape de cierto científico'. Como necesita recargarse con poder mágico, si quieres volver a experimentarlo, espera a que termine el tiempo de recarga y usa el <NAVI>[soporte]<INFO>prt_elib,59,60,0,101,0</INFO></NAVI> correspondiente en la Biblioteca Este de Prontera."
+			"Aún queda un registro de préstamo de Libro Fantástico 'Memorias de fuga de un científico'. Como necesita recargarse con poder mágico, si quieres volver a experimentarlo, espera a que termine el tiempo de recarga y usa el <NAVI>[Expositor]<INFO>prt_elib,59,60,0,101,0</INFO></NAVI> correspondiente en la Biblioteca Este de Prontera."
 		},
-		Summary = "Se reinicia a las 04:00",
+		Summary = "Reinicio a las 04:00",
 		CoolTimeQuest = 1,
 		NpcSpr = "4_VR_BOOK_BLUE",
 		NpcNavi = "prt_elib",
@@ -52137,68 +52138,68 @@ QuestInfoList = {
 		NpcPosY = 60
 	},
 	[18162] = {
-		Title = "Registro de escape de cierto científico completado",
+		Title = "Memorias de fuga de un científico completado",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"¡Has completado Libro de Ilusiones 'Registro de escape de cierto científico' al menos una vez!"
+			"¡Has completado Libro Fantástico 'Memorias de fuga de un científico' al menos una vez!"
 		},
 		Summary = ""
 	},
 	[18163] = {
-		Title = "Registro de escape de cierto científico-2-1",
+		Title = "Memorias de fuga de un científico 2-1",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"Campo de Hugel <NAVI>[Punto de control 2-1]<INFO>hu_fild02,266,151,0,101,0</INFO></NAVI> Parece que Navi lo engañó. Una leve sensación de traición recorrió la espalda de Eisen Werner, pero en ese momento no tenía más opción que confiar completamente en Navi. \"Que una máquina me traicione... estoy pensando demasiado.\""
 		},
-		Summary = "Llegar al punto de control 2-1"
+		Summary = "Ve al punto de control 2-1."
 	},
 	[18164] = {
-		Title = "Registro de escape de cierto científico-9-1",
+		Title = "Memorias de fuga de un científico 9-1",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"Campo de Hugel <NAVI>[Punto de control 9-1]<INFO>hu_fild04,59,146,0,101,0</INFO></NAVI> Todo el mundo sabe que hacer senderismo con regularidad es bueno para la salud. Pero abrirse paso por un sendero del bosque entre una jauría de Novus que se abalanza sobre ti cuando ya estás agotado... ¿no es una locura?"
 		},
-		Summary = "Llegar al punto de control 9-1"
+		Summary = "Ve al punto de control 9-1."
 	},
 	[18165] = {
-		Title = "Registro de escape de cierto científico-9-2",
+		Title = "Memorias de fuga de un científico 9-2",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"Campo de Hugel <NAVI>[Punto de control 9-2]<INFO>hu_fild04,286,159,0,101,0</INFO></NAVI> Eisen Werner tropezó en una pendiente, rodó por el suelo y se raspó la espinilla. Como no quería gastar una poción curativa en una herida tan insignificante, decidió conseguir hierbas de la zona. \"Navi, consígueme como sea una Hierba Verde y una Hierba Amarilla.\""
 		},
-		Summary = "Entregar las hierbas en el punto de control 9-2"
+		Summary = "Entrega las hierbas en el punto de control 9-2."
 	},
 	[18166] = {
-		Title = "Registro de escape de cierto científico-9-3",
+		Title = "Memorias de fuga de un científico 9-3",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"Campo de Hugel <NAVI>[Punto de control 9-3]<INFO>hu_fild04,170,114,0,101,0</INFO></NAVI> Hay muchos Novus en los campos y montañas que rodean el Lago del Abismo. Muchísimos. En el campo de detección de Navi puede verse a lo lejos a Eisen Werner, jadeando mientras sube la montaña a cuatro patas. Como una inteligente asistente de IA, Navi decidió despejar a los Novus para que su amo pudiera disfrutar de un viaje más cómodo."
 		},
-		Summary = "Llegar a salvo al punto de control 9-3"
+		Summary = "Ve al punto de control 9-3."
 	},
 	[18167] = {
-		Title = "Registro de escape de cierto científico-13-1",
+		Title = "Memorias de fuga de un científico 13-1",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"Campo de Juno <NAVI>[Punto de control 13-1]<INFO>yuno_fild06,126,334,0,101,0</INFO></NAVI> Saber que encontraría gente un poco más adelante le dio fuerzas para seguir caminando, pero los Sleeper de El Mes Plateau no eran enemigos fáciles. No sabía si era por el polvo de arena de los Sleeper o porque su cuerpo agotado clamaba por descanso, pero Eisen Werner avanzó pesadamente siguiendo las indicaciones de Navi."
 		},
-		Summary = "Llegar al punto de control 13-1"
+		Summary = "Ve al punto de control 13-1."
 	},
 	[18168] = {
-		Title = "Registro de escape de cierto científico-13-2",
+		Title = "Memorias de fuga de un científico 13-2",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"Campo de Juno <NAVI>[Punto de control 13-2]<INFO>yuno_fild06,224,261,0,101,0</INFO></NAVI> Tenía la boca completamente seca y debía arrastrar las piernas entumecidas. Más allá de su visión borrosa volvía a soplar una tormenta de arena. Preso de una repentina frustración, Eisen Werner comenzó a patear todo lo que encontraba hasta quedarse sin fuerzas y caer al suelo. \"Amo, hay un Sleeper delante.\" Ante aquel informe inexpresivo, Eisen Werner soltó un grito silencioso y, lleno de rabia, se quitó el zapato y lo lanzó."
 		},
-		Summary = "Llegar a salvo al punto de control 13-2"
+		Summary = "Ve al punto de control 13-2."
 	},
 	[18169] = {
-		Title = "Registro de escape de cierto científico-13-3",
+		Title = "Memorias de fuga de un científico 13-3",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"Campo de Juno <NAVI>[Punto de control 13-3]<INFO>yuno_fild06,301,224,0,101,0</INFO></NAVI> El zapato que lanzó Eisen Werner provocó a un Sleeper cercano, y mientras Navi se ocupaba de él, Werner tuvo que avanzar prácticamente a rastras. \"¿Dónde demonios está ese lugar donde se supone que hay gente? ¡Navi! ¡¡¡¡Navi!!!!\""
 		},
-		Summary = "Llegar a salvo al punto de control 13-3"
+		Summary = "Ve al punto de control 13-3."
 	},
 	[18171] = {
 		Title = "Misión 1 - EDDA La Media Luna Diurna (Fácil)",

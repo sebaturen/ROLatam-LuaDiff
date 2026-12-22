@@ -5697,7 +5697,7 @@ tbl = {
 		{
 			id = 4684,
 			prob = 1,
-			name = "Soul of Eremes Card",
+			name = "True Eremes Guile Card",
 			group = 6
 		},
 		{
@@ -5739,7 +5739,7 @@ tbl = {
 		{
 			id = 4691,
 			prob = 1,
-			name = "Flamel's Soul Card",
+			name = "True Flamel Emure Card",
 			group = 6
 		},
 		{
@@ -5751,7 +5751,7 @@ tbl = {
 		{
 			id = 4693,
 			prob = 1,
-			name = "Chen's Soul Card",
+			name = "True Chen Lio Card",
 			group = 6
 		},
 		{
@@ -28017,7 +28017,7 @@ tbl = {
 		{
 			id = 17162,
 			prob = 1,
-			name = "Box of Reins [7 days]",
+			name = "Halter Lead Box [7 days]",
 			group = 0
 		},
 		{
@@ -36607,7 +36607,7 @@ tbl = {
 		{
 			id = 4684,
 			prob = 1,
-			name = "Soul of Eremes Card",
+			name = "True Eremes Guile Card",
 			group = 6
 		},
 		{
@@ -36649,7 +36649,7 @@ tbl = {
 		{
 			id = 4691,
 			prob = 1,
-			name = "Flamel's Soul Card",
+			name = "True Flamel Emure Card",
 			group = 6
 		},
 		{
@@ -36661,7 +36661,7 @@ tbl = {
 		{
 			id = 4693,
 			prob = 1,
-			name = "Chen's Soul Card",
+			name = "True Chen Lio Card",
 			group = 6
 		},
 		{
@@ -39005,7 +39005,7 @@ tbl = {
 		{
 			id = 17176,
 			prob = 1830,
-			name = "Box of Reins [3 Days]",
+			name = "Halter Lead Box [3 Days]",
 			group = 0
 		},
 		{
@@ -40011,7 +40011,7 @@ tbl = {
 		{
 			id = 440003,
 			prob = 1,
-			name = "[Costume] Novice Rabbit Hood",
+			name = "[Costume] Pretty Rabbit Hood",
 			group = 0
 		},
 		{
@@ -40049,7 +40049,7 @@ tbl = {
 		{
 			id = 100087,
 			prob = 1,
-			name = "[Event] Reins Box (30 days)",
+			name = "[Event] Halter Lead Box (30 days)",
 			group = 0
 		},
 		{
@@ -40397,7 +40397,7 @@ tbl = {
 		{
 			id = 100087,
 			prob = 1,
-			name = "[Event] Reins Box (30 days)",
+			name = "[Event] Halter Lead Box (30 days)",
 			group = 0
 		},
 		{
@@ -40421,7 +40421,7 @@ tbl = {
 		{
 			id = 1000253,
 			prob = 1,
-			name = "Booster Weapon Exchange",
+			name = "Booster Weapon Ticket",
 			group = 0
 		},
 		{
@@ -44743,7 +44743,7 @@ tbl = {
 		{
 			id = 480069,
 			prob = 500,
-			name = "[Costume] Fluttering Archangel Wings",
+			name = "[Costume] Fluttering Angel Wings",
 			group = 6
 		},
 		{
@@ -49523,7 +49523,7 @@ tbl = {
 		{
 			id = 9991,
 			prob = 0,
-			name = "[Event] Boarding Halter 7D Box",
+			name = "[Event] Halter Lead 7D Box",
 			group = 0
 		}
 	},
@@ -54635,13 +54635,13 @@ tbl = {
 		{
 			id = 20613,
 			prob = 250,
-			name = "[Costume] Spider Wings",
+			name = "[Costume] Wings of Spider",
 			group = 6
 		},
 		{
 			id = 480069,
 			prob = 250,
-			name = "[Costume] Fluttering Archangel Wings",
+			name = "[Costume] Fluttering Angel Wings",
 			group = 6
 		},
 		{
@@ -54689,13 +54689,13 @@ tbl = {
 		{
 			id = 31407,
 			prob = 700,
-			name = "[Costume] Pink Alice Wig",
+			name = "[Costume] Alice Wig (Pink)",
 			group = 6
 		},
 		{
 			id = 31921,
 			prob = 700,
-			name = "[Costume] Fairy Long Wig (Pink)",
+			name = "[Costume] Fairy Long Hair (Pink)",
 			group = 6
 		},
 		{
@@ -54707,7 +54707,7 @@ tbl = {
 		{
 			id = 400259,
 			prob = 1000,
-			name = "[Costume] Musical Note Tiara",
+			name = "[Costume] Music Note Hairband",
 			group = 6
 		},
 		{
@@ -54729,7 +54729,7 @@ tbl = {
 		{
 			id = 20613,
 			prob = 50,
-			name = "[Costume] Spider Wings",
+			name = "[Costume] Wings of Spider",
 			group = 6
 		},
 		{
@@ -54741,7 +54741,7 @@ tbl = {
 		{
 			id = 400259,
 			prob = 50,
-			name = "[Costume] Musical Note Tiara",
+			name = "[Costume] Music Note Hairband",
 			group = 6
 		},
 		{
@@ -54849,7 +54849,7 @@ tbl = {
 		{
 			id = 20196,
 			prob = 50,
-			name = "Costume Leopard Ear Hat",
+			name = "[Costume] Leopard Ear Hat",
 			group = 6
 		},
 		{
@@ -54881,13 +54881,13 @@ tbl = {
 		{
 			id = 101458,
 			prob = 0,
-			name = "Selectable Booster Costume",
+			name = "Booster Costume Selection Box",
 			group = 0
 		},
 		{
 			id = 101459,
 			prob = 0,
-			name = "Selectable Booster Backpack",
+			name = "Booster Backpack Selection Box",
 			group = 0
 		},
 		{
@@ -56087,6 +56087,38 @@ tbl = {
 			prob = 10,
 			name = "+10 Absorption Shadow Shield",
 			group = 6
+		}
+	},
+	[101759] = {
+		{
+			id = 1000640,
+			prob = 10000,
+			name = "Grass Rune 5",
+			group = 0
+		}
+	},
+	[101760] = {
+		{
+			id = 1000641,
+			prob = 10000,
+			name = "Fire Rune 5",
+			group = 0
+		}
+	},
+	[101761] = {
+		{
+			id = 1000642,
+			prob = 10000,
+			name = "Ice Rune 5",
+			group = 0
+		}
+	},
+	[101762] = {
+		{
+			id = 1000643,
+			prob = 10000,
+			name = "Death Rune 5",
+			group = 0
 		}
 	},
 	[101783] = {
@@ -58941,7 +58973,7 @@ tbl = {
 		{
 			id = 9991,
 			prob = 1,
-			name = "[Event] Boarding Halter 7D Box",
+			name = "[Event] Halter Lead 7D Box",
 			group = 0
 		},
 		{
@@ -58971,7 +59003,7 @@ tbl = {
 		{
 			id = 440007,
 			prob = 1,
-			name = "[Costume] Beginner Squirrel Ear Hat",
+			name = "[Costume] Squirrel Ear Hat",
 			group = 0
 		},
 		{
@@ -59015,19 +59047,19 @@ tbl = {
 		{
 			id = 101456,
 			prob = 1,
-			name = "Souvenir Box",
+			name = "Booster Mask Selection Box",
 			group = 0
 		},
 		{
 			id = 101457,
 			prob = 1,
-			name = "Premium Souvenir Box",
+			name = "Booster Scarf Selection Box",
 			group = 0
 		},
 		{
 			id = 101474,
 			prob = 1,
-			name = "Booster Combat Manual 3",
+			name = "[Booster] Advanced Field Manual 3",
 			group = 0
 		},
 		{
@@ -59089,7 +59121,7 @@ tbl = {
 		{
 			id = 101474,
 			prob = 1,
-			name = "Booster Combat Manual 3",
+			name = "[Booster] Advanced Field Manual 3",
 			group = 0
 		},
 		{
@@ -59139,7 +59171,7 @@ tbl = {
 		{
 			id = 101474,
 			prob = 1,
-			name = "Booster Combat Manual 3",
+			name = "[Booster] Advanced Field Manual 3",
 			group = 0
 		},
 		{
@@ -59195,7 +59227,7 @@ tbl = {
 		{
 			id = 101474,
 			prob = 1,
-			name = "Booster Combat Manual 3",
+			name = "[Booster] Advanced Field Manual 3",
 			group = 0
 		},
 		{
@@ -59245,7 +59277,7 @@ tbl = {
 		{
 			id = 101474,
 			prob = 1,
-			name = "Booster Combat Manual 3",
+			name = "[Booster] Advanced Field Manual 3",
 			group = 0
 		},
 		{
@@ -59307,7 +59339,7 @@ tbl = {
 		{
 			id = 101474,
 			prob = 1,
-			name = "Booster Combat Manual 2",
+			name = "[Booster] Advanced Field Manual 2",
 			group = 0
 		},
 		{
@@ -59339,7 +59371,7 @@ tbl = {
 		{
 			id = 101474,
 			prob = 1,
-			name = "Booster Combat Manual 2",
+			name = "[Booster] Advanced Field Manual 2",
 			group = 0
 		},
 		{
@@ -59377,7 +59409,7 @@ tbl = {
 		{
 			id = 101474,
 			prob = 1,
-			name = "Booster Combat Manual 2",
+			name = "[Booster] Advanced Field Manual 2",
 			group = 0
 		},
 		{
@@ -60711,7 +60743,7 @@ tbl = {
 		{
 			id = 9991,
 			prob = 1,
-			name = "[Event] Boarding Halter 7D Box",
+			name = "[Event] Halter Lead 7D Box",
 			group = 0
 		},
 		{
@@ -60737,7 +60769,7 @@ tbl = {
 		{
 			id = 9991,
 			prob = 1,
-			name = "[Event] Boarding Halter 7D Box",
+			name = "[Event] Halter Lead 7D Box",
 			group = 0
 		},
 		{
@@ -60763,7 +60795,7 @@ tbl = {
 		{
 			id = 9991,
 			prob = 1,
-			name = "[Event] Boarding Halter 7D Box",
+			name = "[Event] Halter Lead 7D Box",
 			group = 0
 		},
 		{
@@ -60789,7 +60821,7 @@ tbl = {
 		{
 			id = 9991,
 			prob = 1,
-			name = "[Event] Boarding Halter 7D Box",
+			name = "[Event] Halter Lead 7D Box",
 			group = 0
 		},
 		{
@@ -60815,7 +60847,7 @@ tbl = {
 		{
 			id = 9991,
 			prob = 1,
-			name = "[Event] Boarding Halter 7D Box",
+			name = "[Event] Halter Lead 7D Box",
 			group = 0
 		},
 		{
@@ -61629,93 +61661,93 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 480247,
+			id = 480450,
 			prob = 150,
-			name = "[Costume] Giant Angeling",
+			name = "[Costume] Honey Dipper",
 			group = 6
 		},
 		{
-			id = 480204,
+			id = 480487,
 			prob = 300,
-			name = "[Costume] Blue Back Ribbon Bell",
+			name = "[Costume] Paw Backpack",
 			group = 6
 		},
 		{
-			id = 31566,
+			id = 5914,
 			prob = 500,
-			name = "[Costume] Stole of Dominion",
+			name = "[Costume] Fluttering Butterflies",
 			group = 6
 		},
 		{
-			id = 410236,
+			id = 401303,
 			prob = 500,
-			name = "[Costume] Birdcage Candle Holder",
+			name = "[Costume] Luck Keeper",
 			group = 6
 		},
 		{
-			id = 410556,
+			id = 31151,
 			prob = 650,
-			name = "[Costume] Emperor Penguin",
+			name = "[Costume] Cheshire Ears",
 			group = 6
 		},
 		{
-			id = 400633,
+			id = 400525,
 			prob = 650,
-			name = "[Costume] Chic Peony",
+			name = "[Costume] Wildcat Knit Cap (White)",
 			group = 6
 		},
 		{
-			id = 31625,
+			id = 400103,
 			prob = 650,
-			name = "[Costume] Protective Scarf",
+			name = "[Costume] Phoenix Crown",
 			group = 6
 		},
 		{
-			id = 19990,
+			id = 401295,
 			prob = 800,
-			name = "[Costume] Eclipse Knit Hat",
+			name = "[Costume] Nymph Ears",
 			group = 6
 		},
 		{
-			id = 31189,
+			id = 19761,
 			prob = 800,
-			name = "[Costume] Red Cat Ears Cape",
+			name = "[Costume] White Lilies",
 			group = 6
 		},
 		{
-			id = 20503,
+			id = 31143,
 			prob = 800,
-			name = "[Costume] Antonio's Bag",
+			name = "[Costume] Water Lantern",
 			group = 6
 		},
 		{
-			id = 410051,
+			id = 31618,
 			prob = 800,
-			name = "[Costume] Falling Snow",
+			name = "[Costume] Dancing Butterflies",
 			group = 6
 		},
 		{
-			id = 15904,
+			id = 31305,
 			prob = 800,
-			name = "[Costume] Love Guard",
+			name = "[Costume] Angeling Balloon",
 			group = 6
 		},
 		{
-			id = 31433,
+			id = 410312,
 			prob = 800,
-			name = "[Costume] Astro Circle",
+			name = "[Costume] Clover Hairpin",
 			group = 6
 		},
 		{
-			id = 31309,
+			id = 420320,
 			prob = 900,
-			name = "[Costume] Phantom Band Hat",
+			name = "[Costume] Little Rough Wind",
 			group = 6
 		},
 		{
-			id = 20240,
+			id = 400167,
 			prob = 900,
-			name = "[Costume] Snowflakes",
+			name = "[Costume] Spiral Repellent",
 			group = 6
 		}
 	},
@@ -62155,7 +62187,7 @@ tbl = {
 		{
 			id = 9991,
 			prob = 1,
-			name = "[Event] Boarding Halter 7D Box",
+			name = "[Event] Halter Lead 7D Box",
 			group = 0
 		}
 	},
@@ -62175,7 +62207,7 @@ tbl = {
 		{
 			id = 9991,
 			prob = 1,
-			name = "[Event] Boarding Halter 7D Box",
+			name = "[Event] Halter Lead 7D Box",
 			group = 0
 		},
 		{
@@ -77005,7 +77037,7 @@ tbl = {
 		{
 			id = 9991,
 			prob = 0,
-			name = "[Event] Boarding Halter 7D Box",
+			name = "[Event] Halter Lead 7D Box",
 			group = 0
 		},
 		{
@@ -77049,7 +77081,7 @@ tbl = {
 		{
 			id = 9991,
 			prob = 0,
-			name = "[Event] Boarding Halter 7D Box",
+			name = "[Event] Halter Lead 7D Box",
 			group = 0
 		},
 		{
@@ -77111,7 +77143,7 @@ tbl = {
 		{
 			id = 9991,
 			prob = 0,
-			name = "[Event] Boarding Halter 7D Box",
+			name = "[Event] Halter Lead 7D Box",
 			group = 0
 		},
 		{
@@ -77173,7 +77205,7 @@ tbl = {
 		{
 			id = 9991,
 			prob = 0,
-			name = "[Event] Boarding Halter 7D Box",
+			name = "[Event] Halter Lead 7D Box",
 			group = 0
 		},
 		{
@@ -77235,7 +77267,7 @@ tbl = {
 		{
 			id = 9991,
 			prob = 0,
-			name = "[Event] Boarding Halter 7D Box",
+			name = "[Event] Halter Lead 7D Box",
 			group = 0
 		},
 		{
@@ -77297,7 +77329,7 @@ tbl = {
 		{
 			id = 9991,
 			prob = 0,
-			name = "[Event] Boarding Halter 7D Box",
+			name = "[Event] Halter Lead 7D Box",
 			group = 0
 		},
 		{
@@ -81373,7 +81405,7 @@ tbl = {
 		{
 			id = 480069,
 			prob = 0,
-			name = "[Costume] Fluttering Archangel Wings",
+			name = "[Costume] Fluttering Angel Wings",
 			group = 0
 		}
 	},
@@ -83849,7 +83881,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Box of 3 Blacksmith Blessings",
+			name = "Blacksmith Blessing Box (3)",
 			group = 6
 		},
 		{
@@ -84103,7 +84135,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Box of 3 Blacksmith Blessings",
+			name = "Blacksmith Blessing Box (3)",
 			group = 6
 		},
 		{
@@ -84437,7 +84469,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Box of 3 Blacksmith Blessings",
+			name = "Blacksmith Blessing Box (3)",
 			group = 6
 		},
 		{
@@ -84691,7 +84723,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Box of 3 Blacksmith Blessings",
+			name = "Blacksmith Blessing Box (3)",
 			group = 6
 		},
 		{
@@ -85035,7 +85067,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Box of 3 Blacksmith Blessings",
+			name = "Blacksmith Blessing Box (3)",
 			group = 6
 		},
 		{
@@ -85289,7 +85321,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Box of 3 Blacksmith Blessings",
+			name = "Blacksmith Blessing Box (3)",
 			group = 6
 		},
 		{
@@ -85543,7 +85575,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Box of 3 Blacksmith Blessings",
+			name = "Blacksmith Blessing Box (3)",
 			group = 6
 		},
 		{
@@ -85797,7 +85829,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Box of 3 Blacksmith Blessings",
+			name = "Blacksmith Blessing Box (3)",
 			group = 6
 		},
 		{
@@ -86285,7 +86317,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Box of 3 Blacksmith Blessings",
+			name = "Blacksmith Blessing Box (3)",
 			group = 6
 		},
 		{
@@ -86539,7 +86571,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Box of 3 Blacksmith Blessings",
+			name = "Blacksmith Blessing Box (3)",
 			group = 6
 		},
 		{
@@ -87051,7 +87083,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Box of 3 Blacksmith Blessings",
+			name = "Blacksmith Blessing Box (3)",
 			group = 6
 		},
 		{
@@ -87305,7 +87337,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Box of 3 Blacksmith Blessings",
+			name = "Blacksmith Blessing Box (3)",
 			group = 6
 		},
 		{
@@ -87819,7 +87851,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Box of 3 Blacksmith Blessings",
+			name = "Blacksmith Blessing Box (3)",
 			group = 6
 		},
 		{
@@ -88073,7 +88105,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Box of 3 Blacksmith Blessings",
+			name = "Blacksmith Blessing Box (3)",
 			group = 6
 		},
 		{
@@ -88579,7 +88611,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Box of 3 Blacksmith Blessings",
+			name = "Blacksmith Blessing Box (3)",
 			group = 6
 		},
 		{
@@ -88833,7 +88865,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Box of 3 Blacksmith Blessings",
+			name = "Blacksmith Blessing Box (3)",
 			group = 6
 		},
 		{
@@ -89735,7 +89767,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Box of 3 Blacksmith Blessings",
+			name = "Blacksmith Blessing Box (3)",
 			group = 6
 		},
 		{
@@ -89989,7 +90021,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Box of 3 Blacksmith Blessings",
+			name = "Blacksmith Blessing Box (3)",
 			group = 6
 		},
 		{
@@ -90699,7 +90731,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Box of 3 Blacksmith Blessings",
+			name = "Blacksmith Blessing Box (3)",
 			group = 6
 		},
 		{
@@ -90953,7 +90985,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Box of 3 Blacksmith Blessings",
+			name = "Blacksmith Blessing Box (3)",
 			group = 6
 		},
 		{
@@ -91655,7 +91687,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Box of 3 Blacksmith Blessings",
+			name = "Blacksmith Blessing Box (3)",
 			group = 6
 		},
 		{
@@ -91909,7 +91941,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Box of 3 Blacksmith Blessings",
+			name = "Blacksmith Blessing Box (3)",
 			group = 6
 		},
 		{
@@ -92415,7 +92447,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Box of 3 Blacksmith Blessings",
+			name = "Blacksmith Blessing Box (3)",
 			group = 6
 		},
 		{
@@ -92517,19 +92549,19 @@ tbl = {
 		{
 			id = 470210,
 			prob = 200,
-			name = "Scientist Ambivalent Boots [1]",
+			name = "Boots of Good and Evil (Biolo) [1]",
 			group = 6
 		},
 		{
 			id = 470213,
 			prob = 200,
-			name = "Elemental Ambivalent Boots [1]",
+			name = "Boots of Good and Evil (Elemental Master) [1]",
 			group = 6
 		},
 		{
 			id = 470208,
 			prob = 200,
-			name = "Inquisitor Ambivalent Boots [1]",
+			name = "Boots of Good and Evil (Inquisitor) [1]",
 			group = 6
 		},
 		{
@@ -92547,25 +92579,25 @@ tbl = {
 		{
 			id = 570036,
 			prob = 70,
-			name = "Infernal Violin [2]",
+			name = "Crime Violin [2]",
 			group = 6
 		},
 		{
 			id = 580037,
 			prob = 70,
-			name = "Infernal Scourge [2]",
+			name = "Crime Whip [2]",
 			group = 6
 		},
 		{
 			id = 550116,
 			prob = 70,
-			name = "Celestial Cat Tail [2]",
+			name = "Lightforce Foxtail Wand [2]",
 			group = 6
 		},
 		{
 			id = 840021,
 			prob = 70,
-			name = "Celestial Bombardier [2]",
+			name = "Justice Bomber [2]",
 			group = 6
 		},
 		{
@@ -92669,7 +92701,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Box of 3 Blacksmith Blessings",
+			name = "Blacksmith Blessing Box (3)",
 			group = 6
 		},
 		{
@@ -92771,19 +92803,19 @@ tbl = {
 		{
 			id = 470210,
 			prob = 200,
-			name = "Scientist Ambivalent Boots [1]",
+			name = "Boots of Good and Evil (Biolo) [1]",
 			group = 6
 		},
 		{
 			id = 470213,
 			prob = 200,
-			name = "Elemental Ambivalent Boots [1]",
+			name = "Boots of Good and Evil (Elemental Master) [1]",
 			group = 6
 		},
 		{
 			id = 470208,
 			prob = 200,
-			name = "Inquisitor Ambivalent Boots [1]",
+			name = "Boots of Good and Evil (Inquisitor) [1]",
 			group = 6
 		},
 		{
@@ -92801,25 +92833,25 @@ tbl = {
 		{
 			id = 570036,
 			prob = 70,
-			name = "Infernal Violin [2]",
+			name = "Crime Violin [2]",
 			group = 6
 		},
 		{
 			id = 580037,
 			prob = 70,
-			name = "Infernal Scourge [2]",
+			name = "Crime Whip [2]",
 			group = 6
 		},
 		{
 			id = 550116,
 			prob = 70,
-			name = "Celestial Cat Tail [2]",
+			name = "Lightforce Foxtail Wand [2]",
 			group = 6
 		},
 		{
 			id = 840021,
 			prob = 70,
-			name = "Celestial Bombardier [2]",
+			name = "Justice Bomber [2]",
 			group = 6
 		},
 		{
@@ -93017,13 +93049,13 @@ tbl = {
 		{
 			id = 101458,
 			prob = 0,
-			name = "Selectable Booster Costume",
+			name = "Booster Costume Selection Box",
 			group = 0
 		},
 		{
 			id = 101459,
 			prob = 0,
-			name = "Selectable Booster Backpack",
+			name = "Booster Backpack Selection Box",
 			group = 0
 		},
 		{
@@ -93117,7 +93149,7 @@ tbl = {
 		{
 			id = 100087,
 			prob = 0,
-			name = "[Event] Reins Box (30 days)",
+			name = "[Event] Halter Lead Box (30 days)",
 			group = 0
 		},
 		{
@@ -93159,7 +93191,7 @@ tbl = {
 		{
 			id = 101454,
 			prob = 0,
-			name = "Selectable Metallic Weapon",
+			name = "Metal Weapon Selection Box",
 			group = 0
 		}
 	},
@@ -93473,7 +93505,7 @@ tbl = {
 		{
 			id = 1000989,
 			prob = 0,
-			name = "Level Skipper (80~89) 3",
+			name = "Level Up Ticket (80~89) 3",
 			group = 0
 		},
 		{
@@ -93553,7 +93585,7 @@ tbl = {
 		{
 			id = 1000990,
 			prob = 1,
-			name = "Level-Up Ticket (90~98) 3",
+			name = "Level Up Ticket (90~98) 3",
 			group = 0
 		},
 		{
@@ -93597,7 +93629,7 @@ tbl = {
 		{
 			id = 100087,
 			prob = 1,
-			name = "[Event] Reins Box (30 days)",
+			name = "[Event] Halter Lead Box (30 days)",
 			group = 0
 		},
 		{
@@ -93609,7 +93641,7 @@ tbl = {
 		{
 			id = 101474,
 			prob = 1,
-			name = "Booster Combat Manual 3",
+			name = "[Booster] Advanced Field Manual 3",
 			group = 0
 		},
 		{
@@ -93627,13 +93659,13 @@ tbl = {
 		{
 			id = 1000253,
 			prob = 1,
-			name = "Booster Weapon Exchange",
+			name = "Booster Weapon Ticket",
 			group = 0
 		},
 		{
 			id = 101423,
 			prob = 1,
-			name = "Booster Armor Box",
+			name = "Booster Armor Selection Box",
 			group = 0
 		},
 		{
@@ -93689,7 +93721,7 @@ tbl = {
 		{
 			id = 101474,
 			prob = 1,
-			name = "Booster Combat Manual 3",
+			name = "[Booster] Advanced Field Manual 3",
 			group = 0
 		},
 		{
@@ -93745,7 +93777,7 @@ tbl = {
 		{
 			id = 101474,
 			prob = 0,
-			name = "Booster Combat Manual 3",
+			name = "[Booster] Advanced Field Manual 3",
 			group = 0
 		},
 		{
@@ -93789,7 +93821,7 @@ tbl = {
 		{
 			id = 101474,
 			prob = 1,
-			name = "Booster Combat Manual 3",
+			name = "[Booster] Advanced Field Manual 3",
 			group = 0
 		},
 		{
@@ -93863,7 +93895,7 @@ tbl = {
 		{
 			id = 101474,
 			prob = 0,
-			name = "Booster Combat Manual 3",
+			name = "[Booster] Advanced Field Manual 3",
 			group = 0
 		}
 	},
@@ -93889,13 +93921,13 @@ tbl = {
 		{
 			id = 101474,
 			prob = 0,
-			name = "Booster Combat Manual 3",
+			name = "[Booster] Advanced Field Manual 3",
 			group = 0
 		},
 		{
 			id = 1000991,
 			prob = 0,
-			name = "Level Skipper (150~169) 5",
+			name = "Level Up Ticket (150~169) 5",
 			group = 0
 		},
 		{
@@ -93951,7 +93983,7 @@ tbl = {
 		{
 			id = 101475,
 			prob = 1,
-			name = "Booster Advanced Battle Manual 3",
+			name = "[Booster] Battle Tome 3",
 			group = 0
 		},
 		{
@@ -93995,13 +94027,13 @@ tbl = {
 		{
 			id = 101475,
 			prob = 1,
-			name = "Booster Advanced Battle Manual 3",
+			name = "[Booster] Battle Tome 3",
 			group = 0
 		},
 		{
 			id = 1000992,
 			prob = 1,
-			name = "Level Skipper (170~189) 5",
+			name = "Level Up Ticket (170~189) 5",
 			group = 0
 		},
 		{
@@ -94089,7 +94121,7 @@ tbl = {
 		{
 			id = 101475,
 			prob = 1,
-			name = "Booster Advanced Battle Manual 3",
+			name = "[Booster] Battle Tome 3",
 			group = 0
 		},
 		{
@@ -94139,7 +94171,7 @@ tbl = {
 		{
 			id = 100087,
 			prob = 1,
-			name = "[Event] Reins Box (30 days)",
+			name = "[Event] Halter Lead Box (30 days)",
 			group = 0
 		},
 		{
@@ -94151,7 +94183,7 @@ tbl = {
 		{
 			id = 101475,
 			prob = 1,
-			name = "Booster Advanced Battle Manual 3",
+			name = "[Booster] Battle Tome 3",
 			group = 0
 		},
 		{
@@ -94201,7 +94233,7 @@ tbl = {
 		{
 			id = 100087,
 			prob = 1,
-			name = "[Event] Reins Box (30 days)",
+			name = "[Event] Halter Lead Box (30 days)",
 			group = 0
 		},
 		{
@@ -94213,7 +94245,7 @@ tbl = {
 		{
 			id = 101475,
 			prob = 1,
-			name = "Booster Advanced Battle Manual 3",
+			name = "[Booster] Battle Tome 3",
 			group = 0
 		},
 		{
@@ -94301,13 +94333,13 @@ tbl = {
 		{
 			id = 101475,
 			prob = 1,
-			name = "Booster Advanced Battle Manual 3",
+			name = "[Booster] Battle Tome 3",
 			group = 0
 		},
 		{
 			id = 1000993,
 			prob = 1,
-			name = "Level Skipper (230~239) 3",
+			name = "Level Up Ticket (230~239) 3",
 			group = 0
 		},
 		{
@@ -94375,7 +94407,7 @@ tbl = {
 		{
 			id = 101475,
 			prob = 1,
-			name = "Booster Advanced Battle Manual 5",
+			name = "[Booster] Battle Tome 5",
 			group = 0
 		},
 		{
@@ -94402,6 +94434,1070 @@ tbl = {
 			id = 1000984,
 			prob = 1,
 			name = "[Booster] Mission Certificate 3",
+			group = 0
+		}
+	},
+	[108939] = {
+		{
+			id = 1000274,
+			prob = 100,
+			name = "Kachua Coupon",
+			group = 0
+		},
+		{
+			id = 481046,
+			prob = 5,
+			name = "Wolfchev's Coat [1]",
+			group = 6
+		},
+		{
+			id = 401708,
+			prob = 5,
+			name = "Gem Crown [1]",
+			group = 6
+		},
+		{
+			id = 100750,
+			prob = 10,
+			name = "High Refine Envelope",
+			group = 6
+		},
+		{
+			id = 7925,
+			prob = 45,
+			name = "Dimensional Core",
+			group = 6
+		},
+		{
+			id = 102123,
+			prob = 45,
+			name = "Random Shadow Box",
+			group = 6
+		},
+		{
+			id = 820020,
+			prob = 70,
+			name = "Infernal Shotgun [2]",
+			group = 6
+		},
+		{
+			id = 610044,
+			prob = 70,
+			name = "Infernal Ripper [2]",
+			group = 6
+		},
+		{
+			id = 700065,
+			prob = 70,
+			name = "Celestial Wing [2]",
+			group = 6
+		},
+		{
+			id = 830026,
+			prob = 70,
+			name = "Celestial Submachine Gun [2]",
+			group = 6
+		},
+		{
+			id = 550247,
+			prob = 80,
+			name = "Divine Light [3]",
+			group = 6
+		},
+		{
+			id = 550248,
+			prob = 80,
+			name = "Turtle Tail [3]",
+			group = 6
+		},
+		{
+			id = 400385,
+			prob = 200,
+			name = "Ambivalent Harmonic Crown [1]",
+			group = 6
+		},
+		{
+			id = 400384,
+			prob = 200,
+			name = "Ambivalent Falconer's Crown [1]",
+			group = 6
+		},
+		{
+			id = 400382,
+			prob = 200,
+			name = "Ambivalent Executioner's Crown [1]",
+			group = 6
+		},
+		{
+			id = 470225,
+			prob = 200,
+			name = "Ambivalent Harmonic Boots [1]",
+			group = 6
+		},
+		{
+			id = 470214,
+			prob = 200,
+			name = "Ambivalent Falconer's Boots [1]",
+			group = 6
+		},
+		{
+			id = 470222,
+			prob = 200,
+			name = "Ambivalent Executioner's Boots [1]",
+			group = 6
+		},
+		{
+			id = 24821,
+			prob = 300,
+			name = "Inquisitor's Master's Greaves",
+			group = 6
+		},
+		{
+			id = 24822,
+			prob = 300,
+			name = "Inquisitor's Master's Earring",
+			group = 6
+		},
+		{
+			id = 24823,
+			prob = 300,
+			name = "Inquisitor's Master's Necklace",
+			group = 6
+		},
+		{
+			id = 24801,
+			prob = 400,
+			name = "Dragonic Master's Greaves",
+			group = 6
+		},
+		{
+			id = 24802,
+			prob = 400,
+			name = "Dragonic Master's Earring",
+			group = 6
+		},
+		{
+			id = 24803,
+			prob = 400,
+			name = "Dragonic Master's Necklace",
+			group = 6
+		},
+		{
+			id = 24820,
+			prob = 400,
+			name = "Inquisitor's Master's Mail",
+			group = 6
+		},
+		{
+			id = 108314,
+			prob = 500,
+			name = "Shadow Cube of Talents",
+			group = 6
+		},
+		{
+			id = 24800,
+			prob = 500,
+			name = "Dragonic Master's Mail",
+			group = 6
+		},
+		{
+			id = 101047,
+			prob = 600,
+			name = "Blacksmith Blessing Box (3)",
+			group = 6
+		},
+		{
+			id = 102125,
+			prob = 600,
+			name = "Refine Hammer Box",
+			group = 6
+		},
+		{
+			id = 102485,
+			prob = 600,
+			name = "Shadow Essence Box",
+			group = 6
+		},
+		{
+			id = 101399,
+			prob = 600,
+			name = "Enchant Envelope",
+			group = 6
+		},
+		{
+			id = 101048,
+			prob = 600,
+			name = "Shadow Hammer Box",
+			group = 6
+		},
+		{
+			id = 22979,
+			prob = 950,
+			name = "[Event] Manual & Gum",
+			group = 6
+		},
+		{
+			id = 23012,
+			prob = 950,
+			name = "[Event] Small Mana Potion 2",
+			group = 6
+		},
+		{
+			id = 12516,
+			prob = 950,
+			name = "[Event] Small Life Potion 2",
+			group = 6
+		},
+		{
+			id = 102803,
+			prob = 950,
+			name = "Force Booster 2",
+			group = 6
+		},
+		{
+			id = 6833,
+			prob = 950,
+			name = "[Limited] Token of Siegfried 3",
+			group = 6
+		},
+		{
+			id = 100061,
+			prob = 1400,
+			name = "[Event] Crimson Elixir 3",
+			group = 6
+		},
+		{
+			id = 23312,
+			prob = 1400,
+			name = "Chemical Products Briefcase 2",
+			group = 6
+		},
+		{
+			id = 12792,
+			prob = 1400,
+			name = "Super Combat Pill 2",
+			group = 6
+		},
+		{
+			id = 12684,
+			prob = 1400,
+			name = "Golden Potion  3",
+			group = 6
+		},
+		{
+			id = 23047,
+			prob = 1400,
+			name = "[Event] Blessing Of Tyr 3",
+			group = 6
+		}
+	},
+	[108940] = {
+		{
+			id = 1000274,
+			prob = 100,
+			name = "Kachua Coupon",
+			group = 0
+		},
+		{
+			id = 481046,
+			prob = 5,
+			name = "Wolfchev's Coat [1]",
+			group = 6
+		},
+		{
+			id = 401708,
+			prob = 5,
+			name = "Gem Crown [1]",
+			group = 6
+		},
+		{
+			id = 100750,
+			prob = 10,
+			name = "High Refine Envelope",
+			group = 6
+		},
+		{
+			id = 7925,
+			prob = 45,
+			name = "Dimensional Core",
+			group = 6
+		},
+		{
+			id = 102123,
+			prob = 45,
+			name = "Random Shadow Box",
+			group = 6
+		},
+		{
+			id = 820020,
+			prob = 70,
+			name = "Infernal Shotgun [2]",
+			group = 6
+		},
+		{
+			id = 610044,
+			prob = 70,
+			name = "Infernal Ripper [2]",
+			group = 6
+		},
+		{
+			id = 700065,
+			prob = 70,
+			name = "Celestial Wing [2]",
+			group = 6
+		},
+		{
+			id = 830026,
+			prob = 70,
+			name = "Celestial Submachine Gun [2]",
+			group = 6
+		},
+		{
+			id = 550247,
+			prob = 80,
+			name = "Divine Light [3]",
+			group = 6
+		},
+		{
+			id = 550248,
+			prob = 80,
+			name = "Turtle Tail [3]",
+			group = 6
+		},
+		{
+			id = 400385,
+			prob = 200,
+			name = "Ambivalent Harmonic Crown [1]",
+			group = 6
+		},
+		{
+			id = 400384,
+			prob = 200,
+			name = "Ambivalent Falconer's Crown [1]",
+			group = 6
+		},
+		{
+			id = 400382,
+			prob = 200,
+			name = "Ambivalent Executioner's Crown [1]",
+			group = 6
+		},
+		{
+			id = 470225,
+			prob = 200,
+			name = "Ambivalent Harmonic Boots [1]",
+			group = 6
+		},
+		{
+			id = 470214,
+			prob = 200,
+			name = "Ambivalent Falconer's Boots [1]",
+			group = 6
+		},
+		{
+			id = 470222,
+			prob = 200,
+			name = "Ambivalent Executioner's Boots [1]",
+			group = 6
+		},
+		{
+			id = 24821,
+			prob = 300,
+			name = "Inquisitor's Master's Greaves",
+			group = 6
+		},
+		{
+			id = 24822,
+			prob = 300,
+			name = "Inquisitor's Master's Earring",
+			group = 6
+		},
+		{
+			id = 24823,
+			prob = 300,
+			name = "Inquisitor's Master's Necklace",
+			group = 6
+		},
+		{
+			id = 24801,
+			prob = 400,
+			name = "Dragonic Master's Greaves",
+			group = 6
+		},
+		{
+			id = 24802,
+			prob = 400,
+			name = "Dragonic Master's Earring",
+			group = 6
+		},
+		{
+			id = 24803,
+			prob = 400,
+			name = "Dragonic Master's Necklace",
+			group = 6
+		},
+		{
+			id = 24820,
+			prob = 400,
+			name = "Inquisitor's Master's Mail",
+			group = 6
+		},
+		{
+			id = 108314,
+			prob = 500,
+			name = "Shadow Cube of Talents",
+			group = 6
+		},
+		{
+			id = 24800,
+			prob = 500,
+			name = "Dragonic Master's Mail",
+			group = 6
+		},
+		{
+			id = 101047,
+			prob = 600,
+			name = "Blacksmith Blessing Box (3)",
+			group = 6
+		},
+		{
+			id = 102125,
+			prob = 600,
+			name = "Refine Hammer Box",
+			group = 6
+		},
+		{
+			id = 102485,
+			prob = 600,
+			name = "Shadow Essence Box",
+			group = 6
+		},
+		{
+			id = 101399,
+			prob = 600,
+			name = "Enchant Envelope",
+			group = 6
+		},
+		{
+			id = 101048,
+			prob = 600,
+			name = "Shadow Hammer Box",
+			group = 6
+		},
+		{
+			id = 22979,
+			prob = 950,
+			name = "[Event] Manual & Gum",
+			group = 6
+		},
+		{
+			id = 23012,
+			prob = 950,
+			name = "[Event] Small Mana Potion 2",
+			group = 6
+		},
+		{
+			id = 12516,
+			prob = 950,
+			name = "[Event] Small Life Potion 2",
+			group = 6
+		},
+		{
+			id = 102803,
+			prob = 950,
+			name = "Force Booster 2",
+			group = 6
+		},
+		{
+			id = 6833,
+			prob = 950,
+			name = "[Limited] Token of Siegfried 3",
+			group = 6
+		},
+		{
+			id = 100061,
+			prob = 1400,
+			name = "[Event] Crimson Elixir 3",
+			group = 6
+		},
+		{
+			id = 23312,
+			prob = 1400,
+			name = "Chemical Products Briefcase 2",
+			group = 6
+		},
+		{
+			id = 12792,
+			prob = 1400,
+			name = "Super Combat Pill 2",
+			group = 6
+		},
+		{
+			id = 12684,
+			prob = 1400,
+			name = "Golden Potion  3",
+			group = 6
+		},
+		{
+			id = 23047,
+			prob = 1400,
+			name = "[Event] Blessing Of Tyr 3",
+			group = 6
+		}
+	},
+	[108941] = {
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Event] New Year Oval Artifact",
+			group = 0
+		}
+	},
+	[108943] = {
+		{
+			id = 6241,
+			prob = 10,
+			name = "HD Elunium 52",
+			group = 0
+		},
+		{
+			id = 14600,
+			prob = 10,
+			name = "Mental Potion 12",
+			group = 0
+		},
+		{
+			id = 6635,
+			prob = 10,
+			name = "Blacksmith Blessing 5",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Event] New Year Oval Artifact 20",
+			group = 0
+		}
+	},
+	[108944] = {
+		{
+			id = 6240,
+			prob = 10,
+			name = "HD Oridecon 52",
+			group = 0
+		},
+		{
+			id = 14600,
+			prob = 10,
+			name = "Mental Potion 12",
+			group = 0
+		},
+		{
+			id = 6635,
+			prob = 10,
+			name = "Blacksmith Blessing 5",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Event] New Year Oval Artifact 20",
+			group = 0
+		}
+	},
+	[108945] = {
+		{
+			id = 7620,
+			prob = 10,
+			name = "Enriched Oridecon 50",
+			group = 0
+		},
+		{
+			id = 7619,
+			prob = 10,
+			name = "Enriched Elunium 50",
+			group = 0
+		},
+		{
+			id = 14600,
+			prob = 10,
+			name = "Mental Potion 6",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Event] New Year Oval Artifact 11",
+			group = 0
+		}
+	},
+	[108946] = {
+		{
+			id = 6240,
+			prob = 10,
+			name = "HD Oridecon 13",
+			group = 0
+		},
+		{
+			id = 6241,
+			prob = 10,
+			name = "HD Elunium 13",
+			group = 0
+		},
+		{
+			id = 14600,
+			prob = 10,
+			name = "Mental Potion 6",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Event] New Year Oval Artifact 11",
+			group = 0
+		}
+	},
+	[108947] = {
+		{
+			id = 6241,
+			prob = 10,
+			name = "HD Elunium 26",
+			group = 0
+		},
+		{
+			id = 14600,
+			prob = 10,
+			name = "Mental Potion 6",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Event] New Year Oval Artifact 11",
+			group = 0
+		}
+	},
+	[108948] = {
+		{
+			id = 6240,
+			prob = 10,
+			name = "HD Oridecon 26",
+			group = 0
+		},
+		{
+			id = 14600,
+			prob = 10,
+			name = "Mental Potion 6",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Event] New Year Oval Artifact 11",
+			group = 0
+		}
+	},
+	[108949] = {
+		{
+			id = 6226,
+			prob = 10,
+			name = "HD Bradium 13",
+			group = 0
+		},
+		{
+			id = 6225,
+			prob = 10,
+			name = "HD Carnium 13",
+			group = 0
+		},
+		{
+			id = 14600,
+			prob = 10,
+			name = "Mental Potion 6",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Event] New Year Oval Artifact 11",
+			group = 0
+		}
+	},
+	[108950] = {
+		{
+			id = 6225,
+			prob = 10,
+			name = "HD Carnium 26",
+			group = 0
+		},
+		{
+			id = 14600,
+			prob = 10,
+			name = "Mental Potion 6",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Event] New Year Oval Artifact 11",
+			group = 0
+		}
+	},
+	[108951] = {
+		{
+			id = 6226,
+			prob = 10,
+			name = "HD Bradium 26",
+			group = 0
+		},
+		{
+			id = 14600,
+			prob = 10,
+			name = "Mental Potion 6",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Event] New Year Oval Artifact 11",
+			group = 0
+		}
+	},
+	[108952] = {
+		{
+			id = 7619,
+			prob = 10,
+			name = "Enriched Elunium 200",
+			group = 0
+		},
+		{
+			id = 14600,
+			prob = 10,
+			name = "Mental Potion 12",
+			group = 0
+		},
+		{
+			id = 6635,
+			prob = 10,
+			name = "Blacksmith Blessing 5",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Event] New Year Oval Artifact 20",
+			group = 0
+		}
+	},
+	[108953] = {
+		{
+			id = 7620,
+			prob = 10,
+			name = "Enriched Oridecon 200",
+			group = 0
+		},
+		{
+			id = 14600,
+			prob = 10,
+			name = "Mental Potion 12",
+			group = 0
+		},
+		{
+			id = 6635,
+			prob = 10,
+			name = "Blacksmith Blessing 5",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Event] New Year Oval Artifact 20",
+			group = 0
+		}
+	},
+	[108954] = {
+		{
+			id = 6635,
+			prob = 10,
+			name = "Blacksmith Blessing 10",
+			group = 0
+		},
+		{
+			id = 7619,
+			prob = 10,
+			name = "Enriched Elunium 30",
+			group = 0
+		},
+		{
+			id = 7620,
+			prob = 10,
+			name = "Enriched Oridecon 30",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Event] New Year Oval Artifact 6",
+			group = 0
+		}
+	},
+	[108955] = {
+		{
+			id = 6635,
+			prob = 10,
+			name = "Blacksmith Blessing 30",
+			group = 0
+		},
+		{
+			id = 6240,
+			prob = 10,
+			name = "HD Oridecon 10",
+			group = 0
+		},
+		{
+			id = 6241,
+			prob = 10,
+			name = "HD Elunium 10",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Event] New Year Oval Artifact 6",
+			group = 0
+		}
+	},
+	[108956] = {
+		{
+			id = 6635,
+			prob = 10,
+			name = "Blacksmith Blessing 60",
+			group = 0
+		},
+		{
+			id = 7619,
+			prob = 10,
+			name = "Enriched Elunium 50",
+			group = 0
+		},
+		{
+			id = 7620,
+			prob = 10,
+			name = "Enriched Oridecon 50",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Event] New Year Oval Artifact 11",
+			group = 0
+		}
+	},
+	[108957] = {
+		{
+			id = 22979,
+			prob = 10,
+			name = "[Event] Manual & Gum 10",
+			group = 0
+		},
+		{
+			id = 14533,
+			prob = 10,
+			name = "Advanced Field Manual 20",
+			group = 0
+		},
+		{
+			id = 100081,
+			prob = 10,
+			name = "[Event] Battle Tome 4",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Event] New Year Oval Artifact 22",
+			group = 0
+		}
+	},
+	[108958] = {
+		{
+			id = 22979,
+			prob = 10,
+			name = "[Event] Manual & Gum 5",
+			group = 0
+		},
+		{
+			id = 14533,
+			prob = 10,
+			name = "Advanced Field Manual 10",
+			group = 0
+		},
+		{
+			id = 100081,
+			prob = 10,
+			name = "[Event] Battle Tome 2",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Event] New Year Oval Artifact 11",
+			group = 0
+		}
+	},
+	[108959] = {
+		{
+			id = 23204,
+			prob = 10,
+			name = "Scriptures 50",
+			group = 0
+		},
+		{
+			id = 100333,
+			prob = 10,
+			name = "[Event] Infinity Drink 100",
+			group = 0
+		},
+		{
+			id = 23898,
+			prob = 10,
+			name = "[Event] Unlimited Potion 100",
+			group = 0
+		},
+		{
+			id = 23899,
+			prob = 10,
+			name = "[Event] Almighty 100",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Event] New Year Oval Artifact 22",
+			group = 0
+		}
+	},
+	[108960] = {
+		{
+			id = 12515,
+			prob = 10,
+			name = "[Event] Medium Life Potion 150",
+			group = 0
+		},
+		{
+			id = 103272,
+			prob = 10,
+			name = "[Event] Celestial Elixir 60",
+			group = 0
+		},
+		{
+			id = 103273,
+			prob = 10,
+			name = "[Event] Force Booster 60",
+			group = 0
+		},
+		{
+			id = 101367,
+			prob = 10,
+			name = "[Special] Small Mana Potion 50",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Event] New Year Oval Artifact 11",
+			group = 0
+		}
+	},
+	[108961] = {
+		{
+			id = 14614,
+			prob = 10,
+			name = "Special Defense Potion 30",
+			group = 0
+		},
+		{
+			id = 6833,
+			prob = 10,
+			name = "[Limited] Token of Siegfried 20",
+			group = 0
+		},
+		{
+			id = 100061,
+			prob = 10,
+			name = "[Event] Crimson Elixir 20",
+			group = 0
+		},
+		{
+			id = 14873,
+			prob = 10,
+			name = "[Promo] Bubble Gum 15",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Event] New Year Oval Artifact 6",
+			group = 0
+		}
+	},
+	[108962] = {
+		{
+			id = 6909,
+			prob = 10,
+			name = "Nyangvine 100",
+			group = 0
+		},
+		{
+			id = 101271,
+			prob = 10,
+			name = "Costume Stone Chest 26 2",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Event] New Year Oval Artifact 6",
+			group = 0
+		}
+	},
+	[108963] = {
+		{
+			id = 6909,
+			prob = 10,
+			name = "Nyangvine 200",
+			group = 0
+		},
+		{
+			id = 101271,
+			prob = 10,
+			name = "Costume Stone Chest 26 4",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Event] New Year Oval Artifact 12",
+			group = 0
+		}
+	},
+	[108964] = {
+		{
+			id = 6909,
+			prob = 10,
+			name = "Nyangvine 300",
+			group = 0
+		},
+		{
+			id = 101271,
+			prob = 10,
+			name = "Costume Stone Chest 26 6",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Event] New Year Oval Artifact 18",
 			group = 0
 		}
 	},
@@ -94873,9 +95969,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108785,
+			id = 108941,
 			prob = 1,
-			name = "Frozen Artifact Bag 11",
+			name = "New Year Artifact Bag 11",
 			group = 0
 		}
 	},
@@ -94887,9 +95983,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108785,
+			id = 108941,
 			prob = 1,
-			name = "Frozen Artifact Bag",
+			name = "New Year Artifact Bag",
 			group = 0
 		}
 	},
@@ -95013,9 +96109,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108785,
+			id = 108941,
 			prob = 1,
-			name = "Frozen Artifact Bag 11",
+			name = "New Year Artifact Bag 11",
 			group = 0
 		}
 	},
@@ -95027,9 +96123,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108785,
+			id = 108941,
 			prob = 1,
-			name = "Frozen Artifact Bag",
+			name = "New Year Artifact Bag",
 			group = 0
 		}
 	},
@@ -95107,9 +96203,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108785,
+			id = 108941,
 			prob = 1,
-			name = "Frozen Artifact Bag 11",
+			name = "New Year Artifact Bag 11",
 			group = 0
 		}
 	},
@@ -95121,9 +96217,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108785,
+			id = 108941,
 			prob = 1,
-			name = "Frozen Artifact Bag",
+			name = "New Year Artifact Bag",
 			group = 0
 		}
 	},
@@ -95605,9 +96701,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108785,
+			id = 108941,
 			prob = 1,
-			name = "Frozen Artifact Bag 11",
+			name = "New Year Artifact Bag 11",
 			group = 0
 		}
 	},

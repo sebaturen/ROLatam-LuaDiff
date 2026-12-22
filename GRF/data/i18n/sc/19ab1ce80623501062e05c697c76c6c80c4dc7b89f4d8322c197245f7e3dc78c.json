@@ -263,5 +263,15 @@
         "en-US": "This door is open only to those who are ^0000CDBase Level 230 or higher^000000.",
         "pt-BR": "Esta porta só está aberta para quem tem ^0000CDnível base 230 ou superior^000000.",
         "es-ES": "La puerta solo se abre a quien tenga un ^0000CDNivel Base 230 o superior^000000."
+    },
+    "1VvJDQ": {
+        "en-US": "[Administrator Beta]\nI'm afraid it would be too dangerous for you to enter, adventurer. This area is densely populated with dangerous monsters, so we only open the gate to adventurers who are ^0000CDBase Level 240^000000 or higher.",
+        "pt-BR": "[Administrador Beta]\nParece que seria perigoso até mesmo para um aventureiro como você entrar. Como esta área está repleta de monstros perigosos, só abrimos a passagem para aventureiros de ^0000CDNível Base 240^000000 ou superior.",
+        "es-ES": "[Administrador Beta]\nParece que incluso para un aventurero como usted sería peligroso entrar. Como es una zona con una alta concentración de monstruos peligrosos, solo abrimos la puerta a los aventureros con ^0000CDNv. base 240^000000 o superior."
+    },
+    "1lvJDQ": {
+        "en-US": "This gate is only open to adventurers who are ^0000CDBase Level 240 or higher^000000.",
+        "pt-BR": "Esta passagem está aberta apenas para quem tiver ^0000CDNível Base 240 ou superior^000000.",
+        "es-ES": "Esta puerta solo está abierta para quienes tengan ^0000CDNv. base 240 o superior^000000."
     }
 }

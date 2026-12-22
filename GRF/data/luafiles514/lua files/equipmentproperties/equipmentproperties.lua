@@ -141850,10 +141850,51 @@ Item = {
 			0,
 			0
 		},
+		OnStartEquip = function()
+			local temp, temp3, temp4, tempGrade = 0, 0, 0, 0
+			temp = GetRefineLevel(10)
+			temp3 = math.floor(temp / 3)
+			temp4 = math.floor(temp / 4)
+			RaceAddDamage(9999, temp3 * 5)
+			AddMeleeAttackDamage(1, temp4 * 7)
+			if 6 < temp then
+				AddExtParam(0, 244, 50)
+			end
+			if 8 < temp then
+				AddExtParam(0, 167, 10)
+			end
+			if 10 < temp then
+				AddExtParam(0, 207, 5)
+			end
+			tempGrade = GetEquipGradeLevel(10)
+			if 0 < tempGrade then
+				AddExtParam(0, 111, 5)
+			end
+			if 1 < tempGrade then
+				AddExtParam(0, 242, 3)
+				AddExtParam(0, 243, 3)
+			end
+			if 2 < tempGrade then
+				AddExtParam(0, 242, 2)
+				AddExtParam(0, 243, 2)
+				AddExtParam(0, 234, 2)
+				AddExtParam(0, 237, 2)
+			end
+			if 3 < tempGrade then
+				AddExtParam(0, 244, 50)
+				AddExtParam(0, 245, 50)
+			end
+			if 3 < tempGrade and 11 < temp then
+				SubSFCTEquipAmount(500, 0)
+			elseif 10 < temp then
+				SubSFCTEquipAmount(300, 0)
+			end
+		end,
 		Combiitem = {
 			2000002875,
 			2000002876,
-			2000003067
+			2000003067,
+			2000003349
 		}
 	},
 	[400383] = {
@@ -141947,7 +141988,54 @@ Item = {
 			0,
 			0
 		},
-		Combiitem = {2000003079, 2000003080}
+		OnStartEquip = function()
+			local temp, temp3, temp4, tempGrade = 0, 0, 0, 0
+			temp = GetRefineLevel(10)
+			temp3 = math.floor(temp / 3)
+			temp4 = math.floor(temp / 4)
+			RaceAddDamage(9999, temp3 * 5)
+			AddMeleeAttackDamage(1, temp4 * 7)
+			AddRangeAttackDamage(1, temp4 * 7)
+			if 6 < temp then
+				AddExtParam(0, 244, 50)
+			end
+			if 8 < temp then
+				SubSpellCastTime(5)
+				AddExtParam(0, 52, 50)
+			end
+			if 10 < temp then
+				AddExtParam(0, 207, 5)
+			end
+			tempGrade = GetEquipGradeLevel(10)
+			if 0 < tempGrade then
+				AddExtParam(0, 111, 5)
+			end
+			if 1 < tempGrade then
+				AddExtParam(0, 242, 3)
+				AddExtParam(0, 243, 3)
+			end
+			if 2 < tempGrade then
+				AddExtParam(0, 242, 2)
+				AddExtParam(0, 243, 2)
+				AddExtParam(0, 238, 2)
+				AddExtParam(0, 237, 2)
+			end
+			if 3 < tempGrade then
+				AddExtParam(0, 244, 50)
+				AddExtParam(0, 245, 50)
+			end
+			if 3 < tempGrade and 11 < temp then
+				SubSFCTEquipAmount(500, 0)
+			elseif 10 < temp then
+				SubSFCTEquipAmount(300, 0)
+			end
+		end,
+		Combiitem = {
+			2000003079,
+			2000003080,
+			2000003352,
+			2000003353
+		}
 	},
 	[400385] = {
 		Type = "armor",
@@ -141970,13 +142058,58 @@ Item = {
 			0,
 			0
 		},
+		OnStartEquip = function()
+			local temp, temp3, temp4, tempGrade = 0, 0, 0, 0
+			temp = GetRefineLevel(10)
+			temp3 = math.floor(temp / 3)
+			temp4 = math.floor(temp / 4)
+			RaceAddDamage(9999, temp3 * 5)
+			AddMdamage_Race(9999, temp3 * 5)
+			AddRangeAttackDamage(1, temp4 * 7)
+			AddSkillMDamage(10, temp4 * 7)
+			if 6 < temp then
+				AddExtParam(0, 244, 50)
+			end
+			if 8 < temp then
+				SubSpellCastTime(10)
+			end
+			if 10 < temp then
+				AddExtParam(0, 207, 5)
+				AddExtParam(0, 140, 5)
+			end
+			tempGrade = GetEquipGradeLevel(10)
+			if 0 < tempGrade then
+				AddExtParam(0, 111, 5)
+			end
+			if 1 < tempGrade then
+				AddExtParam(0, 242, 3)
+				AddExtParam(0, 243, 3)
+			end
+			if 2 < tempGrade then
+				AddExtParam(0, 242, 2)
+				AddExtParam(0, 243, 2)
+				AddExtParam(0, 238, 2)
+				AddExtParam(0, 237, 2)
+			end
+			if 3 < tempGrade then
+				AddExtParam(0, 244, 50)
+				AddExtParam(0, 245, 50)
+			end
+			if 3 < tempGrade and 11 < temp then
+				SubSFCTEquipAmount(500, 0)
+			elseif 10 < temp then
+				SubSFCTEquipAmount(300, 0)
+			end
+		end,
 		Combiitem = {
 			2000003075,
 			2000003076,
 			2000003077,
 			2000003078,
 			2000003279,
-			2000003280
+			2000003280,
+			2000003350,
+			2000003351
 		}
 	},
 	[400386] = {
@@ -142240,7 +142373,8 @@ Item = {
 			2000003060,
 			2000003061,
 			2000003093,
-			2000003115
+			2000003115,
+			2000003347
 		}
 	},
 	[400394] = {
@@ -142268,7 +142402,8 @@ Item = {
 			2000003062,
 			2000003063,
 			2000003094,
-			2000003116
+			2000003116,
+			2000003348
 		}
 	},
 	[400395] = {
@@ -142584,7 +142719,16 @@ Item = {
 			0,
 			0
 		},
-		Combiitem = {2000003187}
+		OnStartEquip = function()
+			local temp = 0
+			temp = GetRefineLevel(GetLocation())
+			AddExtParam(0, 109, temp * 10)
+		end,
+		Combiitem = {
+			2000003187,
+			2000003357,
+			2000003358
+		}
 	},
 	[24801] = {
 		Type = "armor",
@@ -142607,7 +142751,16 @@ Item = {
 			0,
 			0
 		},
-		Combiitem = {2000003187}
+		OnStartEquip = function()
+			local temp = 0
+			temp = GetRefineLevel(GetLocation())
+			AddExtParam(0, 109, temp * 10)
+		end,
+		Combiitem = {
+			2000003187,
+			2000003358,
+			2000003359
+		}
 	},
 	[24802] = {
 		Type = "armor",
@@ -142630,7 +142783,16 @@ Item = {
 			0,
 			0
 		},
-		Combiitem = {2000003187}
+		OnStartEquip = function()
+			local temp = 0
+			temp = GetRefineLevel(GetLocation())
+			AddExtParam(0, 109, temp * 10)
+		end,
+		Combiitem = {
+			2000003187,
+			2000003363,
+			2000003364
+		}
 	},
 	[24803] = {
 		Type = "armor",
@@ -142653,7 +142815,16 @@ Item = {
 			0,
 			0
 		},
-		Combiitem = {2000003187}
+		OnStartEquip = function()
+			local temp = 0
+			temp = GetRefineLevel(GetLocation())
+			AddExtParam(0, 109, temp * 10)
+		end,
+		Combiitem = {
+			2000003187,
+			2000003364,
+			2000003365
+		}
 	},
 	[24804] = {
 		Type = "armor",
@@ -143116,7 +143287,16 @@ Item = {
 			0,
 			0
 		},
-		Combiitem = {2000003191}
+		OnStartEquip = function()
+			local temp = 0
+			temp = GetRefineLevel(GetLocation())
+			AddExtParam(0, 109, temp * 10)
+		end,
+		Combiitem = {
+			2000003191,
+			2000003360,
+			2000003361
+		}
 	},
 	[24821] = {
 		Type = "armor",
@@ -143139,7 +143319,16 @@ Item = {
 			0,
 			0
 		},
-		Combiitem = {2000003191}
+		OnStartEquip = function()
+			local temp = 0
+			temp = GetRefineLevel(GetLocation())
+			AddExtParam(0, 109, temp * 10)
+		end,
+		Combiitem = {
+			2000003191,
+			2000003361,
+			2000003362
+		}
 	},
 	[24822] = {
 		Type = "armor",
@@ -143162,7 +143351,16 @@ Item = {
 			0,
 			0
 		},
-		Combiitem = {2000003191}
+		OnStartEquip = function()
+			local temp = 0
+			temp = GetRefineLevel(GetLocation())
+			AddExtParam(0, 109, temp * 10)
+		end,
+		Combiitem = {
+			2000003191,
+			2000003366,
+			2000003367
+		}
 	},
 	[24823] = {
 		Type = "armor",
@@ -143185,7 +143383,16 @@ Item = {
 			0,
 			0
 		},
-		Combiitem = {2000003191}
+		OnStartEquip = function()
+			local temp = 0
+			temp = GetRefineLevel(GetLocation())
+			AddExtParam(0, 109, temp * 10)
+		end,
+		Combiitem = {
+			2000003191,
+			2000003367,
+			2000003368
+		}
 	},
 	[24824] = {
 		Type = "armor",
@@ -147377,7 +147584,41 @@ Item = {
 			0,
 			0,
 			0
-		}
+		},
+		OnStartEquip = function()
+			local temp, tempGrade = 0, 0
+			AddExtParam(0, 109, 500)
+			AddExtParam(0, 110, 100)
+			temp = GetRefineLevel(GetLocation())
+			AddExtParam(0, 111, math.floor(temp / 2))
+			AddExtParam(0, 112, math.floor(temp / 2))
+			if 6 < temp then
+				AddExtParam(0, 207, 7)
+			end
+			if 8 < temp then
+				AddMeleeAttackDamage(1, 10)
+				AddRangeAttackDamage(1, 10)
+			end
+			tempGrade = GetEquipGradeLevel(GetLocation())
+			if 0 < tempGrade then
+				AddExtParam(0, 244, 50)
+				AddExtParam(0, 245, 50)
+			end
+			if 1 < tempGrade then
+				AddDamage_Size(1, 0, 10)
+				AddDamage_Size(1, 1, 10)
+				AddDamage_Size(1, 2, 10)
+			end
+			if 2 < tempGrade then
+				AddExtParam(0, 242, 7)
+				AddExtParam(0, 243, 7)
+			end
+			if 3 < tempGrade and 10 < temp then
+				SubSFCTEquipAmount(1000, 0)
+			elseif 3 < tempGrade or 10 < temp then
+				SubSFCTEquipAmount(500, 0)
+			end
+		end
 	},
 	[470215] = {
 		Type = "armor",
@@ -147785,7 +148026,40 @@ Item = {
 			0,
 			0,
 			0
-		}
+		},
+		OnStartEquip = function()
+			local temp, tempGrade = 0, 0
+			AddExtParam(0, 109, 500)
+			AddExtParam(0, 110, 100)
+			temp = GetRefineLevel(GetLocation())
+			AddExtParam(0, 111, math.floor(temp / 2))
+			AddExtParam(0, 112, math.floor(temp / 2))
+			if 6 < temp then
+				AddExtParam(0, 207, 7)
+			end
+			if 8 < temp then
+				AddMeleeAttackDamage(1, 10)
+			end
+			tempGrade = GetEquipGradeLevel(GetLocation())
+			if 0 < tempGrade then
+				AddExtParam(0, 244, 50)
+				AddExtParam(0, 245, 50)
+			end
+			if 1 < tempGrade then
+				AddDamage_Size(1, 0, 10)
+				AddDamage_Size(1, 1, 10)
+				AddDamage_Size(1, 2, 10)
+			end
+			if 2 < tempGrade then
+				AddExtParam(0, 242, 7)
+				AddExtParam(0, 243, 7)
+			end
+			if 3 < tempGrade and 10 < temp then
+				SubSFCTEquipAmount(1000, 0)
+			elseif 3 < tempGrade or 10 < temp then
+				SubSFCTEquipAmount(500, 0)
+			end
+		end
 	},
 	[470223] = {
 		Type = "armor",
@@ -148695,7 +148969,45 @@ Item = {
 			0,
 			0,
 			0
-		}
+		},
+		OnStartEquip = function()
+			local temp, tempGrade = 0, 0
+			AddExtParam(0, 109, 500)
+			AddExtParam(0, 110, 100)
+			temp = GetRefineLevel(GetLocation())
+			AddExtParam(0, 111, math.floor(temp / 2))
+			AddExtParam(0, 112, math.floor(temp / 2))
+			if 6 < temp then
+				AddExtParam(0, 207, 7)
+				AddExtParam(0, 140, 7)
+			end
+			if 8 < temp then
+				AddRangeAttackDamage(1, 10)
+				AddSkillMDamage(10, 10)
+			end
+			tempGrade = GetEquipGradeLevel(GetLocation())
+			if 0 < tempGrade then
+				AddExtParam(0, 244, 50)
+				AddExtParam(0, 245, 50)
+			end
+			if 1 < tempGrade then
+				AddDamage_Size(1, 0, 10)
+				AddDamage_Size(1, 1, 10)
+				AddDamage_Size(1, 2, 10)
+				AddMDamage_Size(1, 0, 10)
+				AddMDamage_Size(1, 1, 10)
+				AddMDamage_Size(1, 2, 10)
+			end
+			if 2 < tempGrade then
+				AddExtParam(0, 242, 7)
+				AddExtParam(0, 243, 7)
+			end
+			if 3 < tempGrade and 10 < temp then
+				SubSFCTEquipAmount(1000, 0)
+			elseif 3 < tempGrade or 10 < temp then
+				SubSFCTEquipAmount(500, 0)
+			end
+		end
 	},
 	[470226] = {
 		Type = "armor",
@@ -164653,7 +164965,13 @@ Item = {
 			2000003291,
 			2000003292,
 			2000003293,
-			2000003294
+			2000003294,
+			2000003363,
+			2000003364,
+			2000003365,
+			2000003366,
+			2000003367,
+			2000003368
 		}
 	},
 	[24793] = {
@@ -164721,7 +165039,13 @@ Item = {
 			2000003285,
 			2000003286,
 			2000003287,
-			2000003288
+			2000003288,
+			2000003357,
+			2000003358,
+			2000003359,
+			2000003360,
+			2000003361,
+			2000003362
 		}
 	},
 	[24883] = {
@@ -173472,6 +173796,170 @@ Item = {
 			0,
 			0,
 			0
+		}
+	},
+	[401708] = {
+		Type = "armor",
+		Stat = {
+			10,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			2,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0
+		},
+		OnStartEquip = function()
+			local temp, temp1, temp2, temp3 = 0, 0, 0, 0
+			temp = GetRefineLevel(10)
+			temp1 = GetEquipGradeLevel(10)
+			temp2 = math.floor(temp / 2)
+			temp3 = math.floor(temp / 3)
+			AddExtParam(0, 234, 5)
+			AddExtParam(0, 238, 5)
+			SubExtParam(0, 112, 10)
+			SubSpellCastTime(10)
+			AddExtParam(0, 41, 25 * temp2)
+			AddExtParam(0, 47, 10 * temp2)
+			if 6 < temp then
+				AddGuideAttack(25)
+				AddDamage_CRI(1, 25)
+			end
+			if 8 < temp then
+				AddExtParam(0, 41, 40)
+				AddExtParam(0, 207, 10)
+			end
+			if 10 < temp then
+				AddExtParam(0, 242, 12)
+				AddDamage_Property(1, 10, 12)
+			end
+			if 0 < temp1 then
+				AddExtParam(0, 207, 5)
+				AddExtParam(0, 234, 5)
+			end
+			if 1 < temp1 then
+				AddDamage_Size(1, 0, 12)
+				AddDamage_Size(1, 1, 12)
+				AddDamage_Size(1, 2, 12)
+			end
+			if 2 < temp1 then
+				AddExtParam(0, 242, 2)
+				SubSFCTEquipAmount(500, 0)
+			end
+			if 3 < temp1 then
+				AddExtParam(0, 242, 2 * temp3)
+				RaceAddDamage(0, 3 * temp3)
+				RaceAddDamage(1, 3 * temp3)
+				RaceAddDamage(2, 3 * temp3)
+				RaceAddDamage(3, 3 * temp3)
+				RaceAddDamage(4, 3 * temp3)
+				RaceAddDamage(5, 3 * temp3)
+				RaceAddDamage(6, 3 * temp3)
+				RaceAddDamage(7, 3 * temp3)
+				RaceAddDamage(8, 3 * temp3)
+				RaceAddDamage(9, 3 * temp3)
+			end
+		end,
+		Combiitem = {
+			2000003354,
+			2000003355,
+			2000003356
+		}
+	},
+	[481046] = {
+		Type = "armor",
+		Stat = {
+			50,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			10,
+			2,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0
+		},
+		OnStartEquip = function()
+			local temp, temp2 = 0, 0
+			temp = GetRefineLevel(5)
+			temp2 = GetEquipGradeLevel(5)
+			EnableSkill(3045, 1)
+			AddExtParam(0, 103, 5 + math.floor(temp / 2))
+			AddExtParam(0, 107, 5 + math.floor(temp / 2))
+			AddExtParam(0, 106, 5 + math.floor(temp / 2))
+			AddExtParam(0, 105, 5 + math.floor(temp / 2))
+			AddExtParam(0, 108, 5 + math.floor(temp / 2))
+			AddExtParam(0, 104, 5 + math.floor(temp / 2))
+			AddExtParam(0, 200, 15 * math.floor(temp / 3))
+			AddExtParam(0, 41, 15 * math.floor(temp / 3))
+			AddMDamage_Property(1, 10, 4 * math.floor(temp / 4))
+			AddDamage_Property(1, 10, 4 * math.floor(temp / 4))
+			if 10 < temp then
+				AddExtParam(0, 140, 7)
+				AddExtParam(0, 207, 7)
+				AddExtParam(0, 167, 15)
+			end
+			if 8 < temp then
+				SubSpellDelay(5)
+				SubSpellCastTime(15)
+			end
+			if 0 < temp2 then
+				AddExtParam(0, 234, 5)
+				AddExtParam(0, 237, 5)
+				AddExtParam(0, 235, 5)
+				AddExtParam(0, 236, 5)
+				AddExtParam(0, 239, 5)
+				AddExtParam(0, 238, 5)
+			end
+			if 1 < temp2 then
+				AddExtParam(0, 111, 10)
+				AddExtParam(0, 112, 10)
+			end
+			if 2 < temp2 then
+				AddExtParam(0, 244, 50)
+				AddExtParam(0, 245, 50)
+			end
+			if 3 < temp2 then
+				AddDamage_Size(1, 0, 10)
+				AddDamage_Size(1, 1, 10)
+				AddDamage_Size(1, 2, 10)
+				AddMDamage_Size(1, 0, 10)
+				AddMDamage_Size(1, 1, 10)
+				AddMDamage_Size(1, 2, 10)
+			end
+		end,
+		Combiitem = {
+			2000003369,
+			2000003370,
+			2000003371,
+			2000003372,
+			2000003373,
+			2000003374,
+			2000003375,
+			2000003376,
+			2000003377,
+			2000003378,
+			2000003379,
+			2000003380,
+			2000003381
 		}
 	},
 	[2278] = {
@@ -197310,7 +197798,45 @@ Item = {
 			0,
 			0
 		},
-		Combiitem = {2000003067}
+		OnStartEquip = function()
+			local temp, temp3 = 0, 0
+			temp = GetRefineLevel(GetLocation())
+			temp3 = GetEquipGradeLevel(GetLocation())
+			AddExtParam(0, 207, 5)
+			AddExtParam(0, 234, 2)
+			AddDamage_SKID(1, 5292, 5)
+			if 4 < temp then
+				AddDamage_SKID(1, 5292, 10)
+			end
+			if 6 < temp then
+				AddMeleeAttackDamage(1, 5)
+			end
+			if 8 < temp then
+				AddDamage_SKID(1, 5292, 10)
+			end
+			if 9 < temp then
+				AddExtParam(0, 167, 10)
+			end
+			if 10 < temp then
+				AddDamage_SKID(1, 5292, 5)
+				AddMeleeAttackDamage(1, 15)
+			end
+			if 0 < temp3 then
+				AddMeleeAttackDamage(1, 10)
+			end
+			if 1 < temp3 then
+				AddDamage_Size(1, 0, 10)
+				AddDamage_Size(1, 1, 10)
+				AddDamage_Size(1, 2, 10)
+			end
+			if 2 < temp3 then
+				RaceAddDamage(9999, 10)
+			end
+			if 3 < temp3 then
+				AddDamage_Property(1, 10, 10)
+			end
+		end,
+		Combiitem = {2000003067, 2000003349}
 	},
 	[610045] = {
 		Type = "Mweapon",
@@ -203923,7 +204449,45 @@ Item = {
 			0,
 			0
 		},
-		Combiitem = {2000003079}
+		OnStartEquip = function()
+			local temp, temp3 = 0, 0
+			temp = GetRefineLevel(GetLocation())
+			temp3 = GetEquipGradeLevel(GetLocation())
+			AddExtParam(0, 207, 5)
+			AddExtParam(0, 238, 2)
+			AddDamage_SKID(1, 5334, 5)
+			if 4 < temp then
+				AddDamage_SKID(1, 5334, 10)
+			end
+			if 6 < temp then
+				AddRangeAttackDamage(1, 5)
+			end
+			if 8 < temp then
+				AddDamage_SKID(1, 5334, 10)
+			end
+			if 9 < temp then
+				AddExtParam(0, 52, 100)
+			end
+			if 10 < temp then
+				AddDamage_SKID(1, 5334, 5)
+				AddDamage_SKID(1, 5330, 15)
+			end
+			if 0 < temp3 then
+				AddRangeAttackDamage(1, 10)
+			end
+			if 1 < temp3 then
+				AddDamage_Size(1, 0, 10)
+				AddDamage_Size(1, 1, 10)
+				AddDamage_Size(1, 2, 10)
+			end
+			if 2 < temp3 then
+				RaceAddDamage(9999, 10)
+			end
+			if 3 < temp3 then
+				AddDamage_Property(1, 10, 10)
+			end
+		end,
+		Combiitem = {2000003079, 2000003352}
 	},
 	[700066] = {
 		Type = "Rweapon",
@@ -206170,7 +206734,8 @@ Item = {
 			AddExtParam(0, 111, 100)
 			SubExtParam(0, 47, 50)
 			SubExtParam(0, 45, 50)
-		end
+		end,
+		Combiitem = {2000003356}
 	},
 	[4303] = {
 		Type = "card",
@@ -208466,7 +209031,8 @@ Item = {
 		OnStartEquip = function()
 			AddExtParam(0, 109, 10000)
 			SubExtParam(0, 104, 10)
-		end
+		end,
+		Combiitem = {2000003355}
 	},
 	[4700] = {
 		Type = "card",
@@ -211531,7 +212097,7 @@ Item = {
 			end
 		end,
 		OnStartPretendEquip = true,
-		Combiitem = {2000000518}
+		Combiitem = {2000000518, 2000003378}
 	},
 	[4672] = {
 		Type = "card",
@@ -211563,7 +212129,7 @@ Item = {
 			end
 		end,
 		OnStartPretendEquip = true,
-		Combiitem = {2000000519}
+		Combiitem = {2000000519, 2000003379}
 	},
 	[4673] = {
 		Type = "card",
@@ -211595,7 +212161,7 @@ Item = {
 			end
 		end,
 		OnStartPretendEquip = true,
-		Combiitem = {2000000520}
+		Combiitem = {2000000520, 2000003373}
 	},
 	[4674] = {
 		Type = "card",
@@ -211627,7 +212193,7 @@ Item = {
 			end
 		end,
 		OnStartPretendEquip = true,
-		Combiitem = {2000000521}
+		Combiitem = {2000000521, 2000003371}
 	},
 	[4675] = {
 		Type = "card",
@@ -211659,7 +212225,7 @@ Item = {
 			end
 		end,
 		OnStartPretendEquip = true,
-		Combiitem = {2000000522}
+		Combiitem = {2000000522, 2000003369}
 	},
 	[4676] = {
 		Type = "card",
@@ -211691,7 +212257,7 @@ Item = {
 			end
 		end,
 		OnStartPretendEquip = true,
-		Combiitem = {2000000523}
+		Combiitem = {2000000523, 2000003374}
 	},
 	[4677] = {
 		Type = "card",
@@ -211723,7 +212289,7 @@ Item = {
 			end
 		end,
 		OnStartPretendEquip = true,
-		Combiitem = {2000000530}
+		Combiitem = {2000000530, 2000003372}
 	},
 	[4678] = {
 		Type = "card",
@@ -211755,7 +212321,7 @@ Item = {
 			end
 		end,
 		OnStartPretendEquip = true,
-		Combiitem = {2000000524}
+		Combiitem = {2000000524, 2000003381}
 	},
 	[4679] = {
 		Type = "card",
@@ -211787,7 +212353,7 @@ Item = {
 			end
 		end,
 		OnStartPretendEquip = true,
-		Combiitem = {2000000525}
+		Combiitem = {2000000525, 2000003376}
 	},
 	[4680] = {
 		Type = "card",
@@ -211819,7 +212385,7 @@ Item = {
 			end
 		end,
 		OnStartPretendEquip = true,
-		Combiitem = {2000000526}
+		Combiitem = {2000000526, 2000003375}
 	},
 	[4681] = {
 		Type = "card",
@@ -211851,7 +212417,7 @@ Item = {
 			end
 		end,
 		OnStartPretendEquip = true,
-		Combiitem = {2000000527}
+		Combiitem = {2000000527, 2000003370}
 	},
 	[4682] = {
 		Type = "card",
@@ -211883,7 +212449,7 @@ Item = {
 			end
 		end,
 		OnStartPretendEquip = true,
-		Combiitem = {2000000528}
+		Combiitem = {2000000528, 2000003377}
 	},
 	[4683] = {
 		Type = "card",
@@ -211915,7 +212481,7 @@ Item = {
 			end
 		end,
 		OnStartPretendEquip = true,
-		Combiitem = {2000000529}
+		Combiitem = {2000000529, 2000003380}
 	},
 	[4684] = {
 		Type = "card",
@@ -214372,7 +214938,8 @@ Item = {
 			if 9 < temp then
 				SetIgnoreDefClass_Percent(1, 50)
 			end
-		end
+		end,
+		Combiitem = {2000003354}
 	},
 	[27295] = {
 		Type = "card",
@@ -232921,6 +233488,38 @@ Item = {
 			AddExtParam(0, 112, temp)
 		end
 	},
+	[312200] = {
+		Type = "card",
+		OnStartEquip = function()
+			local temp = 0
+			temp = math.floor(GetRefineLevel(GetLocation()) / 2)
+			AddDamage_SKID(1, 5202, 2 + temp)
+		end
+	},
+	[312201] = {
+		Type = "card",
+		OnStartEquip = function()
+			local temp = 0
+			temp = math.floor(GetRefineLevel(GetLocation()) / 2)
+			AddDamage_SKID(1, 5213, 2 + temp)
+		end
+	},
+	[312202] = {
+		Type = "card",
+		OnStartEquip = function()
+			local temp = 0
+			temp = math.floor(GetRefineLevel(GetLocation()) / 2)
+			AddDamage_SKID(1, 5208, 2 + temp)
+		end
+	},
+	[312203] = {
+		Type = "card",
+		OnStartEquip = function()
+			local temp = 0
+			temp = math.floor(GetRefineLevel(GetLocation()) / 2)
+			AddDamage_SKID(1, 5211, 2 + temp)
+		end
+	},
 	[312204] = {
 		Type = "card",
 		OnStartEquip = function()
@@ -232968,6 +233567,41 @@ Item = {
 			local temp = 0
 			temp = math.floor(GetRefineLevel(GetLocation()) / 2)
 			AddDamage_SKID(1, 5283, 2 + temp)
+		end
+	},
+	[312220] = {
+		Type = "card",
+		OnStartEquip = function()
+			local temp = 0
+			temp = math.floor(GetRefineLevel(GetLocation()) / 2)
+			AddDamage_SKID(1, 5249, 2 + temp)
+			AddDamage_SKID(1, 5251, 2 + temp)
+		end
+	},
+	[312221] = {
+		Type = "card",
+		OnStartEquip = function()
+			local temp = 0
+			temp = math.floor(GetRefineLevel(GetLocation()) / 2)
+			AddDamage_SKID(1, 5250, 2 + temp)
+			AddDamage_SKID(1, 5253, 2 + temp)
+		end
+	},
+	[312222] = {
+		Type = "card",
+		OnStartEquip = function()
+			local temp = 0
+			temp = math.floor(GetRefineLevel(GetLocation()) / 2)
+			AddDamage_SKID(1, 5248, 2 + temp)
+			AddDamage_SKID(1, 5252, 2 + temp)
+		end
+	},
+	[312223] = {
+		Type = "card",
+		OnStartEquip = function()
+			local temp = 0
+			temp = math.floor(GetRefineLevel(GetLocation()) / 2)
+			AddDamage_SKID(1, 5244, 2 + temp)
 		end
 	},
 	[312231] = {
@@ -233085,6 +233719,14 @@ Item = {
 	[300195] = {
 		Type = "card",
 		Combiitem = {2000002551}
+	},
+	[312302] = {
+		Type = "card",
+		OnStartEquip = function()
+			local temp = 0
+			temp = math.floor(GetRefineLevel(GetLocation()) / 2)
+			AddDamage_SKID(1, 6001, 2 + temp)
+		end
 	},
 	[312056] = {
 		Type = "card",
@@ -240949,7 +241591,46 @@ Item = {
 			0,
 			0
 		},
-		Combiitem = {2000003062}
+		OnStartEquip = function()
+			local temp, temp3 = 0, 0
+			temp = GetRefineLevel(GetLocation())
+			temp3 = GetEquipGradeLevel(GetLocation())
+			SplashAttack(1)
+			AddExtParam(0, 207, 5)
+			AddExtParam(0, 238, 2)
+			AddDamage_SKID(1, 5409, 5)
+			if 4 < temp then
+				AddDamage_SKID(1, 5409, 10)
+			end
+			if 6 < temp then
+				AddRangeAttackDamage(1, 5)
+			end
+			if 8 < temp then
+				AddDamage_SKID(1, 5409, 10)
+			end
+			if 9 < temp then
+				AddExtParam(0, 167, 10)
+			end
+			if 10 < temp then
+				AddDamage_SKID(1, 5409, 5)
+				AddRangeAttackDamage(1, 15)
+			end
+			if 0 < temp3 then
+				AddRangeAttackDamage(1, 10)
+			end
+			if 1 < temp3 then
+				AddDamage_Size(1, 0, 10)
+				AddDamage_Size(1, 1, 10)
+				AddDamage_Size(1, 2, 10)
+			end
+			if 2 < temp3 then
+				RaceAddDamage(9999, 10)
+			end
+			if 3 < temp3 then
+				AddDamage_Property(1, 10, 10)
+			end
+		end,
+		Combiitem = {2000003062, 2000003348}
 	},
 	[820021] = {
 		Type = "Rweapon",
@@ -241012,7 +241693,45 @@ Item = {
 			0,
 			0
 		},
-		Combiitem = {2000003060}
+		OnStartEquip = function()
+			local temp, temp3 = 0, 0
+			temp = GetRefineLevel(GetLocation())
+			temp3 = GetEquipGradeLevel(GetLocation())
+			AddExtParam(0, 207, 5)
+			AddExtParam(0, 238, 2)
+			AddDamage_SKID(1, 5408, 5)
+			if 4 < temp then
+				AddDamage_SKID(1, 5408, 10)
+			end
+			if 6 < temp then
+				AddRangeAttackDamage(1, 5)
+			end
+			if 8 < temp then
+				AddDamage_SKID(1, 5408, 10)
+			end
+			if 9 < temp then
+				SubSpellDelay(10)
+			end
+			if 10 < temp then
+				AddDamage_SKID(1, 5408, 5)
+				AddRangeAttackDamage(1, 15)
+			end
+			if 0 < temp3 then
+				AddRangeAttackDamage(1, 10)
+			end
+			if 1 < temp3 then
+				AddDamage_Size(1, 0, 10)
+				AddDamage_Size(1, 1, 10)
+				AddDamage_Size(1, 2, 10)
+			end
+			if 2 < temp3 then
+				RaceAddDamage(9999, 10)
+			end
+			if 3 < temp3 then
+				AddDamage_Property(1, 10, 10)
+			end
+		end,
+		Combiitem = {2000003060, 2000003347}
 	},
 	[840020] = {
 		Type = "Rweapon",
@@ -276213,7 +276932,7 @@ Item = {
 				AddDamage_Property(1, 10, 10)
 			end
 		end,
-		Combiitem = {2000003080}
+		Combiitem = {2000003080, 2000003353}
 	},
 	[510092] = {
 		Type = "Mweapon",
@@ -276397,7 +277116,7 @@ Item = {
 				AddDamage_Property(1, 10, 10)
 			end
 		end,
-		Combiitem = {2000003077}
+		Combiitem = {2000003077, 2000003350}
 	},
 	[580037] = {
 		Type = "Mweapon",
@@ -276520,7 +277239,7 @@ Item = {
 				AddDamage_Property(1, 10, 10)
 			end
 		end,
-		Combiitem = {2000003078}
+		Combiitem = {2000003078, 2000003351}
 	},
 	[500057] = {
 		Type = "Mweapon",
@@ -283059,6 +283778,118 @@ Item = {
 			end
 		end,
 		Combiitem = {2000002595}
+	},
+	[550247] = {
+		Type = "Mweapon",
+		Stat = {
+			0,
+			10,
+			5,
+			210,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			5,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0
+		},
+		OnStartEquip = function()
+			local temp, temp2, temp4 = 0, 0, 0
+			temp = GetRefineLevel(4)
+			temp2 = math.floor(temp / 2)
+			AddHealValue(temp * 6)
+			AddExtParam(0, 254, temp)
+			SubRangeAttackDamage(0, 10 + temp2 * 3)
+			AddExtParam(0, 200, temp2 * 20)
+			if 6 < temp then
+				AddRaceTolerace(9, 10)
+				AddRaceTolerace(7, 10)
+				AddRaceTolerace(10, 10)
+			end
+			if 8 < temp then
+			end
+			if 10 < temp then
+				SubSkillDelay(2052, 9000)
+				SubSkillDelay(5269, 9000)
+			end
+			temp4 = GetEquipGradeLevel(4)
+			if 0 < temp4 then
+				AddExtParam(0, 111, 10)
+			end
+			if 1 < temp4 then
+				AddExtParam(0, 51, 200)
+			end
+			if 2 < temp4 then
+				EnableSkill(157, 1)
+			end
+			if 3 < temp4 then
+				SubSpellDelay(15)
+			end
+		end
+	},
+	[550248] = {
+		Type = "Mweapon",
+		Stat = {
+			0,
+			10,
+			5,
+			380,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			5,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0
+		},
+		OnStartEquip = function()
+			local temp, temp2, temp4 = 0, 0, 0
+			temp = GetRefineLevel(4)
+			temp2 = math.floor(temp / 2)
+			AddHealModifyPercent(10)
+			AddHealValue(temp * 6)
+			AddExtParam(0, 254, temp)
+			AddExtParam(0, 45, temp2 * 30)
+			AddExtParam(0, 47, temp2 * 3)
+			AddExtParam(0, 200, temp2 * 20)
+			if 6 < temp then
+				AddRaceTolerace(9, 10)
+				AddRaceTolerace(7, 10)
+				AddRaceTolerace(10, 10)
+			end
+			if 8 < temp then
+			end
+			if 10 < temp then
+				SubSkillDelay(5038, 9000)
+				SubSkillDelay(5442, 9000)
+			end
+			temp4 = GetEquipGradeLevel(4)
+			if 0 < temp4 then
+				AddExtParam(0, 111, 10)
+			end
+			if 1 < temp4 then
+				AddExtParam(0, 51, 200)
+			end
+			if 2 < temp4 then
+				EnableSkill(25, 1)
+			end
+			if 3 < temp4 then
+				SubSpellDelay(15)
+			end
+		end
 	}
 }
 Combiitem = {
@@ -321747,6 +322578,495 @@ Combiitem = {
 		OnStartEquip = function()
 			AddSkillMDamage(10, 6)
 		end
+	},
+	[2000003347] = {
+		Item = {400393, 830026},
+		OnStartEquip = function()
+			local temp, tempGrade = 0, 0
+			temp = math.floor(GetRefineLevel(4) / 3)
+			tempGrade = GetEquipGradeLevel(4)
+			AddDamage_SKID(1, 5408, temp * 4)
+			AddRangeAttackDamage(1, temp * 5)
+			if 2 < tempGrade then
+				AddDamage_SKID(1, 5408, 10)
+			end
+		end
+	},
+	[2000003348] = {
+		Item = {400394, 820020},
+		OnStartEquip = function()
+			local temp, tempGrade = 0, 0
+			temp = math.floor(GetRefineLevel(4) / 3)
+			tempGrade = GetEquipGradeLevel(4)
+			AddDamage_SKID(1, 5409, temp * 4)
+			AddRangeAttackDamage(1, temp * 5)
+			if 2 < tempGrade then
+				AddDamage_SKID(1, 5409, 10)
+			end
+		end
+	},
+	[2000003349] = {
+		Item = {400382, 610044},
+		OnStartEquip = function()
+			local temp, tempGrade = 0, 0
+			temp = math.floor(GetRefineLevel(4) / 3)
+			tempGrade = GetEquipGradeLevel(4)
+			AddDamage_SKID(1, 5292, temp * 4)
+			AddMeleeAttackDamage(1, temp * 5)
+			if 2 < tempGrade then
+				AddDamage_SKID(1, 5292, 10)
+			end
+		end
+	},
+	[2000003350] = {
+		Item = {400385, 570037},
+		OnStartEquip = function()
+			local temp, tempGrade = 0, 0
+			temp = math.floor(GetRefineLevel(4) / 3)
+			tempGrade = GetEquipGradeLevel(4)
+			AddDamage_SKID(1, 5355, temp * 4)
+			AddDamage_SKID(1, 5353, temp * 5)
+			AddDamage_SKID(1, 5354, temp * 5)
+			if 2 < tempGrade then
+				AddDamage_SKID(1, 5355, 10)
+			end
+		end
+	},
+	[2000003351] = {
+		Item = {400385, 580038},
+		OnStartEquip = function()
+			local temp, tempGrade = 0, 0
+			temp = math.floor(GetRefineLevel(4) / 3)
+			tempGrade = GetEquipGradeLevel(4)
+			AddDamage_SKID(1, 5355, temp * 4)
+			AddDamage_SKID(1, 5353, temp * 5)
+			AddDamage_SKID(1, 5354, temp * 5)
+			if 2 < tempGrade then
+				AddDamage_SKID(1, 5355, 10)
+			end
+		end
+	},
+	[2000003352] = {
+		Item = {400384, 700065},
+		OnStartEquip = function()
+			local temp, tempGrade = 0, 0
+			temp = math.floor(GetRefineLevel(4) / 3)
+			tempGrade = GetEquipGradeLevel(4)
+			AddDamage_SKID(1, 5334, temp * 4)
+			AddDamage_SKID(1, 5330, temp * 5)
+			if 2 < tempGrade then
+				AddDamage_SKID(1, 5334, 10)
+			end
+		end
+	},
+	[2000003353] = {
+		Item = {400384, 510091},
+		OnStartEquip = function()
+			local temp, tempGrade = 0, 0
+			temp = math.floor(GetRefineLevel(4) / 3)
+			tempGrade = GetEquipGradeLevel(4)
+			AddDamage_SKID(1, 5335, temp * 4)
+			AddDamage_SKID(1, 5332, temp * 4)
+			AddDamage_SKID(1, 5333, temp * 5)
+			AddDamage_SKID(1, 5331, temp * 5)
+			if 2 < tempGrade then
+				AddDamage_SKID(1, 5335, 10)
+				AddDamage_SKID(1, 5332, 10)
+			end
+		end
+	},
+	[2000003354] = {
+		Item = {401708, 27294},
+		OnStartEquip = function()
+			SubSpellCastTime(7)
+			ClassAddDamage(1, 1, 10)
+		end
+	},
+	[2000003355] = {
+		Item = {401708, 4651},
+		OnStartEquip = function()
+			AddExtParam(0, 244, 50)
+			AddExtParam(0, 245, 50)
+			AddExtParam(0, 110, 2000)
+		end
+	},
+	[2000003357] = {
+		Item = {24793, 24800},
+		OnStartEquip = function()
+			AddExtParam(0, 234, 2)
+			AddExtParam(0, 235, 2)
+			AddExtParam(0, 236, 2)
+			AddExtParam(0, 237, 2)
+			AddExtParam(0, 238, 2)
+			AddExtParam(0, 239, 2)
+		end
+	},
+	[2000003358] = {
+		Item = {
+			24793,
+			24801,
+			24800
+		},
+		OnStartEquip = function()
+			AddExtParam(0, 242, 1)
+			AddExtParam(0, 243, 1)
+			if GetRefineLevel(33) + GetRefineLevel(32) + GetRefineLevel(30) > 26 then
+				SetIgnoreMdefRace(7, 50)
+				SetIgnoreMdefRace(1, 50)
+				SetIgnoreMdefRace(6, 50)
+				SetIgnoreMdefRace(0, 50)
+				SetIgnoreMdefRace(4, 50)
+				SetIgnoreMdefRace(2, 50)
+				SetIgnoreMdefRace(5, 50)
+				SetIgnoreMdefRace(9, 50)
+				SetIgnoreMdefRace(8, 50)
+				SetIgnoreMdefRace(3, 50)
+				SetIgnoreDefRace_Percent(6, 50)
+				SetIgnoreDefRace_Percent(8, 50)
+				SetIgnoreDefRace_Percent(0, 50)
+				SetIgnoreDefRace_Percent(9, 50)
+				SetIgnoreDefRace_Percent(3, 50)
+				SetIgnoreDefRace_Percent(2, 50)
+				SetIgnoreDefRace_Percent(5, 50)
+				SetIgnoreDefRace_Percent(4, 50)
+				SetIgnoreDefRace_Percent(7, 50)
+				SetIgnoreDefRace_Percent(1, 50)
+			end
+		end
+	},
+	[2000003359] = {
+		Item = {24793, 24801},
+		OnStartEquip = function()
+			AddExtParam(0, 234, 2)
+			AddExtParam(0, 235, 2)
+			AddExtParam(0, 236, 2)
+			AddExtParam(0, 237, 2)
+			AddExtParam(0, 238, 2)
+			AddExtParam(0, 239, 2)
+		end
+	},
+	[2000003360] = {
+		Item = {24793, 24820},
+		OnStartEquip = function()
+			AddExtParam(0, 234, 2)
+			AddExtParam(0, 235, 2)
+			AddExtParam(0, 236, 2)
+			AddExtParam(0, 237, 2)
+			AddExtParam(0, 238, 2)
+			AddExtParam(0, 239, 2)
+		end
+	},
+	[2000003361] = {
+		Item = {
+			24793,
+			24821,
+			24820
+		},
+		OnStartEquip = function()
+			AddExtParam(0, 242, 1)
+			AddExtParam(0, 243, 1)
+			if GetRefineLevel(33) + GetRefineLevel(32) + GetRefineLevel(30) > 26 then
+				SetIgnoreMdefRace(7, 50)
+				SetIgnoreMdefRace(1, 50)
+				SetIgnoreMdefRace(6, 50)
+				SetIgnoreMdefRace(0, 50)
+				SetIgnoreMdefRace(4, 50)
+				SetIgnoreMdefRace(2, 50)
+				SetIgnoreMdefRace(5, 50)
+				SetIgnoreMdefRace(9, 50)
+				SetIgnoreMdefRace(8, 50)
+				SetIgnoreMdefRace(3, 50)
+				SetIgnoreDefRace_Percent(6, 50)
+				SetIgnoreDefRace_Percent(8, 50)
+				SetIgnoreDefRace_Percent(0, 50)
+				SetIgnoreDefRace_Percent(9, 50)
+				SetIgnoreDefRace_Percent(3, 50)
+				SetIgnoreDefRace_Percent(2, 50)
+				SetIgnoreDefRace_Percent(5, 50)
+				SetIgnoreDefRace_Percent(4, 50)
+				SetIgnoreDefRace_Percent(7, 50)
+				SetIgnoreDefRace_Percent(1, 50)
+			end
+		end
+	},
+	[2000003362] = {
+		Item = {24793, 24821},
+		OnStartEquip = function()
+			AddExtParam(0, 234, 2)
+			AddExtParam(0, 235, 2)
+			AddExtParam(0, 236, 2)
+			AddExtParam(0, 237, 2)
+			AddExtParam(0, 238, 2)
+			AddExtParam(0, 239, 2)
+		end
+	},
+	[2000003363] = {
+		Item = {24792, 24802},
+		OnStartEquip = function()
+			AddExtParam(0, 234, 2)
+			AddExtParam(0, 235, 2)
+			AddExtParam(0, 236, 2)
+			AddExtParam(0, 237, 2)
+			AddExtParam(0, 238, 2)
+			AddExtParam(0, 239, 2)
+		end
+	},
+	[2000003364] = {
+		Item = {
+			24792,
+			24802,
+			24803
+		},
+		OnStartEquip = function()
+			AddExtParam(0, 242, 1)
+			AddExtParam(0, 243, 1)
+			if GetRefineLevel(34) + GetRefineLevel(35) + GetRefineLevel(31) > 26 then
+				SetIgnoreMdefRace(7, 50)
+				SetIgnoreMdefRace(1, 50)
+				SetIgnoreMdefRace(6, 50)
+				SetIgnoreMdefRace(0, 50)
+				SetIgnoreMdefRace(4, 50)
+				SetIgnoreMdefRace(2, 50)
+				SetIgnoreMdefRace(5, 50)
+				SetIgnoreMdefRace(9, 50)
+				SetIgnoreMdefRace(8, 50)
+				SetIgnoreMdefRace(3, 50)
+				SetIgnoreDefRace_Percent(6, 50)
+				SetIgnoreDefRace_Percent(8, 50)
+				SetIgnoreDefRace_Percent(0, 50)
+				SetIgnoreDefRace_Percent(9, 50)
+				SetIgnoreDefRace_Percent(3, 50)
+				SetIgnoreDefRace_Percent(2, 50)
+				SetIgnoreDefRace_Percent(5, 50)
+				SetIgnoreDefRace_Percent(4, 50)
+				SetIgnoreDefRace_Percent(7, 50)
+				SetIgnoreDefRace_Percent(1, 50)
+			end
+		end
+	},
+	[2000003365] = {
+		Item = {24792, 24803},
+		OnStartEquip = function()
+			AddExtParam(0, 234, 2)
+			AddExtParam(0, 235, 2)
+			AddExtParam(0, 236, 2)
+			AddExtParam(0, 237, 2)
+			AddExtParam(0, 238, 2)
+			AddExtParam(0, 239, 2)
+		end
+	},
+	[2000003366] = {
+		Item = {24792, 24822},
+		OnStartEquip = function()
+			AddExtParam(0, 234, 2)
+			AddExtParam(0, 235, 2)
+			AddExtParam(0, 236, 2)
+			AddExtParam(0, 237, 2)
+			AddExtParam(0, 238, 2)
+			AddExtParam(0, 239, 2)
+		end
+	},
+	[2000003367] = {
+		Item = {
+			24792,
+			24822,
+			24823
+		},
+		OnStartEquip = function()
+			AddExtParam(0, 242, 1)
+			AddExtParam(0, 243, 1)
+			if GetRefineLevel(34) + GetRefineLevel(35) + GetRefineLevel(31) > 26 then
+				SetIgnoreMdefRace(7, 50)
+				SetIgnoreMdefRace(1, 50)
+				SetIgnoreMdefRace(6, 50)
+				SetIgnoreMdefRace(0, 50)
+				SetIgnoreMdefRace(4, 50)
+				SetIgnoreMdefRace(2, 50)
+				SetIgnoreMdefRace(5, 50)
+				SetIgnoreMdefRace(9, 50)
+				SetIgnoreMdefRace(8, 50)
+				SetIgnoreMdefRace(3, 50)
+				SetIgnoreDefRace_Percent(6, 50)
+				SetIgnoreDefRace_Percent(8, 50)
+				SetIgnoreDefRace_Percent(0, 50)
+				SetIgnoreDefRace_Percent(9, 50)
+				SetIgnoreDefRace_Percent(3, 50)
+				SetIgnoreDefRace_Percent(2, 50)
+				SetIgnoreDefRace_Percent(5, 50)
+				SetIgnoreDefRace_Percent(4, 50)
+				SetIgnoreDefRace_Percent(7, 50)
+				SetIgnoreDefRace_Percent(1, 50)
+			end
+		end
+	},
+	[2000003368] = {
+		Item = {24792, 24823},
+		OnStartEquip = function()
+			AddExtParam(0, 234, 2)
+			AddExtParam(0, 235, 2)
+			AddExtParam(0, 236, 2)
+			AddExtParam(0, 237, 2)
+			AddExtParam(0, 238, 2)
+			AddExtParam(0, 239, 2)
+		end
+	},
+	[2000003369] = {
+		Item = {481046, 4675},
+		OnStartEquip = function()
+			local temp = 0
+			AddAttrTolerace(0, 20)
+			temp = math.floor(get(34) / 10)
+			SetEquipTempValue(0, temp)
+			AddExtParam(0, 254, temp)
+			AddExtParam(0, 109, temp * 200)
+		end,
+		OnStartPretendEquip = true
+	},
+	[2000003370] = {
+		Item = {481046, 4681},
+		OnStartEquip = function()
+			local temp = 0
+			AddAttrTolerace(0, 20)
+			temp = math.floor(get(32) / 10)
+			SetEquipTempValue(0, temp)
+			AddExtParam(0, 235, temp)
+			AddExtParam(0, 236, temp)
+			AddExtParam(0, 167, temp * 2)
+		end,
+		OnStartPretendEquip = true
+	},
+	[2000003371] = {
+		Item = {481046, 4674},
+		OnStartEquip = function()
+			local temp = 0
+			AddAttrTolerace(0, 20)
+			temp = math.floor(get(37) / 10)
+			SetEquipTempValue(0, temp)
+			AddExtParam(0, 239, temp)
+			AddDamage_CRI(1, temp * 2)
+		end,
+		OnStartPretendEquip = true
+	},
+	[2000003372] = {
+		Item = {481046, 4677},
+		OnStartEquip = function()
+			local temp = 0
+			AddAttrTolerace(0, 20)
+			temp = math.floor(get(32) / 10)
+			SetEquipTempValue(0, temp)
+			AddExtParam(0, 235, temp)
+			AddExtParam(0, 236, temp)
+			AddExtParam(0, 167, temp * 2)
+		end,
+		OnStartPretendEquip = true
+	},
+	[2000003373] = {
+		Item = {481046, 4673},
+		OnStartEquip = function()
+			local temp = 0
+			AddAttrTolerace(0, 20)
+			temp = math.floor(get(36) / 10)
+			SetEquipTempValue(0, temp)
+			AddExtParam(0, 238, temp)
+			AddRangeAttackDamage(1, temp * 2)
+		end,
+		OnStartPretendEquip = true
+	},
+	[2000003374] = {
+		Item = {481046, 4676},
+		OnStartEquip = function()
+			local temp = 0
+			AddAttrTolerace(0, 20)
+			temp = math.floor(get(36) / 10)
+			SetEquipTempValue(0, temp)
+			AddExtParam(0, 238, temp)
+			AddRangeAttackDamage(1, temp * 2)
+		end,
+		OnStartPretendEquip = true
+	},
+	[2000003375] = {
+		Item = {481046, 4680},
+		OnStartEquip = function()
+			local temp = 0
+			AddAttrTolerace(0, 20)
+			temp = math.floor(get(33) / 10)
+			SetEquipTempValue(0, temp)
+			AddExtParam(0, 234, temp)
+			AddMeleeAttackDamage(1, temp * 2)
+		end,
+		OnStartPretendEquip = true
+	},
+	[2000003376] = {
+		Item = {481046, 4679},
+		OnStartEquip = function()
+			local temp = 0
+			AddAttrTolerace(0, 20)
+			temp = math.floor(get(33) / 10)
+			SetEquipTempValue(0, temp)
+			AddExtParam(0, 234, temp)
+			AddMeleeAttackDamage(1, temp * 2)
+		end,
+		OnStartPretendEquip = true
+	},
+	[2000003377] = {
+		Item = {481046, 4682},
+		OnStartEquip = function()
+			local temp = 0
+			AddAttrTolerace(0, 20)
+			temp = math.floor(get(37) / 10)
+			SetEquipTempValue(0, temp)
+			AddExtParam(0, 239, temp)
+			AddDamage_CRI(1, temp * 2)
+		end,
+		OnStartPretendEquip = true
+	},
+	[2000003378] = {
+		Item = {481046, 4671},
+		OnStartEquip = function()
+			local temp = 0
+			AddAttrTolerace(0, 20)
+			temp = math.floor(get(35) / 10)
+			SetEquipTempValue(0, temp)
+			AddExtParam(0, 237, temp)
+			AddSkillMDamage(10, temp * 2)
+		end,
+		OnStartPretendEquip = true
+	},
+	[2000003379] = {
+		Item = {481046, 4672},
+		OnStartEquip = function()
+			local temp = 0
+			AddAttrTolerace(0, 20)
+			temp = math.floor(get(34) / 10)
+			SetEquipTempValue(0, temp)
+			AddExtParam(0, 254, temp)
+			AddExtParam(0, 109, temp * 200)
+		end,
+		OnStartPretendEquip = true
+	},
+	[2000003380] = {
+		Item = {481046, 4683},
+		OnStartEquip = function()
+			local temp = 0
+			AddAttrTolerace(0, 20)
+			temp = math.floor(get(36) / 10)
+			SetEquipTempValue(0, temp)
+			AddExtParam(0, 238, temp)
+			AddRangeAttackDamage(1, temp * 2)
+		end,
+		OnStartPretendEquip = true
+	},
+	[2000003381] = {
+		Item = {481046, 4678},
+		OnStartEquip = function()
+			local temp = 0
+			AddAttrTolerace(0, 20)
+			temp = math.floor(get(35) / 10)
+			SetEquipTempValue(0, temp)
+			AddExtParam(0, 237, temp)
+			AddSkillMDamage(10, temp * 2)
+		end,
+		OnStartPretendEquip = true
 	}
 }
 SkillGroup = {

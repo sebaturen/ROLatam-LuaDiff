@@ -6832,7 +6832,7 @@ SKILL_DESCRIPT = {
 		"Stand status in which the caster is immobilized,",
 		"but has +100 Atk and +20% Aspd. Last Stand has",
 		"a 15 second duration, and cannot be used with",
-		"Gunslinger's Panic, Hit Barrel and Platinum Altar.^000000"
+		"Gunslinger's Panic, Heat Barrel and Platinum Altar.^000000"
 	},
 	[SKID.GS_ADJUSTMENT] = {
 		"Gunslinger's Panic",
@@ -11746,7 +11746,7 @@ SKILL_DESCRIPT = {
 		"^777777Consumes all your Coins and increases your ATK, depending on its skill level and the number of Coins consumed.^000000",
 		"^777777Also, casts a barrier around you for its duration, protecting you for a set number of times per skill level. Holy Light instantly cancels this barrier.^000000",
 		"^777777Platinum Altar is canceled if you change your weapon or bullet before it expires. The barrier is retained.^000000",
-		"^777777This skill can't used with [Last Stand] or [Hit Barrel].^000000",
+		"^777777This skill can't used with [Last Stand] or [Heat Barrel].^000000",
 		"Level l Blocks l Duration l Barrier's HP",
 		"[Nv. 1]: ^7777774^000000 l ^77777730 seconds^000000 l ^7777775%^000000",
 		"[Nv. 2]: ^7777775^000000 l ^77777745 seconds^000000 l ^77777710%^000000",
@@ -11826,7 +11826,7 @@ SKILL_DESCRIPT = {
 		"[Nv. 5]: ^7777775.000%^000000 l ^77777740%^000000"
 	},
 	[SKID.RL_HEAT_BARREL] = {
-		"Hit Barrel",
+		"Heat Barrel",
 		"Max Lv: 5",
 		"Skill Requirement: ^777777Rich's Coin Lv. 1^000000",
 		"Class: ^777777Support^000000",

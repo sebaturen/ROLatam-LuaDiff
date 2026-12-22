@@ -2580,9 +2580,7 @@ SkillInfoList_string = {
 	[SKID.RL_FIRE_RAIN] = {
 		SkillName = "Lluvia de Fuego"
 	},
-	[SKID.RL_HEAT_BARREL] = {
-		SkillName = "Golpear el Barril"
-	},
+	[SKID.RL_HEAT_BARREL] = {SkillName = "Furor"},
 	[SKID.RL_AM_BLAST] = {
 		SkillName = "Explosión Antimaterial"
 	},

@@ -4447,9 +4447,7 @@ StateIconList_string = {
 	},
 	[EFST_IDs.EFST_HEAT_BARREL] = {
 		descript = {
-			{
-				"Barril caliente"
-			},
+			{"Furor"},
 			{"%s"},
 			{
 				"Aumento de ATQ"

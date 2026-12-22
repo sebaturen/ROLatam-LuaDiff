@@ -1598,5 +1598,10 @@
         "en-US": "^nItemID^480810",
         "pt-BR": "^nItemID^480810",
         "es-ES": "^nItemID^480810"
+    },
+    "wC7iAQ": {
+        "en-US": "^nItemID^{0}",
+        "pt-BR": "^nItemID^{0}",
+        "es-ES": "^nItemID^{0}"
     }
 }

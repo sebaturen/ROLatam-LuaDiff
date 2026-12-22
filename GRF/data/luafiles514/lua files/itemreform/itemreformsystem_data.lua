@@ -11793,6 +11793,234 @@ ReformInfo_data = {
 		RandomOptionCode = "",
 		PreserveSocketItem = true,
 		PreserveGrade = true
+	},
+	[766] = {
+		BaseItem = "Barmund_Flame_Armor",
+		Material = {
+			Armor_Stone_4 = 100,
+			Flame_Barmund_Rune2 = 20,
+			Barmund_Flame_Essence = 50,
+			Zelunium = 300,
+			BarMealTicket = 500
+		},
+		ResultItem = "Flame_Rune_Armor",
+		NeedRefineMin = 7,
+		NeedRefineMax = 20,
+		NeedOptionNumMin = 0,
+		IsEmptySocket = false,
+		ChangeRefineValue = 0,
+		RandomOptionCode = "",
+		PreserveSocketItem = true,
+		PreserveGrade = true
+	},
+	[767] = {
+		BaseItem = "Barmund_Flame_Boots",
+		Material = {
+			Armor_Stone_4 = 100,
+			Flame_Barmund_Rune2 = 20,
+			Barmund_Flame_Essence = 50,
+			Zelunium = 300,
+			BarMealTicket = 500
+		},
+		ResultItem = "Flame_Rune_Boots",
+		NeedRefineMin = 7,
+		NeedRefineMax = 20,
+		NeedOptionNumMin = 0,
+		IsEmptySocket = false,
+		ChangeRefineValue = 0,
+		RandomOptionCode = "",
+		PreserveSocketItem = true,
+		PreserveGrade = true
+	},
+	[768] = {
+		BaseItem = "Barmund_Flame_Hood",
+		Material = {
+			Armor_Stone_4 = 100,
+			Flame_Barmund_Rune2 = 20,
+			Barmund_Flame_Essence = 50,
+			Zelunium = 300,
+			BarMealTicket = 500
+		},
+		ResultItem = "Flame_Rune_Hood",
+		NeedRefineMin = 7,
+		NeedRefineMax = 20,
+		NeedOptionNumMin = 0,
+		IsEmptySocket = false,
+		ChangeRefineValue = 0,
+		RandomOptionCode = "",
+		PreserveSocketItem = true,
+		PreserveGrade = true
+	},
+	[769] = {
+		BaseItem = "Barmund_Plain_Armor",
+		Material = {
+			Armor_Stone_4 = 100,
+			Plain_Barmund_Rune2 = 20,
+			Barmund_Plain_Essence = 50,
+			Zelunium = 300,
+			BarMealTicket = 500
+		},
+		ResultItem = "Plain_Rune_Armor",
+		NeedRefineMin = 7,
+		NeedRefineMax = 20,
+		NeedOptionNumMin = 0,
+		IsEmptySocket = false,
+		ChangeRefineValue = 0,
+		RandomOptionCode = "",
+		PreserveSocketItem = true,
+		PreserveGrade = true
+	},
+	[770] = {
+		BaseItem = "Barmund_Plain_Boots",
+		Material = {
+			Armor_Stone_4 = 100,
+			Plain_Barmund_Rune2 = 20,
+			Barmund_Plain_Essence = 50,
+			Zelunium = 300,
+			BarMealTicket = 500
+		},
+		ResultItem = "Plain_Rune_Boots",
+		NeedRefineMin = 7,
+		NeedRefineMax = 20,
+		NeedOptionNumMin = 0,
+		IsEmptySocket = false,
+		ChangeRefineValue = 0,
+		RandomOptionCode = "",
+		PreserveSocketItem = true,
+		PreserveGrade = true
+	},
+	[771] = {
+		BaseItem = "Barmund_Plain_Hood",
+		Material = {
+			Armor_Stone_4 = 100,
+			Plain_Barmund_Rune2 = 20,
+			Barmund_Plain_Essence = 50,
+			Zelunium = 300,
+			BarMealTicket = 500
+		},
+		ResultItem = "Plain_Rune_Hood",
+		NeedRefineMin = 7,
+		NeedRefineMax = 20,
+		NeedOptionNumMin = 0,
+		IsEmptySocket = false,
+		ChangeRefineValue = 0,
+		RandomOptionCode = "",
+		PreserveSocketItem = true,
+		PreserveGrade = true
+	},
+	[772] = {
+		BaseItem = "Barmund_Ice_Armor",
+		Material = {
+			Armor_Stone_4 = 100,
+			Ice_Barmund_Rune2 = 20,
+			Barmund_Ice_Essence = 50,
+			Zelunium = 300,
+			BarMealTicket = 500
+		},
+		ResultItem = "Ice_Rune_Armor",
+		NeedRefineMin = 7,
+		NeedRefineMax = 20,
+		NeedOptionNumMin = 0,
+		IsEmptySocket = false,
+		ChangeRefineValue = 0,
+		RandomOptionCode = "",
+		PreserveSocketItem = true,
+		PreserveGrade = true
+	},
+	[773] = {
+		BaseItem = "Barmund_Ice_Boots",
+		Material = {
+			Armor_Stone_4 = 100,
+			Ice_Barmund_Rune2 = 20,
+			Barmund_Ice_Essence = 50,
+			Zelunium = 300,
+			BarMealTicket = 500
+		},
+		ResultItem = "Ice_Rune_Boots",
+		NeedRefineMin = 7,
+		NeedRefineMax = 20,
+		NeedOptionNumMin = 0,
+		IsEmptySocket = false,
+		ChangeRefineValue = 0,
+		RandomOptionCode = "",
+		PreserveSocketItem = true,
+		PreserveGrade = true
+	},
+	[774] = {
+		BaseItem = "Barmund_Ice_Hood",
+		Material = {
+			Armor_Stone_4 = 100,
+			Ice_Barmund_Rune2 = 20,
+			Barmund_Ice_Essence = 50,
+			Zelunium = 300,
+			BarMealTicket = 500
+		},
+		ResultItem = "Ice_Rune_Hood",
+		NeedRefineMin = 7,
+		NeedRefineMax = 20,
+		NeedOptionNumMin = 0,
+		IsEmptySocket = false,
+		ChangeRefineValue = 0,
+		RandomOptionCode = "",
+		PreserveSocketItem = true,
+		PreserveGrade = true
+	},
+	[775] = {
+		BaseItem = "Barmund_Death_Armor",
+		Material = {
+			Armor_Stone_4 = 100,
+			Death_Barmund_Rune2 = 20,
+			Barmund_Death_Essence = 50,
+			Zelunium = 300,
+			BarMealTicket = 500
+		},
+		ResultItem = "Death_Rune_Armor",
+		NeedRefineMin = 7,
+		NeedRefineMax = 20,
+		NeedOptionNumMin = 0,
+		IsEmptySocket = false,
+		ChangeRefineValue = 0,
+		RandomOptionCode = "",
+		PreserveSocketItem = true,
+		PreserveGrade = true
+	},
+	[776] = {
+		BaseItem = "Barmund_Death_Boots",
+		Material = {
+			Armor_Stone_4 = 100,
+			Death_Barmund_Rune2 = 20,
+			Barmund_Death_Essence = 50,
+			Zelunium = 300,
+			BarMealTicket = 500
+		},
+		ResultItem = "Death_Rune_Boots",
+		NeedRefineMin = 7,
+		NeedRefineMax = 20,
+		NeedOptionNumMin = 0,
+		IsEmptySocket = false,
+		ChangeRefineValue = 0,
+		RandomOptionCode = "",
+		PreserveSocketItem = true,
+		PreserveGrade = true
+	},
+	[777] = {
+		BaseItem = "Barmund_Death_Hood",
+		Material = {
+			Armor_Stone_4 = 100,
+			Death_Barmund_Rune2 = 20,
+			Barmund_Death_Essence = 50,
+			Zelunium = 300,
+			BarMealTicket = 500
+		},
+		ResultItem = "Death_Rune_Hood",
+		NeedRefineMin = 7,
+		NeedRefineMax = 20,
+		NeedOptionNumMin = 0,
+		IsEmptySocket = false,
+		ChangeRefineValue = 0,
+		RandomOptionCode = "",
+		PreserveSocketItem = true,
+		PreserveGrade = true
 	}
 }
 ReformItemList = {
@@ -12688,6 +12916,26 @@ ReformItemList = {
 		1138,
 		1139,
 		1140
+	},
+	Barmund_Flame_Reform = {
+		766,
+		767,
+		768
+	},
+	Barmund_Plain_Reform = {
+		769,
+		770,
+		771
+	},
+	Barmund_Ice_Reform = {
+		772,
+		773,
+		774
+	},
+	Barmund_Death_Reform = {
+		775,
+		776,
+		777
 	}
 }
 local function MergeTables(dest, src)

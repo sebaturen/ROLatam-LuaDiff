@@ -14091,7 +14091,7 @@ tbl = {
 		{
 			id = 7620,
 			prob = 50,
-			name = "Oridecon Concentrado",
+			name = "Oridecon Enriquecido",
 			group = 1
 		},
 		{
@@ -14203,7 +14203,7 @@ tbl = {
 		{
 			id = 7620,
 			prob = 80,
-			name = "Oridecon Concentrado",
+			name = "Oridecon Enriquecido",
 			group = 1
 		},
 		{
@@ -14285,7 +14285,7 @@ tbl = {
 		{
 			id = 7619,
 			prob = 135,
-			name = "Elunium Concentrado",
+			name = "Elunium Enriquecido",
 			group = 1
 		},
 		{
@@ -14649,7 +14649,7 @@ tbl = {
 		{
 			id = 7620,
 			prob = 160,
-			name = "Oridecon Concentrado 2",
+			name = "Oridecon Enriquecido 2",
 			group = 1
 		},
 		{
@@ -18367,7 +18367,7 @@ tbl = {
 		{
 			id = 12920,
 			prob = 55,
-			name = "Cj Elunium Concentrado",
+			name = "Cj Elunium Enriquecido",
 			group = 1
 		},
 		{
@@ -18391,7 +18391,7 @@ tbl = {
 		{
 			id = 12921,
 			prob = 80,
-			name = "Caja de 5 unidades de Oridecon Concentrado.",
+			name = "Caja de 5 unidades de Oridecon Enriquecido.",
 			group = 1
 		},
 		{
@@ -20091,7 +20091,7 @@ tbl = {
 		{
 			id = 7619,
 			prob = 70,
-			name = "Elunium Concentrado 5",
+			name = "Elunium Enriquecido 5",
 			group = 1
 		},
 		{
@@ -20129,7 +20129,7 @@ tbl = {
 		{
 			id = 7619,
 			prob = 150,
-			name = "Elunium Concentrado",
+			name = "Elunium Enriquecido",
 			group = 1
 		},
 		{
@@ -20857,7 +20857,7 @@ tbl = {
 		{
 			id = 7619,
 			prob = 10,
-			name = "Elunium Concentrado 10",
+			name = "Elunium Enriquecido 10",
 			group = 0
 		}
 	},
@@ -20865,7 +20865,7 @@ tbl = {
 		{
 			id = 7619,
 			prob = 10,
-			name = "Elunium Concentrado 5",
+			name = "Elunium Enriquecido 5",
 			group = 0
 		}
 	},
@@ -20873,7 +20873,7 @@ tbl = {
 		{
 			id = 7620,
 			prob = 10,
-			name = "Oridecon Concentrado 10",
+			name = "Oridecon Enriquecido 10",
 			group = 0
 		}
 	},
@@ -20881,7 +20881,7 @@ tbl = {
 		{
 			id = 7620,
 			prob = 10,
-			name = "Oridecon Concentrado 5",
+			name = "Oridecon Enriquecido 5",
 			group = 0
 		}
 	},
@@ -21517,7 +21517,7 @@ tbl = {
 		{
 			id = 13610,
 			prob = 130,
-			name = "Cj de 5 unidades de Elunium Concentrado",
+			name = "Cj de 5 unidades de Elunium Enriquecido",
 			group = 1
 		},
 		{
@@ -21529,7 +21529,7 @@ tbl = {
 		{
 			id = 13611,
 			prob = 150,
-			name = "Cj de 5 unidades de Elunium Concentrado",
+			name = "Cj de 5 unidades de Elunium Enriquecido",
 			group = 1
 		},
 		{
@@ -22191,13 +22191,13 @@ tbl = {
 		{
 			id = 7620,
 			prob = 1,
-			name = "Oridecon Concentrado 5",
+			name = "Oridecon Enriquecido 5",
 			group = 0
 		},
 		{
 			id = 7619,
 			prob = 1,
-			name = "Elunium Concentrado 5",
+			name = "Elunium Enriquecido 5",
 			group = 0
 		},
 		{
@@ -22211,13 +22211,13 @@ tbl = {
 		{
 			id = 7620,
 			prob = 1,
-			name = "Oridecon Concentrado 50",
+			name = "Oridecon Enriquecido 50",
 			group = 0
 		},
 		{
 			id = 7619,
 			prob = 1,
-			name = "Elunium Concentrado 50",
+			name = "Elunium Enriquecido 50",
 			group = 0
 		},
 		{
@@ -22291,13 +22291,13 @@ tbl = {
 		{
 			id = 7620,
 			prob = 1,
-			name = "Oridecon Concentrado 100",
+			name = "Oridecon Enriquecido 100",
 			group = 0
 		},
 		{
 			id = 7619,
 			prob = 1,
-			name = "Elunium Concentrado 100",
+			name = "Elunium Enriquecido 100",
 			group = 0
 		},
 		{
@@ -24057,7 +24057,7 @@ tbl = {
 		{
 			id = 7620,
 			prob = 1,
-			name = "Oridecon Concentrado 10",
+			name = "Oridecon Enriquecido 10",
 			group = 0
 		}
 	},
@@ -24065,7 +24065,7 @@ tbl = {
 		{
 			id = 7619,
 			prob = 1,
-			name = "Elunium Concentrado 10",
+			name = "Elunium Enriquecido 10",
 			group = 0
 		}
 	},
@@ -44749,7 +44749,7 @@ tbl = {
 		{
 			id = 31856,
 			prob = 1000,
-			name = "[Disfraz] Peluca de Coletas Ligeras (Rubia)",
+			name = "[Disfraz] Peluca de la Corte (Rubio)",
 			group = 6
 		},
 		{
@@ -54629,7 +54629,7 @@ tbl = {
 		{
 			id = 20607,
 			prob = 1000,
-			name = "[Disfraz] Alas de Baldur",
+			name = "[Disfraz] Alas de Baldr",
 			group = 6
 		},
 		{
@@ -54677,7 +54677,7 @@ tbl = {
 		{
 			id = 31922,
 			prob = 700,
-			name = "[Disfraz] Cabello Semi-Largo (Plata)",
+			name = "[Disfraz] Cabello Semilargo (Plata)",
 			group = 6
 		},
 		{
@@ -54701,7 +54701,7 @@ tbl = {
 		{
 			id = 31856,
 			prob = 1000,
-			name = "[Disfraz] Peluca de Coletas Ligeras (Rubia)",
+			name = "[Disfraz] Peluca de la Corte (Rubio)",
 			group = 6
 		},
 		{
@@ -54837,7 +54837,7 @@ tbl = {
 		{
 			id = 31669,
 			prob = 50,
-			name = "[Disfraz] Máscara de Whisper Verde",
+			name = "[Disfraz] Máscara de Susurro Verde",
 			group = 6
 		},
 		{
@@ -54849,7 +54849,7 @@ tbl = {
 		{
 			id = 20196,
 			prob = 50,
-			name = "Sombrero de orejas de leopardo decorativo",
+			name = "[Disfraz] Sombrero de orejas de leopardo",
 			group = 6
 		},
 		{
@@ -56087,6 +56087,38 @@ tbl = {
 			prob = 10,
 			name = "+10 Escudo Sombrío de Absorción",
 			group = 6
+		}
+	},
+	[101759] = {
+		{
+			id = 1000640,
+			prob = 10000,
+			name = "Runa Germinante 5",
+			group = 0
+		}
+	},
+	[101760] = {
+		{
+			id = 1000641,
+			prob = 10000,
+			name = "Runa Llameante 5",
+			group = 0
+		}
+	},
+	[101761] = {
+		{
+			id = 1000642,
+			prob = 10000,
+			name = "Runa Gélida 5",
+			group = 0
+		}
+	},
+	[101762] = {
+		{
+			id = 1000643,
+			prob = 10000,
+			name = "Runa Mortal 5",
+			group = 0
 		}
 	},
 	[101783] = {
@@ -58921,7 +58953,7 @@ tbl = {
 		{
 			id = 7620,
 			prob = 10,
-			name = "Oridecon Concentrado 5",
+			name = "Oridecon Enriquecido 5",
 			group = 0
 		},
 		{
@@ -59015,19 +59047,19 @@ tbl = {
 		{
 			id = 101456,
 			prob = 1,
-			name = "Caja de Recuerdos",
+			name = "Máscara de Apoyo Seleccionable",
 			group = 0
 		},
 		{
 			id = 101457,
 			prob = 1,
-			name = "Caja de Recuerdos Premium",
+			name = "Bufanda de Apoyo Seleccionable",
 			group = 0
 		},
 		{
 			id = 101474,
 			prob = 1,
-			name = "Manual de Combate de Refuerzo 3",
+			name = "[Apoyo] Manual de Combate Avanzado 3",
 			group = 0
 		},
 		{
@@ -59089,7 +59121,7 @@ tbl = {
 		{
 			id = 101474,
 			prob = 1,
-			name = "Manual de Combate de Refuerzo 3",
+			name = "[Apoyo] Manual de Combate Avanzado 3",
 			group = 0
 		},
 		{
@@ -59139,7 +59171,7 @@ tbl = {
 		{
 			id = 101474,
 			prob = 1,
-			name = "Manual de Combate de Refuerzo 3",
+			name = "[Apoyo] Manual de Combate Avanzado 3",
 			group = 0
 		},
 		{
@@ -59195,7 +59227,7 @@ tbl = {
 		{
 			id = 101474,
 			prob = 1,
-			name = "Manual de Combate de Refuerzo 3",
+			name = "[Apoyo] Manual de Combate Avanzado 3",
 			group = 0
 		},
 		{
@@ -59245,7 +59277,7 @@ tbl = {
 		{
 			id = 101474,
 			prob = 1,
-			name = "Manual de Combate de Refuerzo 3",
+			name = "[Apoyo] Manual de Combate Avanzado 3",
 			group = 0
 		},
 		{
@@ -59307,7 +59339,7 @@ tbl = {
 		{
 			id = 101474,
 			prob = 1,
-			name = "Manual de Combate de Refuerzo 2",
+			name = "[Apoyo] Manual de Combate Avanzado 2",
 			group = 0
 		},
 		{
@@ -59339,7 +59371,7 @@ tbl = {
 		{
 			id = 101474,
 			prob = 1,
-			name = "Manual de Combate de Refuerzo 2",
+			name = "[Apoyo] Manual de Combate Avanzado 2",
 			group = 0
 		},
 		{
@@ -59377,7 +59409,7 @@ tbl = {
 		{
 			id = 101474,
 			prob = 1,
-			name = "Manual de Combate de Refuerzo 2",
+			name = "[Apoyo] Manual de Combate Avanzado 2",
 			group = 0
 		},
 		{
@@ -61629,93 +61661,93 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 480247,
+			id = 480450,
 			prob = 150,
-			name = "[Disfraz] Angeling Gigante",
+			name = "[Disfraz] Cuchara Mielera",
 			group = 6
 		},
 		{
-			id = 480204,
+			id = 480487,
 			prob = 300,
-			name = "[Disfraz] Campana Llamativa Azul",
+			name = "[Disfraz] Mochila de Patita",
 			group = 6
 		},
 		{
-			id = 31566,
+			id = 5914,
 			prob = 500,
-			name = "[Disfraz] Estola de las Divinidades",
+			name = "[Disfraz] Mariposas Doradas",
 			group = 6
 		},
 		{
-			id = 410236,
+			id = 401303,
 			prob = 500,
-			name = "[Disfraz] Candelero Floral",
+			name = "[Disfraz] Guardián de la Suerte",
 			group = 6
 		},
 		{
-			id = 410556,
+			id = 31151,
 			prob = 650,
-			name = "[Disfraz] Pingüino Emperador",
+			name = "[Disfraz] Orejas de Cheshire",
 			group = 6
 		},
 		{
-			id = 400633,
+			id = 400525,
 			prob = 650,
-			name = "[Disfraz] Sombrero Multiclase Azul",
+			name = "[Disfraz] Gorro Salvaje Blanco",
 			group = 6
 		},
 		{
-			id = 31625,
+			id = 400103,
 			prob = 650,
-			name = "[Disfraz] Patrono Celestial",
+			name = "[Disfraz] Corona de Fénix",
 			group = 6
 		},
 		{
-			id = 19990,
+			id = 401295,
 			prob = 800,
-			name = "[Disfraz] Gorro de Eclipse",
+			name = "[Disfraz] Orejas de Ninfa",
 			group = 6
 		},
 		{
-			id = 31189,
+			id = 19761,
 			prob = 800,
-			name = "[Disfraz] Capa Felina Roja",
+			name = "[Disfraz] Lirios Blancos",
 			group = 6
 		},
 		{
-			id = 20503,
+			id = 31143,
 			prob = 800,
-			name = "[Disfraz] Bolsa Robada de Antonio",
+			name = "[Disfraz] Corona Krathong",
 			group = 6
 		},
 		{
-			id = 410051,
+			id = 31618,
 			prob = 800,
-			name = "[Disfraz] Nieve Resplandeciente",
+			name = "[Disfraz] Mariposas Danzantes",
 			group = 6
 		},
 		{
-			id = 15904,
+			id = 31305,
 			prob = 800,
-			name = "[Disfraz] Mitra de la Guardiana",
+			name = "[Disfraz] Angeling Flotante",
 			group = 6
 		},
 		{
-			id = 31433,
+			id = 410312,
 			prob = 800,
-			name = "[Disfraz] Aureola Benevolente",
+			name = "[Disfraz] Horquilla de Trébol",
 			group = 6
 		},
 		{
-			id = 31309,
+			id = 420320,
 			prob = 900,
-			name = "[Disfraz] Sombrero de la Banda Fantasma",
+			name = "[Disfraz] Piedrita de Viento",
 			group = 6
 		},
 		{
-			id = 20240,
+			id = 400167,
 			prob = 900,
-			name = "[Disfraz] Copos de Nieve",
+			name = "[Disfraz] Repelente Espiral",
 			group = 6
 		}
 	},
@@ -62041,13 +62073,13 @@ tbl = {
 		{
 			id = 7619,
 			prob = 0,
-			name = "Elunium Concentrado 20",
+			name = "Elunium Enriquecido 20",
 			group = 0
 		},
 		{
 			id = 7620,
 			prob = 0,
-			name = "Oridecon Concentrado 20",
+			name = "Oridecon Enriquecido 20",
 			group = 0
 		}
 	},
@@ -62055,13 +62087,13 @@ tbl = {
 		{
 			id = 7619,
 			prob = 0,
-			name = "Elunium Concentrado 40",
+			name = "Elunium Enriquecido 40",
 			group = 0
 		},
 		{
 			id = 7620,
 			prob = 0,
-			name = "Oridecon Concentrado 40",
+			name = "Oridecon Enriquecido 40",
 			group = 0
 		},
 		{
@@ -62075,13 +62107,13 @@ tbl = {
 		{
 			id = 7619,
 			prob = 0,
-			name = "Elunium Concentrado 60",
+			name = "Elunium Enriquecido 60",
 			group = 0
 		},
 		{
 			id = 7620,
 			prob = 0,
-			name = "Oridecon Concentrado 60",
+			name = "Oridecon Enriquecido 60",
 			group = 0
 		},
 		{
@@ -65619,7 +65651,7 @@ tbl = {
 		{
 			id = 490159,
 			prob = 5,
-			name = "Núcleo Concentrado [1]",
+			name = "Núcleo Enriquecido [1]",
 			group = 6
 		}
 	},
@@ -65837,7 +65869,7 @@ tbl = {
 		{
 			id = 490159,
 			prob = 5,
-			name = "Núcleo Concentrado [1]",
+			name = "Núcleo Enriquecido [1]",
 			group = 6
 		}
 	},
@@ -66311,13 +66343,13 @@ tbl = {
 		{
 			id = 7620,
 			prob = 10,
-			name = "Oridecon Concentrado 65",
+			name = "Oridecon Enriquecido 65",
 			group = 0
 		},
 		{
 			id = 7619,
 			prob = 10,
-			name = "Elunium Concentrado 65",
+			name = "Elunium Enriquecido 65",
 			group = 0
 		},
 		{
@@ -83849,7 +83881,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Caja con 3 Bendiciones de Herrero",
+			name = "Bendiciones de Herrero (3)",
 			group = 6
 		},
 		{
@@ -84103,7 +84135,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Caja con 3 Bendiciones de Herrero",
+			name = "Bendiciones de Herrero (3)",
 			group = 6
 		},
 		{
@@ -84437,7 +84469,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Caja con 3 Bendiciones de Herrero",
+			name = "Bendiciones de Herrero (3)",
 			group = 6
 		},
 		{
@@ -84691,7 +84723,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Caja con 3 Bendiciones de Herrero",
+			name = "Bendiciones de Herrero (3)",
 			group = 6
 		},
 		{
@@ -85035,7 +85067,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Caja con 3 Bendiciones de Herrero",
+			name = "Bendiciones de Herrero (3)",
 			group = 6
 		},
 		{
@@ -85289,7 +85321,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Caja con 3 Bendiciones de Herrero",
+			name = "Bendiciones de Herrero (3)",
 			group = 6
 		},
 		{
@@ -85543,7 +85575,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Caja con 3 Bendiciones de Herrero",
+			name = "Bendiciones de Herrero (3)",
 			group = 6
 		},
 		{
@@ -85797,7 +85829,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Caja con 3 Bendiciones de Herrero",
+			name = "Bendiciones de Herrero (3)",
 			group = 6
 		},
 		{
@@ -86041,13 +86073,13 @@ tbl = {
 		{
 			id = 7619,
 			prob = 0,
-			name = "Elunium Concentrado 30",
+			name = "Elunium Enriquecido 30",
 			group = 0
 		},
 		{
 			id = 7620,
 			prob = 0,
-			name = "Oridecon Concentrado 30",
+			name = "Oridecon Enriquecido 30",
 			group = 0
 		},
 		{
@@ -86285,7 +86317,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Caja con 3 Bendiciones de Herrero",
+			name = "Bendiciones de Herrero (3)",
 			group = 6
 		},
 		{
@@ -86539,7 +86571,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Caja con 3 Bendiciones de Herrero",
+			name = "Bendiciones de Herrero (3)",
 			group = 6
 		},
 		{
@@ -86785,13 +86817,13 @@ tbl = {
 		{
 			id = 7619,
 			prob = 0,
-			name = "Elunium Concentrado 30",
+			name = "Elunium Enriquecido 30",
 			group = 0
 		},
 		{
 			id = 7620,
 			prob = 0,
-			name = "Oridecon Concentrado 30",
+			name = "Oridecon Enriquecido 30",
 			group = 0
 		},
 		{
@@ -86837,13 +86869,13 @@ tbl = {
 		{
 			id = 7619,
 			prob = 0,
-			name = "Elunium Concentrado 50",
+			name = "Elunium Enriquecido 50",
 			group = 0
 		},
 		{
 			id = 7620,
 			prob = 0,
-			name = "Oridecon Concentrado 50",
+			name = "Oridecon Enriquecido 50",
 			group = 0
 		},
 		{
@@ -87051,7 +87083,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Caja con 3 Bendiciones de Herrero",
+			name = "Bendiciones de Herrero (3)",
 			group = 6
 		},
 		{
@@ -87305,7 +87337,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Caja con 3 Bendiciones de Herrero",
+			name = "Bendiciones de Herrero (3)",
 			group = 6
 		},
 		{
@@ -87545,13 +87577,13 @@ tbl = {
 		{
 			id = 7619,
 			prob = 0,
-			name = "Elunium Concentrado 100",
+			name = "Elunium Enriquecido 100",
 			group = 0
 		},
 		{
 			id = 7620,
 			prob = 0,
-			name = "Oridecon Concentrado 100",
+			name = "Oridecon Enriquecido 100",
 			group = 0
 		},
 		{
@@ -87627,13 +87659,13 @@ tbl = {
 		{
 			id = 7619,
 			prob = 0,
-			name = "Elunium Concentrado 50",
+			name = "Elunium Enriquecido 50",
 			group = 0
 		},
 		{
 			id = 7620,
 			prob = 0,
-			name = "Oridecon Concentrado 50",
+			name = "Oridecon Enriquecido 50",
 			group = 0
 		},
 		{
@@ -87819,7 +87851,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Caja con 3 Bendiciones de Herrero",
+			name = "Bendiciones de Herrero (3)",
 			group = 6
 		},
 		{
@@ -88073,7 +88105,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Caja con 3 Bendiciones de Herrero",
+			name = "Bendiciones de Herrero (3)",
 			group = 6
 		},
 		{
@@ -88579,7 +88611,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Caja con 3 Bendiciones de Herrero",
+			name = "Bendiciones de Herrero (3)",
 			group = 6
 		},
 		{
@@ -88833,7 +88865,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Caja con 3 Bendiciones de Herrero",
+			name = "Bendiciones de Herrero (3)",
 			group = 6
 		},
 		{
@@ -89403,13 +89435,13 @@ tbl = {
 		{
 			id = 7620,
 			prob = 0,
-			name = "Oridecon Concentrado 50",
+			name = "Oridecon Enriquecido 50",
 			group = 0
 		},
 		{
 			id = 7619,
 			prob = 0,
-			name = "Elunium Concentrado 50",
+			name = "Elunium Enriquecido 50",
 			group = 0
 		},
 		{
@@ -89735,7 +89767,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Caja con 3 Bendiciones de Herrero",
+			name = "Bendiciones de Herrero (3)",
 			group = 6
 		},
 		{
@@ -89989,7 +90021,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Caja con 3 Bendiciones de Herrero",
+			name = "Bendiciones de Herrero (3)",
 			group = 6
 		},
 		{
@@ -90699,7 +90731,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Caja con 3 Bendiciones de Herrero",
+			name = "Bendiciones de Herrero (3)",
 			group = 6
 		},
 		{
@@ -90953,7 +90985,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Caja con 3 Bendiciones de Herrero",
+			name = "Bendiciones de Herrero (3)",
 			group = 6
 		},
 		{
@@ -91655,7 +91687,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Caja con 3 Bendiciones de Herrero",
+			name = "Bendiciones de Herrero (3)",
 			group = 6
 		},
 		{
@@ -91909,7 +91941,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Caja con 3 Bendiciones de Herrero",
+			name = "Bendiciones de Herrero (3)",
 			group = 6
 		},
 		{
@@ -92097,7 +92129,7 @@ tbl = {
 		{
 			id = 108643,
 			prob = 0,
-			name = "[Evento] Artefacto Oval Invernal",
+			name = "[Evento] Artefacto Ovalado Invernal",
 			group = 0
 		}
 	},
@@ -92105,7 +92137,7 @@ tbl = {
 		{
 			id = 108643,
 			prob = 0,
-			name = "[Evento] Artefacto Oval Invernal 11",
+			name = "[Evento] Artefacto Ovalado Invernal 11",
 			group = 0
 		}
 	},
@@ -92113,7 +92145,7 @@ tbl = {
 		{
 			id = 108643,
 			prob = 0,
-			name = "[Evento] Artefacto Oval Invernal 40",
+			name = "[Evento] Artefacto Ovalado Invernal 40",
 			group = 0
 		}
 	},
@@ -92121,7 +92153,7 @@ tbl = {
 		{
 			id = 108643,
 			prob = 0,
-			name = "[Evento] Artefacto Oval Invernal 85",
+			name = "[Evento] Artefacto Ovalado Invernal 85",
 			group = 0
 		}
 	},
@@ -92129,7 +92161,7 @@ tbl = {
 		{
 			id = 108643,
 			prob = 0,
-			name = "[Evento] Artefacto Oval Invernal 127",
+			name = "[Evento] Artefacto Ovalado Invernal 127",
 			group = 0
 		}
 	},
@@ -92155,7 +92187,7 @@ tbl = {
 		{
 			id = 108643,
 			prob = 0,
-			name = "[Evento] Artefacto Oval Invernal 11",
+			name = "[Evento] Artefacto Ovalado Invernal 11",
 			group = 0
 		}
 	},
@@ -92175,7 +92207,7 @@ tbl = {
 		{
 			id = 108643,
 			prob = 0,
-			name = "[Evento] Artefacto Oval Invernal 6",
+			name = "[Evento] Artefacto Ovalado Invernal 6",
 			group = 0
 		}
 	},
@@ -92195,7 +92227,7 @@ tbl = {
 		{
 			id = 108643,
 			prob = 0,
-			name = "[Evento] Artefacto Oval Invernal 12",
+			name = "[Evento] Artefacto Ovalado Invernal 12",
 			group = 0
 		}
 	},
@@ -92415,7 +92447,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Caja con 3 Bendiciones de Herrero",
+			name = "Bendiciones de Herrero (3)",
 			group = 6
 		},
 		{
@@ -92669,7 +92701,7 @@ tbl = {
 		{
 			id = 101047,
 			prob = 600,
-			name = "Caja con 3 Bendiciones de Herrero",
+			name = "Bendiciones de Herrero (3)",
 			group = 6
 		},
 		{
@@ -93473,7 +93505,7 @@ tbl = {
 		{
 			id = 1000989,
 			prob = 0,
-			name = "Saltador de Niveles (80~89) 3",
+			name = "Cupón de Nivel (80~89) 3",
 			group = 0
 		},
 		{
@@ -93553,7 +93585,7 @@ tbl = {
 		{
 			id = 1000990,
 			prob = 1,
-			name = "Ticket de Subida de Nivel (90~98) 3",
+			name = "Cupón de Nivel (90~98) 3",
 			group = 0
 		},
 		{
@@ -93609,7 +93641,7 @@ tbl = {
 		{
 			id = 101474,
 			prob = 1,
-			name = "Manual de Combate de Refuerzo 3",
+			name = "[Apoyo] Manual de Combate Avanzado 3",
 			group = 0
 		},
 		{
@@ -93633,7 +93665,7 @@ tbl = {
 		{
 			id = 101423,
 			prob = 1,
-			name = "Caja de Armaduras Booster",
+			name = "Armadura de Apoyo Seleccionable",
 			group = 0
 		},
 		{
@@ -93689,7 +93721,7 @@ tbl = {
 		{
 			id = 101474,
 			prob = 1,
-			name = "Manual de Combate de Refuerzo 3",
+			name = "[Apoyo] Manual de Combate Avanzado 3",
 			group = 0
 		},
 		{
@@ -93745,7 +93777,7 @@ tbl = {
 		{
 			id = 101474,
 			prob = 0,
-			name = "Manual de Combate de Refuerzo 3",
+			name = "[Apoyo] Manual de Combate Avanzado 3",
 			group = 0
 		},
 		{
@@ -93789,7 +93821,7 @@ tbl = {
 		{
 			id = 101474,
 			prob = 1,
-			name = "Manual de Combate de Refuerzo 3",
+			name = "[Apoyo] Manual de Combate Avanzado 3",
 			group = 0
 		},
 		{
@@ -93863,7 +93895,7 @@ tbl = {
 		{
 			id = 101474,
 			prob = 0,
-			name = "Manual de Combate de Refuerzo 3",
+			name = "[Apoyo] Manual de Combate Avanzado 3",
 			group = 0
 		}
 	},
@@ -93889,13 +93921,13 @@ tbl = {
 		{
 			id = 101474,
 			prob = 0,
-			name = "Manual de Combate de Refuerzo 3",
+			name = "[Apoyo] Manual de Combate Avanzado 3",
 			group = 0
 		},
 		{
 			id = 1000991,
 			prob = 0,
-			name = "Saltador de Niveles (150~169) 5",
+			name = "Cupón de Nivel (150~169) 5",
 			group = 0
 		},
 		{
@@ -93951,7 +93983,7 @@ tbl = {
 		{
 			id = 101475,
 			prob = 1,
-			name = "Manual de Combate Avanzado Booster 3",
+			name = "[Apoyo] Tomo de Batalla 3",
 			group = 0
 		},
 		{
@@ -93995,13 +94027,13 @@ tbl = {
 		{
 			id = 101475,
 			prob = 1,
-			name = "Manual de Combate Avanzado Booster 3",
+			name = "[Apoyo] Tomo de Batalla 3",
 			group = 0
 		},
 		{
 			id = 1000992,
 			prob = 1,
-			name = "Saltador de Niveles (170~189) 5",
+			name = "Cupón de Nivel (170~189) 5",
 			group = 0
 		},
 		{
@@ -94089,7 +94121,7 @@ tbl = {
 		{
 			id = 101475,
 			prob = 1,
-			name = "Manual de Combate Avanzado Booster 3",
+			name = "[Apoyo] Tomo de Batalla 3",
 			group = 0
 		},
 		{
@@ -94151,7 +94183,7 @@ tbl = {
 		{
 			id = 101475,
 			prob = 1,
-			name = "Manual de Combate Avanzado Booster 3",
+			name = "[Apoyo] Tomo de Batalla 3",
 			group = 0
 		},
 		{
@@ -94213,7 +94245,7 @@ tbl = {
 		{
 			id = 101475,
 			prob = 1,
-			name = "Manual de Combate Avanzado Booster 3",
+			name = "[Apoyo] Tomo de Batalla 3",
 			group = 0
 		},
 		{
@@ -94301,13 +94333,13 @@ tbl = {
 		{
 			id = 101475,
 			prob = 1,
-			name = "Manual de Combate Avanzado Booster 3",
+			name = "[Apoyo] Tomo de Batalla 3",
 			group = 0
 		},
 		{
 			id = 1000993,
 			prob = 1,
-			name = "Saltador de Niveles (230~239) 3",
+			name = "Cupón de Nivel (230~239) 3",
 			group = 0
 		},
 		{
@@ -94375,7 +94407,7 @@ tbl = {
 		{
 			id = 101475,
 			prob = 1,
-			name = "Manual de Combate Avanzado Booster 5",
+			name = "[Apoyo] Tomo de Batalla 5",
 			group = 0
 		},
 		{
@@ -94402,6 +94434,1070 @@ tbl = {
 			id = 1000984,
 			prob = 1,
 			name = "[Apoyo] Certificado de Misión 3",
+			group = 0
+		}
+	},
+	[108939] = {
+		{
+			id = 1000274,
+			prob = 100,
+			name = "Cupón de Millas Kachua",
+			group = 0
+		},
+		{
+			id = 481046,
+			prob = 5,
+			name = "Abrigo de Wolfchev [1]",
+			group = 6
+		},
+		{
+			id = 401708,
+			prob = 5,
+			name = "Corona de Gemas [1]",
+			group = 6
+		},
+		{
+			id = 100750,
+			prob = 10,
+			name = "Sobre de Alto Refino",
+			group = 6
+		},
+		{
+			id = 7925,
+			prob = 45,
+			name = "Núcleo Dimensional",
+			group = 6
+		},
+		{
+			id = 102123,
+			prob = 45,
+			name = "Caja de Sombríos Aleatorios",
+			group = 6
+		},
+		{
+			id = 820020,
+			prob = 70,
+			name = "Escopeta Infernal [2]",
+			group = 6
+		},
+		{
+			id = 610044,
+			prob = 70,
+			name = "Desgarrador Infernal [2]",
+			group = 6
+		},
+		{
+			id = 700065,
+			prob = 70,
+			name = "Ala Celestial [2]",
+			group = 6
+		},
+		{
+			id = 830026,
+			prob = 70,
+			name = "Subfusil Celestial [2]",
+			group = 6
+		},
+		{
+			id = 550247,
+			prob = 80,
+			name = "Luz Divina [3]",
+			group = 6
+		},
+		{
+			id = 550248,
+			prob = 80,
+			name = "Cola de Tortuga [3]",
+			group = 6
+		},
+		{
+			id = 400385,
+			prob = 200,
+			name = "Corona Ambivalente Armónica [1]",
+			group = 6
+		},
+		{
+			id = 400384,
+			prob = 200,
+			name = "Corona Ambivalente Halconera [1]",
+			group = 6
+		},
+		{
+			id = 400382,
+			prob = 200,
+			name = "Corona Ambivalente Ejecutora [1]",
+			group = 6
+		},
+		{
+			id = 470225,
+			prob = 200,
+			name = "Botas Ambivalentes Armónicas [1]",
+			group = 6
+		},
+		{
+			id = 470214,
+			prob = 200,
+			name = "Botas Ambivalentes Halconeras [1]",
+			group = 6
+		},
+		{
+			id = 470222,
+			prob = 200,
+			name = "Botas Ambivalentes Ejecutoras [1]",
+			group = 6
+		},
+		{
+			id = 24821,
+			prob = 300,
+			name = "Grebas Magistrales de los Inquisidores",
+			group = 6
+		},
+		{
+			id = 24822,
+			prob = 300,
+			name = "Aro Magistral de los Inquisidores",
+			group = 6
+		},
+		{
+			id = 24823,
+			prob = 300,
+			name = "Collar Magistral de los Inquisidores",
+			group = 6
+		},
+		{
+			id = 24801,
+			prob = 400,
+			name = "Grebas Magistrales de los Dragones",
+			group = 6
+		},
+		{
+			id = 24802,
+			prob = 400,
+			name = "Aro Magistral de los Dragones",
+			group = 6
+		},
+		{
+			id = 24803,
+			prob = 400,
+			name = "Collar Magistral de los Dragones",
+			group = 6
+		},
+		{
+			id = 24820,
+			prob = 400,
+			name = "Malla Magistral de los Inquisidores",
+			group = 6
+		},
+		{
+			id = 108314,
+			prob = 500,
+			name = "Cubo Sombrío Talentoso",
+			group = 6
+		},
+		{
+			id = 24800,
+			prob = 500,
+			name = "Malla Magistral de los Dragones",
+			group = 6
+		},
+		{
+			id = 101047,
+			prob = 600,
+			name = "Bendiciones de Herrero (3)",
+			group = 6
+		},
+		{
+			id = 102125,
+			prob = 600,
+			name = "Caja de Martillos de Refino",
+			group = 6
+		},
+		{
+			id = 102485,
+			prob = 600,
+			name = "Caja de Esencia Sombría",
+			group = 6
+		},
+		{
+			id = 101399,
+			prob = 600,
+			name = "Sobre de Encantamientos",
+			group = 6
+		},
+		{
+			id = 101048,
+			prob = 600,
+			name = "Caja de Martillos Sombríos",
+			group = 6
+		},
+		{
+			id = 22979,
+			prob = 950,
+			name = "[Evento] Manual y Goma de Mascar",
+			group = 6
+		},
+		{
+			id = 23012,
+			prob = 950,
+			name = "[Evento] Poción de Maná Pequeña 2",
+			group = 6
+		},
+		{
+			id = 12516,
+			prob = 950,
+			name = "[Evento] Poción de Vida Pequeña 2",
+			group = 6
+		},
+		{
+			id = 102803,
+			prob = 950,
+			name = "Estimulante 2",
+			group = 6
+		},
+		{
+			id = 6833,
+			prob = 950,
+			name = "[Limitada] Amuleto de Siegfried 3",
+			group = 6
+		},
+		{
+			id = 100061,
+			prob = 1400,
+			name = "[Evento] Elixir Rojo 3",
+			group = 6
+		},
+		{
+			id = 23312,
+			prob = 1400,
+			name = "Maleta de Productos Químicos 2",
+			group = 6
+		},
+		{
+			id = 12792,
+			prob = 1400,
+			name = "Super Píldora de Combate 2",
+			group = 6
+		},
+		{
+			id = 12684,
+			prob = 1400,
+			name = "Poción de Oro 3",
+			group = 6
+		},
+		{
+			id = 23047,
+			prob = 1400,
+			name = "[Evento] Bendición de Tyr 3",
+			group = 6
+		}
+	},
+	[108940] = {
+		{
+			id = 1000274,
+			prob = 100,
+			name = "Cupón de Millas Kachua",
+			group = 0
+		},
+		{
+			id = 481046,
+			prob = 5,
+			name = "Abrigo de Wolfchev [1]",
+			group = 6
+		},
+		{
+			id = 401708,
+			prob = 5,
+			name = "Corona de Gemas [1]",
+			group = 6
+		},
+		{
+			id = 100750,
+			prob = 10,
+			name = "Sobre de Alto Refino",
+			group = 6
+		},
+		{
+			id = 7925,
+			prob = 45,
+			name = "Núcleo Dimensional",
+			group = 6
+		},
+		{
+			id = 102123,
+			prob = 45,
+			name = "Caja de Sombríos Aleatorios",
+			group = 6
+		},
+		{
+			id = 820020,
+			prob = 70,
+			name = "Escopeta Infernal [2]",
+			group = 6
+		},
+		{
+			id = 610044,
+			prob = 70,
+			name = "Desgarrador Infernal [2]",
+			group = 6
+		},
+		{
+			id = 700065,
+			prob = 70,
+			name = "Ala Celestial [2]",
+			group = 6
+		},
+		{
+			id = 830026,
+			prob = 70,
+			name = "Subfusil Celestial [2]",
+			group = 6
+		},
+		{
+			id = 550247,
+			prob = 80,
+			name = "Luz Divina [3]",
+			group = 6
+		},
+		{
+			id = 550248,
+			prob = 80,
+			name = "Cola de Tortuga [3]",
+			group = 6
+		},
+		{
+			id = 400385,
+			prob = 200,
+			name = "Corona Ambivalente Armónica [1]",
+			group = 6
+		},
+		{
+			id = 400384,
+			prob = 200,
+			name = "Corona Ambivalente Halconera [1]",
+			group = 6
+		},
+		{
+			id = 400382,
+			prob = 200,
+			name = "Corona Ambivalente Ejecutora [1]",
+			group = 6
+		},
+		{
+			id = 470225,
+			prob = 200,
+			name = "Botas Ambivalentes Armónicas [1]",
+			group = 6
+		},
+		{
+			id = 470214,
+			prob = 200,
+			name = "Botas Ambivalentes Halconeras [1]",
+			group = 6
+		},
+		{
+			id = 470222,
+			prob = 200,
+			name = "Botas Ambivalentes Ejecutoras [1]",
+			group = 6
+		},
+		{
+			id = 24821,
+			prob = 300,
+			name = "Grebas Magistrales de los Inquisidores",
+			group = 6
+		},
+		{
+			id = 24822,
+			prob = 300,
+			name = "Aro Magistral de los Inquisidores",
+			group = 6
+		},
+		{
+			id = 24823,
+			prob = 300,
+			name = "Collar Magistral de los Inquisidores",
+			group = 6
+		},
+		{
+			id = 24801,
+			prob = 400,
+			name = "Grebas Magistrales de los Dragones",
+			group = 6
+		},
+		{
+			id = 24802,
+			prob = 400,
+			name = "Aro Magistral de los Dragones",
+			group = 6
+		},
+		{
+			id = 24803,
+			prob = 400,
+			name = "Collar Magistral de los Dragones",
+			group = 6
+		},
+		{
+			id = 24820,
+			prob = 400,
+			name = "Malla Magistral de los Inquisidores",
+			group = 6
+		},
+		{
+			id = 108314,
+			prob = 500,
+			name = "Cubo Sombrío Talentoso",
+			group = 6
+		},
+		{
+			id = 24800,
+			prob = 500,
+			name = "Malla Magistral de los Dragones",
+			group = 6
+		},
+		{
+			id = 101047,
+			prob = 600,
+			name = "Bendiciones de Herrero (3)",
+			group = 6
+		},
+		{
+			id = 102125,
+			prob = 600,
+			name = "Caja de Martillos de Refino",
+			group = 6
+		},
+		{
+			id = 102485,
+			prob = 600,
+			name = "Caja de Esencia Sombría",
+			group = 6
+		},
+		{
+			id = 101399,
+			prob = 600,
+			name = "Sobre de Encantamientos",
+			group = 6
+		},
+		{
+			id = 101048,
+			prob = 600,
+			name = "Caja de Martillos Sombríos",
+			group = 6
+		},
+		{
+			id = 22979,
+			prob = 950,
+			name = "[Evento] Manual y Goma de Mascar",
+			group = 6
+		},
+		{
+			id = 23012,
+			prob = 950,
+			name = "[Evento] Poción de Maná Pequeña 2",
+			group = 6
+		},
+		{
+			id = 12516,
+			prob = 950,
+			name = "[Evento] Poción de Vida Pequeña 2",
+			group = 6
+		},
+		{
+			id = 102803,
+			prob = 950,
+			name = "Estimulante 2",
+			group = 6
+		},
+		{
+			id = 6833,
+			prob = 950,
+			name = "[Limitada] Amuleto de Siegfried 3",
+			group = 6
+		},
+		{
+			id = 100061,
+			prob = 1400,
+			name = "[Evento] Elixir Rojo 3",
+			group = 6
+		},
+		{
+			id = 23312,
+			prob = 1400,
+			name = "Maleta de Productos Químicos 2",
+			group = 6
+		},
+		{
+			id = 12792,
+			prob = 1400,
+			name = "Super Píldora de Combate 2",
+			group = 6
+		},
+		{
+			id = 12684,
+			prob = 1400,
+			name = "Poción de Oro 3",
+			group = 6
+		},
+		{
+			id = 23047,
+			prob = 1400,
+			name = "[Evento] Bendición de Tyr 3",
+			group = 6
+		}
+	},
+	[108941] = {
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Evento] Artefacto Oval Año Nuevo",
+			group = 0
+		}
+	},
+	[108943] = {
+		{
+			id = 6241,
+			prob = 10,
+			name = "Elunium Perfecto 52",
+			group = 0
+		},
+		{
+			id = 14600,
+			prob = 10,
+			name = "Poción Mental 12",
+			group = 0
+		},
+		{
+			id = 6635,
+			prob = 10,
+			name = "Bendición del Herrero 5",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Evento] Artefacto Oval Año Nuevo 20",
+			group = 0
+		}
+	},
+	[108944] = {
+		{
+			id = 6240,
+			prob = 10,
+			name = "Oridecon Perfecto 52",
+			group = 0
+		},
+		{
+			id = 14600,
+			prob = 10,
+			name = "Poción Mental 12",
+			group = 0
+		},
+		{
+			id = 6635,
+			prob = 10,
+			name = "Bendición del Herrero 5",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Evento] Artefacto Oval Año Nuevo 20",
+			group = 0
+		}
+	},
+	[108945] = {
+		{
+			id = 7620,
+			prob = 10,
+			name = "Oridecon Enriquecido 50",
+			group = 0
+		},
+		{
+			id = 7619,
+			prob = 10,
+			name = "Elunium Enriquecido 50",
+			group = 0
+		},
+		{
+			id = 14600,
+			prob = 10,
+			name = "Poción Mental 6",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Evento] Artefacto Oval Año Nuevo 11",
+			group = 0
+		}
+	},
+	[108946] = {
+		{
+			id = 6240,
+			prob = 10,
+			name = "Oridecon Perfecto 13",
+			group = 0
+		},
+		{
+			id = 6241,
+			prob = 10,
+			name = "Elunium Perfecto 13",
+			group = 0
+		},
+		{
+			id = 14600,
+			prob = 10,
+			name = "Poción Mental 6",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Evento] Artefacto Oval Año Nuevo 11",
+			group = 0
+		}
+	},
+	[108947] = {
+		{
+			id = 6241,
+			prob = 10,
+			name = "Elunium Perfecto 26",
+			group = 0
+		},
+		{
+			id = 14600,
+			prob = 10,
+			name = "Poción Mental 6",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Evento] Artefacto Oval Año Nuevo 11",
+			group = 0
+		}
+	},
+	[108948] = {
+		{
+			id = 6240,
+			prob = 10,
+			name = "Oridecon Perfecto 26",
+			group = 0
+		},
+		{
+			id = 14600,
+			prob = 10,
+			name = "Poción Mental 6",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Evento] Artefacto Oval Año Nuevo 11",
+			group = 0
+		}
+	},
+	[108949] = {
+		{
+			id = 6226,
+			prob = 10,
+			name = "Bradium Perfecto 13",
+			group = 0
+		},
+		{
+			id = 6225,
+			prob = 10,
+			name = "Carnium Perfecto 13",
+			group = 0
+		},
+		{
+			id = 14600,
+			prob = 10,
+			name = "Poción Mental 6",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Evento] Artefacto Oval Año Nuevo 11",
+			group = 0
+		}
+	},
+	[108950] = {
+		{
+			id = 6225,
+			prob = 10,
+			name = "Carnium Perfecto 26",
+			group = 0
+		},
+		{
+			id = 14600,
+			prob = 10,
+			name = "Poción Mental 6",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Evento] Artefacto Oval Año Nuevo 11",
+			group = 0
+		}
+	},
+	[108951] = {
+		{
+			id = 6226,
+			prob = 10,
+			name = "Bradium Perfecto 26",
+			group = 0
+		},
+		{
+			id = 14600,
+			prob = 10,
+			name = "Poción Mental 6",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Evento] Artefacto Oval Año Nuevo 11",
+			group = 0
+		}
+	},
+	[108952] = {
+		{
+			id = 7619,
+			prob = 10,
+			name = "Elunium Enriquecido 200",
+			group = 0
+		},
+		{
+			id = 14600,
+			prob = 10,
+			name = "Poción Mental 12",
+			group = 0
+		},
+		{
+			id = 6635,
+			prob = 10,
+			name = "Bendición del Herrero 5",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Evento] Artefacto Oval Año Nuevo 20",
+			group = 0
+		}
+	},
+	[108953] = {
+		{
+			id = 7620,
+			prob = 10,
+			name = "Oridecon Enriquecido 200",
+			group = 0
+		},
+		{
+			id = 14600,
+			prob = 10,
+			name = "Poción Mental 12",
+			group = 0
+		},
+		{
+			id = 6635,
+			prob = 10,
+			name = "Bendición del Herrero 5",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Evento] Artefacto Oval Año Nuevo 20",
+			group = 0
+		}
+	},
+	[108954] = {
+		{
+			id = 6635,
+			prob = 10,
+			name = "Bendición del Herrero 10",
+			group = 0
+		},
+		{
+			id = 7619,
+			prob = 10,
+			name = "Elunium Enriquecido 30",
+			group = 0
+		},
+		{
+			id = 7620,
+			prob = 10,
+			name = "Oridecon Enriquecido 30",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Evento] Artefacto Oval Año Nuevo 6",
+			group = 0
+		}
+	},
+	[108955] = {
+		{
+			id = 6635,
+			prob = 10,
+			name = "Bendición del Herrero 30",
+			group = 0
+		},
+		{
+			id = 6240,
+			prob = 10,
+			name = "Oridecon Perfecto 10",
+			group = 0
+		},
+		{
+			id = 6241,
+			prob = 10,
+			name = "Elunium Perfecto 10",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Evento] Artefacto Oval Año Nuevo 6",
+			group = 0
+		}
+	},
+	[108956] = {
+		{
+			id = 6635,
+			prob = 10,
+			name = "Bendición del Herrero 60",
+			group = 0
+		},
+		{
+			id = 7619,
+			prob = 10,
+			name = "Elunium Enriquecido 50",
+			group = 0
+		},
+		{
+			id = 7620,
+			prob = 10,
+			name = "Oridecon Enriquecido 50",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Evento] Artefacto Oval Año Nuevo 11",
+			group = 0
+		}
+	},
+	[108957] = {
+		{
+			id = 22979,
+			prob = 10,
+			name = "[Evento] Manual y Goma de Mascar 10",
+			group = 0
+		},
+		{
+			id = 14533,
+			prob = 10,
+			name = "Manual de Combate Avanzado 20",
+			group = 0
+		},
+		{
+			id = 100081,
+			prob = 10,
+			name = "[Evento] Tomo de Batalla 4",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Evento] Artefacto Oval Año Nuevo 22",
+			group = 0
+		}
+	},
+	[108958] = {
+		{
+			id = 22979,
+			prob = 10,
+			name = "[Evento] Manual y Goma de Mascar 5",
+			group = 0
+		},
+		{
+			id = 14533,
+			prob = 10,
+			name = "Manual de Combate Avanzado 10",
+			group = 0
+		},
+		{
+			id = 100081,
+			prob = 10,
+			name = "[Evento] Tomo de Batalla 2",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Evento] Artefacto Oval Año Nuevo 11",
+			group = 0
+		}
+	},
+	[108959] = {
+		{
+			id = 23204,
+			prob = 10,
+			name = "Escrituras 50",
+			group = 0
+		},
+		{
+			id = 100333,
+			prob = 10,
+			name = "[Evento] Poción Infinita 100",
+			group = 0
+		},
+		{
+			id = 23898,
+			prob = 10,
+			name = "[Evento] Poción Ilimitada 100",
+			group = 0
+		},
+		{
+			id = 23899,
+			prob = 10,
+			name = "[Evento] Todopoderoso 100",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Evento] Artefacto Oval Año Nuevo 22",
+			group = 0
+		}
+	},
+	[108960] = {
+		{
+			id = 12515,
+			prob = 10,
+			name = "[Evento] Poción de Vida Mediana  150",
+			group = 0
+		},
+		{
+			id = 103272,
+			prob = 10,
+			name = "[Evento] Elixir Celestial 60",
+			group = 0
+		},
+		{
+			id = 103273,
+			prob = 10,
+			name = "[Evento] Estimulante 60",
+			group = 0
+		},
+		{
+			id = 101367,
+			prob = 10,
+			name = "[Especial] Poción de Mana Pequeña 50",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Evento] Artefacto Oval Año Nuevo 11",
+			group = 0
+		}
+	},
+	[108961] = {
+		{
+			id = 14614,
+			prob = 10,
+			name = "Poción de Defensa Especial 30",
+			group = 0
+		},
+		{
+			id = 6833,
+			prob = 10,
+			name = "[Limitada] Amuleto de Siegfried 20",
+			group = 0
+		},
+		{
+			id = 100061,
+			prob = 10,
+			name = "[Evento] Elixir Rojo 20",
+			group = 0
+		},
+		{
+			id = 14873,
+			prob = 10,
+			name = "[Promo] Chicle 15",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Evento] Artefacto Oval Año Nuevo 6",
+			group = 0
+		}
+	},
+	[108962] = {
+		{
+			id = 6909,
+			prob = 10,
+			name = "Miaufruto 100",
+			group = 0
+		},
+		{
+			id = 101271,
+			prob = 10,
+			name = "Caja de Piedras de Disfraz 26 2",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Evento] Artefacto Oval Año Nuevo 6",
+			group = 0
+		}
+	},
+	[108963] = {
+		{
+			id = 6909,
+			prob = 10,
+			name = "Miaufruto 200",
+			group = 0
+		},
+		{
+			id = 101271,
+			prob = 10,
+			name = "Caja de Piedras de Disfraz 26 4",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Evento] Artefacto Oval Año Nuevo 12",
+			group = 0
+		}
+	},
+	[108964] = {
+		{
+			id = 6909,
+			prob = 10,
+			name = "Miaufruto 300",
+			group = 0
+		},
+		{
+			id = 101271,
+			prob = 10,
+			name = "Caja de Piedras de Disfraz 26 6",
+			group = 0
+		},
+		{
+			id = 108940,
+			prob = 10,
+			name = "[Evento] Artefacto Oval Año Nuevo 18",
 			group = 0
 		}
 	},
@@ -94817,7 +95913,7 @@ tbl = {
 		{
 			id = 7619,
 			prob = 10,
-			name = "Elunium Concentrado 200",
+			name = "Elunium Enriquecido 200",
 			group = 0
 		},
 		{
@@ -94843,7 +95939,7 @@ tbl = {
 		{
 			id = 7620,
 			prob = 10,
-			name = "Oridecon Concentrado 200",
+			name = "Oridecon Enriquecido 200",
 			group = 0
 		},
 		{
@@ -94873,9 +95969,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108785,
+			id = 108941,
 			prob = 1,
-			name = "Bolsa de Artefacto Congelado 11",
+			name = "Bolsa de Artefacto Año Nuevo 11",
 			group = 0
 		}
 	},
@@ -94887,9 +95983,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108785,
+			id = 108941,
 			prob = 1,
-			name = "Bolsa de Artefacto Congelado",
+			name = "Bolsa de Artefacto Año Nuevo",
 			group = 0
 		}
 	},
@@ -94897,13 +95993,13 @@ tbl = {
 		{
 			id = 7620,
 			prob = 1,
-			name = "Oridecon Concentrado 50",
+			name = "Oridecon Enriquecido 50",
 			group = 0
 		},
 		{
 			id = 7619,
 			prob = 1,
-			name = "Elunium Concentrado 50",
+			name = "Elunium Enriquecido 50",
 			group = 0
 		},
 		{
@@ -94923,13 +96019,13 @@ tbl = {
 		{
 			id = 7620,
 			prob = 1,
-			name = "Oridecon Concentrado 5",
+			name = "Oridecon Enriquecido 5",
 			group = 0
 		},
 		{
 			id = 7619,
 			prob = 1,
-			name = "Elunium Concentrado 5",
+			name = "Elunium Enriquecido 5",
 			group = 0
 		},
 		{
@@ -95013,9 +96109,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108785,
+			id = 108941,
 			prob = 1,
-			name = "Bolsa de Artefacto Congelado 11",
+			name = "Bolsa de Artefacto Año Nuevo 11",
 			group = 0
 		}
 	},
@@ -95027,9 +96123,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108785,
+			id = 108941,
 			prob = 1,
-			name = "Bolsa de Artefacto Congelado",
+			name = "Bolsa de Artefacto Año Nuevo",
 			group = 0
 		}
 	},
@@ -95107,9 +96203,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108785,
+			id = 108941,
 			prob = 1,
-			name = "Bolsa de Artefacto Congelado 11",
+			name = "Bolsa de Artefacto Año Nuevo 11",
 			group = 0
 		}
 	},
@@ -95121,9 +96217,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108785,
+			id = 108941,
 			prob = 1,
-			name = "Bolsa de Artefacto Congelado",
+			name = "Bolsa de Artefacto Año Nuevo",
 			group = 0
 		}
 	},
@@ -95605,9 +96701,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108785,
+			id = 108941,
 			prob = 1,
-			name = "Bolsa de Artefacto Congelado 11",
+			name = "Bolsa de Artefacto Año Nuevo 11",
 			group = 0
 		}
 	},
@@ -95771,13 +96867,13 @@ tbl = {
 		{
 			id = 7620,
 			prob = 1,
-			name = "Oridecon Concentrado 50",
+			name = "Oridecon Enriquecido 50",
 			group = 0
 		},
 		{
 			id = 7619,
 			prob = 1,
-			name = "Elunium Concentrado 50",
+			name = "Elunium Enriquecido 50",
 			group = 0
 		},
 		{
@@ -95797,7 +96893,7 @@ tbl = {
 		{
 			id = 7619,
 			prob = 1,
-			name = "Elunium Concentrado 100",
+			name = "Elunium Enriquecido 100",
 			group = 0
 		},
 		{
@@ -95817,7 +96913,7 @@ tbl = {
 		{
 			id = 7619,
 			prob = 0,
-			name = "Elunium Concentrado 200",
+			name = "Elunium Enriquecido 200",
 			group = 0
 		},
 		{
@@ -95843,7 +96939,7 @@ tbl = {
 		{
 			id = 7620,
 			prob = 0,
-			name = "Oridecon Concentrado 200",
+			name = "Oridecon Enriquecido 200",
 			group = 0
 		},
 		{
@@ -96533,13 +97629,13 @@ tbl = {
 		{
 			id = 7619,
 			prob = 10,
-			name = "Elunium Concentrado 35",
+			name = "Elunium Enriquecido 35",
 			group = 0
 		},
 		{
 			id = 7620,
 			prob = 10,
-			name = "Oridecon Concentrado 35",
+			name = "Oridecon Enriquecido 35",
 			group = 0
 		},
 		{
@@ -96673,13 +97769,13 @@ tbl = {
 		{
 			id = 7619,
 			prob = 10,
-			name = "Elunium Concentrado 100",
+			name = "Elunium Enriquecido 100",
 			group = 0
 		},
 		{
 			id = 7620,
 			prob = 10,
-			name = "Oridecon Concentrado 100",
+			name = "Oridecon Enriquecido 100",
 			group = 0
 		},
 		{
@@ -96755,13 +97851,13 @@ tbl = {
 		{
 			id = 7619,
 			prob = 10,
-			name = "Elunium Concentrado 50",
+			name = "Elunium Enriquecido 50",
 			group = 0
 		},
 		{
 			id = 7620,
 			prob = 10,
-			name = "Oridecon Concentrado 50",
+			name = "Oridecon Enriquecido 50",
 			group = 0
 		},
 		{
@@ -97213,13 +98309,13 @@ tbl = {
 		{
 			id = 7619,
 			prob = 10,
-			name = "Elunium Concentrado 35",
+			name = "Elunium Enriquecido 35",
 			group = 0
 		},
 		{
 			id = 7620,
 			prob = 10,
-			name = "Oridecon Concentrado 35",
+			name = "Oridecon Enriquecido 35",
 			group = 0
 		},
 		{
@@ -97521,13 +98617,13 @@ tbl = {
 		{
 			id = 7620,
 			prob = 1,
-			name = "Oridecon Concentrado 50",
+			name = "Oridecon Enriquecido 50",
 			group = 0
 		},
 		{
 			id = 7619,
 			prob = 1,
-			name = "Elunium Concentrado 50",
+			name = "Elunium Enriquecido 50",
 			group = 0
 		},
 		{
@@ -97679,7 +98775,7 @@ tbl = {
 		{
 			id = 7619,
 			prob = 0,
-			name = "Elunium Concentrado 200",
+			name = "Elunium Enriquecido 200",
 			group = 0
 		},
 		{
@@ -97705,7 +98801,7 @@ tbl = {
 		{
 			id = 7620,
 			prob = 0,
-			name = "Oridecon Concentrado 200",
+			name = "Oridecon Enriquecido 200",
 			group = 0
 		},
 		{

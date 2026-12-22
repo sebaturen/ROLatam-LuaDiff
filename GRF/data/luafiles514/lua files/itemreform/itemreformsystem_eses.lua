@@ -7020,5 +7020,113 @@ ReformInfo_string = {
 			"3) Información de cartas y encantamientos : Conservada",
 			"4) Información de grado : Conservada"
 		}
+	},
+	[766] = {
+		InformationString = {
+			"<B>Resultado de la reforma</B>",
+			"1) Refino: se mantiene",
+			"2) Opciones aleatorias: se mantienen",
+			"3) Cartas y Encantamientos: se mantiene",
+			"4) Grado: se mantiene"
+		}
+	},
+	[767] = {
+		InformationString = {
+			"<B>Resultado de la reforma</B>",
+			"1) Refino: se mantiene",
+			"2) Opciones aleatorias: se mantienen",
+			"3) Cartas y Encantamientos: se mantiene",
+			"4) Grado: se mantiene"
+		}
+	},
+	[768] = {
+		InformationString = {
+			"<B>Resultado de la reforma</B>",
+			"1) Refino: se mantiene",
+			"2) Opciones aleatorias: se mantienen",
+			"3) Cartas y Encantamientos: se mantiene",
+			"4) Grado: se mantiene"
+		}
+	},
+	[769] = {
+		InformationString = {
+			"<B>Resultado de la reforma</B>",
+			"1) Refino: se mantiene",
+			"2) Opciones aleatorias: se mantienen",
+			"3) Cartas y Encantamientos: se mantiene",
+			"4) Grado: se mantiene"
+		}
+	},
+	[770] = {
+		InformationString = {
+			"<B>Resultado de la reforma</B>",
+			"1) Refino: se mantiene",
+			"2) Opciones aleatorias: se mantienen",
+			"3) Cartas y Encantamientos: se mantiene",
+			"4) Grado: se mantiene"
+		}
+	},
+	[771] = {
+		InformationString = {
+			"<B>Resultado de la reforma</B>",
+			"1) Refino: se mantiene",
+			"2) Opciones aleatorias: se mantienen",
+			"3) Cartas y Encantamientos: se mantiene",
+			"4) Grado: se mantiene"
+		}
+	},
+	[772] = {
+		InformationString = {
+			"<B>Resultado de la reforma</B>",
+			"1) Refino: se mantiene",
+			"2) Opciones aleatorias: se mantienen",
+			"3) Cartas y Encantamientos: se mantiene",
+			"4) Grado: se mantiene"
+		}
+	},
+	[773] = {
+		InformationString = {
+			"<B>Resultado de la reforma</B>",
+			"1) Refino: se mantiene",
+			"2) Opciones aleatorias: se mantienen",
+			"3) Cartas y Encantamientos: se mantiene",
+			"4) Grado: se mantiene"
+		}
+	},
+	[774] = {
+		InformationString = {
+			"<B>Resultado de la reforma</B>",
+			"1) Refino: se mantiene",
+			"2) Opciones aleatorias: se mantienen",
+			"3) Cartas y Encantamientos: se mantiene",
+			"4) Grado: se mantiene"
+		}
+	},
+	[775] = {
+		InformationString = {
+			"<B>Resultado de la reforma</B>",
+			"1) Refino: se mantiene",
+			"2) Opciones aleatorias: se mantienen",
+			"3) Cartas y Encantamientos: se mantiene",
+			"4) Grado: se mantiene"
+		}
+	},
+	[776] = {
+		InformationString = {
+			"<B>Resultado de la reforma</B>",
+			"1) Refino: se mantiene",
+			"2) Opciones aleatorias: se mantienen",
+			"3) Cartas y Encantamientos: se mantiene",
+			"4) Grado: se mantiene"
+		}
+	},
+	[777] = {
+		InformationString = {
+			"<B>Resultado de la reforma</B>",
+			"1) Refino: se mantiene",
+			"2) Opciones aleatorias: se mantienen",
+			"3) Cartas y Encantamientos: se mantiene",
+			"4) Grado: se mantiene"
+		}
 	}
 }

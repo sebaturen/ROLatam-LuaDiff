@@ -7020,5 +7020,113 @@ ReformInfo_string = {
 			"3) Informações de cartas e encantamentos : Mantidas",
 			"4) Informações de grau : Mantidas"
 		}
+	},
+	[766] = {
+		InformationString = {
+			"<B>Resultado da Reforma</B>",
+			"1) Refino: Mantidos",
+			"2) Bônus aleatórios: Mantidos",
+			"3) Encantamentos e Cartas: Mantidas",
+			"4) Grau: Mantido"
+		}
+	},
+	[767] = {
+		InformationString = {
+			"<B>Resultado da Reforma</B>",
+			"1) Refino: Mantidos",
+			"2) Bônus aleatórios: Mantidos",
+			"3) Encantamentos e Cartas: Mantidas",
+			"4) Grau: Mantido"
+		}
+	},
+	[768] = {
+		InformationString = {
+			"<B>Resultado da Reforma</B>",
+			"1) Refino: Mantidos",
+			"2) Bônus aleatórios: Mantidos",
+			"3) Encantamentos e Cartas: Mantidas",
+			"4) Grau: Mantido"
+		}
+	},
+	[769] = {
+		InformationString = {
+			"<B>Resultado da Reforma</B>",
+			"1) Refino: Mantidos",
+			"2) Bônus aleatórios: Mantidos",
+			"3) Encantamentos e Cartas: Mantidas",
+			"4) Grau: Mantido"
+		}
+	},
+	[770] = {
+		InformationString = {
+			"<B>Resultado da Reforma</B>",
+			"1) Refino: Mantidos",
+			"2) Bônus aleatórios: Mantidos",
+			"3) Encantamentos e Cartas: Mantidas",
+			"4) Grau: Mantido"
+		}
+	},
+	[771] = {
+		InformationString = {
+			"<B>Resultado da Reforma</B>",
+			"1) Refino: Mantidos",
+			"2) Bônus aleatórios: Mantidos",
+			"3) Encantamentos e Cartas: Mantidas",
+			"4) Grau: Mantido"
+		}
+	},
+	[772] = {
+		InformationString = {
+			"<B>Resultado da Reforma</B>",
+			"1) Refino: Mantidos",
+			"2) Bônus aleatórios: Mantidos",
+			"3) Encantamentos e Cartas: Mantidas",
+			"4) Grau: Mantido"
+		}
+	},
+	[773] = {
+		InformationString = {
+			"<B>Resultado da Reforma</B>",
+			"1) Refino: Mantidos",
+			"2) Bônus aleatórios: Mantidos",
+			"3) Encantamentos e Cartas: Mantidas",
+			"4) Grau: Mantido"
+		}
+	},
+	[774] = {
+		InformationString = {
+			"<B>Resultado da Reforma</B>",
+			"1) Refino: Mantidos",
+			"2) Bônus aleatórios: Mantidos",
+			"3) Encantamentos e Cartas: Mantidas",
+			"4) Grau: Mantido"
+		}
+	},
+	[775] = {
+		InformationString = {
+			"<B>Resultado da Reforma</B>",
+			"1) Refino: Mantidos",
+			"2) Bônus aleatórios: Mantidos",
+			"3) Encantamentos e Cartas: Mantidas",
+			"4) Grau: Mantido"
+		}
+	},
+	[776] = {
+		InformationString = {
+			"<B>Resultado da Reforma</B>",
+			"1) Refino: Mantidos",
+			"2) Bônus aleatórios: Mantidos",
+			"3) Encantamentos e Cartas: Mantidas",
+			"4) Grau: Mantido"
+		}
+	},
+	[777] = {
+		InformationString = {
+			"<B>Resultado da Reforma</B>",
+			"1) Refino: Mantidos",
+			"2) Bônus aleatórios: Mantidos",
+			"3) Encantamentos e Cartas: Mantidas",
+			"4) Grau: Mantido"
+		}
 	}
 }

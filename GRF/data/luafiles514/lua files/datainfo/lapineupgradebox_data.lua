@@ -474,14 +474,6 @@ tblLapineUpgradeBox_data = {
 					550007
 				},
 				{
-					"Sharp_Wind_Sword",
-					28763
-				},
-				{
-					"Fog_Dew_Sword",
-					28764
-				},
-				{
 					"Freedom_Stick",
 					550080
 				},
@@ -623,14 +615,6 @@ tblLapineUpgradeBox_data = {
 				{
 					"Freezing_Rod",
 					550007
-				},
-				{
-					"Sharp_Wind_Sword",
-					28763
-				},
-				{
-					"Fog_Dew_Sword",
-					28764
 				},
 				{
 					"Freedom_Stick",
@@ -2137,140 +2121,12 @@ tblLapineUpgradeBox_data = {
 					24017
 				},
 				{
-					"S_Physical_Earring",
-					24018
-				},
-				{
-					"S_Physical_Weapon",
-					24019
-				},
-				{
-					"S_Physical_Pendant",
-					24020
-				},
-				{
-					"S_Magical_Earring",
-					24021
-				},
-				{
-					"S_Magical_Weapon",
-					24022
-				},
-				{
-					"S_Magical_Pendant",
-					24023
-				},
-				{
-					"S_Breezy_Armor",
-					24024
-				},
-				{
-					"S_Champion_Shoes",
-					24025
-				},
-				{
-					"S_Athena_Shield",
-					24026
-				},
-				{
-					"S_Immune_Armor",
-					24027
-				},
-				{
-					"S_Hard_Armor",
-					24028
-				},
-				{
-					"S_Ancient_Armor",
-					24029
-				},
-				{
-					"S_Critical_Armor",
-					24030
-				},
-				{
-					"S_Kingbird_Weapon",
-					24031
-				},
-				{
-					"S_Cri_Hit_Weapon",
-					24032
-				},
-				{
-					"S_Healing_Weapon",
-					24033
-				},
-				{
-					"S_Lucky_Weapon",
-					24034
-				},
-				{
-					"S_Power_Earring",
-					24035
-				},
-				{
-					"S_Int_Pendant",
-					24036
-				},
-				{
-					"S_Dexterous_Armor",
-					24037
-				},
-				{
-					"S_Vital_Shoes",
-					24038
-				},
-				{
-					"S_Athletic_Shield",
-					24039
-				},
-				{
-					"S_Lucky_Armor",
-					24040
-				},
-				{
-					"S_Power_Pendant",
-					24041
-				},
-				{
-					"S_Int_Earring",
-					24042
-				},
-				{
-					"S_Dexterous_Weapon",
-					24043
-				},
-				{
-					"S_Vital_Shield",
-					24044
-				},
-				{
-					"S_Athletic_Shoes",
-					24045
-				},
-				{
-					"S_Resist_Spell_Pendant",
-					24046
-				},
-				{
 					"S_Rapid_Pendant",
 					24047
 				},
 				{
-					"S_Caster_Pendant",
-					24048
-				},
-				{
-					"S_Hard_Earring",
-					24049
-				},
-				{
 					"S_Wise_Earring",
 					24050
-				},
-				{
-					"S_Athena_Earring",
-					24051
 				},
 				{
 					"S_Cranial_Shield",
@@ -2377,30 +2233,6 @@ tblLapineUpgradeBox_data = {
 					24077
 				},
 				{
-					"S_Spiritual_Weapon",
-					24078
-				},
-				{
-					"S_Spiritual_Earring",
-					24079
-				},
-				{
-					"S_Spiritual_Pendent",
-					24080
-				},
-				{
-					"S_Malicious_Armor",
-					24081
-				},
-				{
-					"S_Malicious_Shoes",
-					24082
-				},
-				{
-					"S_Malicious_Shield",
-					24083
-				},
-				{
 					"S_Gemstone_Armor",
 					24084
 				},
@@ -2501,14 +2333,6 @@ tblLapineUpgradeBox_data = {
 					24108
 				},
 				{
-					"S_Caster_earring",
-					24109
-				},
-				{
-					"S_Caster_Weapon",
-					24110
-				},
-				{
 					"S_Spell_Flow_Shoes",
 					24111
 				},
@@ -2531,10 +2355,6 @@ tblLapineUpgradeBox_data = {
 				{
 					"S_Greed_Shield",
 					24116
-				},
-				{
-					"S_Greed_Weapon",
-					24117
 				},
 				{
 					"S_Greed_Earring",
@@ -2809,92 +2629,12 @@ tblLapineUpgradeBox_data = {
 					24185
 				},
 				{
-					"S_Basis_Armor",
-					24186
-				},
-				{
-					"S_Hallowed_Armor",
-					24187
-				},
-				{
-					"S_Saharic_Armor",
-					24188
-				},
-				{
-					"S_Underneath_Armor",
-					24189
-				},
-				{
-					"S_Flam_Armor",
-					24190
-				},
-				{
-					"S_Windy_Armor",
-					24191
-				},
-				{
-					"S_Envenom_Armor",
-					24192
-				},
-				{
-					"S_Damned_Armor",
-					24193
-				},
-				{
-					"S_Geist_Armor",
-					24194
-				},
-				{
-					"S_Divine_Armor",
-					24195
-				},
-				{
 					"S_Hasty_Shoes",
 					24196
 				},
 				{
 					"S_Hasty_Armor",
 					24197
-				},
-				{
-					"S_Basis_Shield",
-					24198
-				},
-				{
-					"S_Hallowed_Shield",
-					24199
-				},
-				{
-					"S_Saharic_Shield",
-					24200
-				},
-				{
-					"S_Underneath_Shield",
-					24201
-				},
-				{
-					"S_Flam_Shield",
-					24202
-				},
-				{
-					"S_Windy_Shield",
-					24203
-				},
-				{
-					"S_Envenom_Shield",
-					24204
-				},
-				{
-					"S_Damned_Shield",
-					24205
-				},
-				{
-					"S_Geist_Shield",
-					24206
-				},
-				{
-					"S_Divine_Shield",
-					24207
 				},
 				{
 					"S_Expert_Shoes",
@@ -2905,32 +2645,12 @@ tblLapineUpgradeBox_data = {
 					24209
 				},
 				{
-					"S_Beginner_Shoes",
-					24210
-				},
-				{
-					"S_Beginner_Shield",
-					24211
-				},
-				{
-					"S_Rookie_Shoes",
-					24212
-				},
-				{
-					"S_Rookie_Shield",
-					24213
-				},
-				{
 					"S_Advanced_Shoes",
 					24214
 				},
 				{
 					"S_Advanced_Shield",
 					24215
-				},
-				{
-					"S_Attack_Armor",
-					24216
 				},
 				{
 					"S_Blitz_Earring",
@@ -3049,166 +2769,6 @@ tblLapineUpgradeBox_data = {
 					24245
 				},
 				{
-					"S_Swordman_earring",
-					24246
-				},
-				{
-					"S_Merchant_earring",
-					24247
-				},
-				{
-					"S_Acolyte_earring",
-					24248
-				},
-				{
-					"S_Magician_earring",
-					24249
-				},
-				{
-					"S_Swordman_Pendant",
-					24250
-				},
-				{
-					"S_Merchant_Pendant",
-					24251
-				},
-				{
-					"S_Acolyte_Pendant",
-					24252
-				},
-				{
-					"S_Thief_Pendant",
-					24253
-				},
-				{
-					"S_Magician_Pendant",
-					24254
-				},
-				{
-					"S_Archer_Pendant",
-					24255
-				},
-				{
-					"S_Knight_Shoes",
-					24256
-				},
-				{
-					"S_Crusader_Shoes",
-					24257
-				},
-				{
-					"S_Blacksmith_Shoes",
-					24258
-				},
-				{
-					"S_Alchemist_Shoes",
-					24259
-				},
-				{
-					"S_Priest_Shoes",
-					24260
-				},
-				{
-					"S_Monk_Shoes",
-					24261
-				},
-				{
-					"S_Assassin_Shoes",
-					24262
-				},
-				{
-					"S_Rogue_Shoes",
-					24263
-				},
-				{
-					"S_Wizard_Shoes",
-					24264
-				},
-				{
-					"S_Sage_Shoes",
-					24265
-				},
-				{
-					"S_Hunter_Shoes",
-					24266
-				},
-				{
-					"S_Bard_Shoes",
-					24267
-				},
-				{
-					"S_Dancer_Shoes",
-					24268
-				},
-				{
-					"S_Knight_Armor",
-					24269
-				},
-				{
-					"S_Crusader_Armor",
-					24270
-				},
-				{
-					"S_Blacksmith_Armor",
-					24271
-				},
-				{
-					"S_Alchemist_Armor",
-					24272
-				},
-				{
-					"S_Priest_Armor",
-					24273
-				},
-				{
-					"S_Monk_Armor",
-					24274
-				},
-				{
-					"S_Assassin_Armor",
-					24275
-				},
-				{
-					"S_Rogue_Armor",
-					24276
-				},
-				{
-					"S_Wizard_Armor",
-					24277
-				},
-				{
-					"S_Sage_Armor",
-					24278
-				},
-				{
-					"S_Hunter_Armor",
-					24279
-				},
-				{
-					"S_Bard_Armor",
-					24280
-				},
-				{
-					"S_Dancer_Armor",
-					24281
-				},
-				{
-					"S_SuperNovice_Weapon",
-					24282
-				},
-				{
-					"S_Gunslinger_Weapon",
-					24283
-				},
-				{
-					"S_Taekwon_Weapon",
-					24284
-				},
-				{
-					"S_Ninja_Weapon",
-					24285
-				},
-				{
 					"S_DoramMagical_Weapon",
 					24286
 				},
@@ -3321,28 +2881,12 @@ tblLapineUpgradeBox_data = {
 					24313
 				},
 				{
-					"S_Ninja_Shield",
-					24314
-				},
-				{
-					"S_Taekwon_Shield",
-					24315
-				},
-				{
 					"S_DoramPhysical_Shield",
 					24316
 				},
 				{
 					"S_DoramMagical_Shield",
 					24317
-				},
-				{
-					"S_SuperNovice_Shield",
-					24318
-				},
-				{
-					"S_Gunslinger_Shield",
-					24319
 				},
 				{
 					"S2_Hasty_Shoes",
@@ -3391,14 +2935,6 @@ tblLapineUpgradeBox_data = {
 				{
 					"S2_Reload_Armor",
 					24331
-				},
-				{
-					"S_Critical_Shield",
-					24332
-				},
-				{
-					"S_Critical_Shoes",
-					24333
 				},
 				{
 					"S_MagicCompose_Armor",
@@ -3529,14 +3065,6 @@ tblLapineUpgradeBox_data = {
 					24365
 				},
 				{
-					"S_Healing_Shield",
-					24366
-				},
-				{
-					"S_Healing_Shoes",
-					24367
-				},
-				{
 					"S_Restore_Earring",
 					24368
 				},
@@ -3651,14 +3179,6 @@ tblLapineUpgradeBox_data = {
 				{
 					"S_CriticalHit_Armor",
 					15280
-				},
-				{
-					"S_Thief_earring",
-					28391
-				},
-				{
-					"S_Archer_earring",
-					28392
 				},
 				{
 					"S_Rebellion_Armor",
@@ -11583,10 +11103,6 @@ tblLapineUpgradeBox_data = {
 					460018
 				},
 				{
-					"Siver_Guard_IL",
-					460018
-				},
-				{
 					"Sprint_Shoes_IL",
 					470066
 				},
@@ -12259,15 +11775,7 @@ tblLapineUpgradeBox_data = {
 					"Thanos_Staff",
 					1669
 				},
-				{
-					"Thanos_Sword",
-					13441
-				},
 				{"Thanos_Bow", 18119},
-				{
-					"Thanos_Violin",
-					1933
-				},
 				{
 					"Thanos_Hat_TF_LT",
 					401251
@@ -12447,63 +11955,6 @@ tblLapineUpgradeBox_data = {
 				{
 					"Forest_Staff",
 					2010
-				}
-			}
-		},
-		Hero_Refine_Cube_LT = {
-			ItemID = 106431,
-			NeedRefineMin = 0,
-			NeedRefineMax = 7,
-			NeedOptionNumMin = 0,
-			NotSocketEnchantItem = false,
-			TargetItems = {
-				{
-					"Evt_Narcis_Bow",
-					18183
-				},
-				{
-					"Evt_Oriental_Sword",
-					21049
-				},
-				{
-					"Evt_Magic_Sword",
-					28759
-				},
-				{
-					"Evt_Avenger",
-					28137
-				},
-				{
-					"Evt_Shadow_Staff_K",
-					26156
-				},
-				{
-					"Evt_Iron_Nail_K",
-					1864
-				},
-				{
-					"Evt_Iron_Staff",
-					2054
-				},
-				{
-					"Evt_Undine_Spear_K",
-					32021
-				},
-				{
-					"Evt_Royal_Bow_K",
-					18182
-				},
-				{
-					"Evt_Shiver_Katar_K",
-					28040
-				},
-				{
-					"Evt_D_H_Bible_K",
-					28632
-				},
-				{
-					"Evt_Bluefire_Sword",
-					13495
 				}
 			}
 		},
@@ -14075,149 +13526,6 @@ tblLapineUpgradeBox_data = {
 				{
 					"Racing_C_Soul",
 					19397
-				}
-			}
-		},
-		Refine_Hero_Weapon = {
-			ItemID = 100271,
-			NeedRefineMin = 0,
-			NeedRefineMax = 8,
-			NeedOptionNumMin = 0,
-			NotSocketEnchantItem = false,
-			TargetItems = {
-				{
-					"Royal_Bow_K",
-					18164
-				},
-				{"Narcis_Bow", 18170},
-				{
-					"Shadow_Staff_K",
-					26118
-				},
-				{
-					"Iron_Nail_K",
-					1847
-				},
-				{
-					"Magic_Sword",
-					28744
-				},
-				{
-					"Sword_Of_Bluefire",
-					13485
-				},
-				{"Avenger", 28130},
-				{"Iron_Staff", 2048},
-				{
-					"Oriental_Sword",
-					21038
-				},
-				{
-					"Undine_Spear_K",
-					32018
-				},
-				{
-					"Demon_Hunting_Bible_K",
-					28630
-				},
-				{
-					"Shiver_Katar_K",
-					28039
-				},
-				{
-					"OneSkyOneSun",
-					28631
-				},
-				{"SoulWeight", 26154},
-				{
-					"MeawFoxtail",
-					26155
-				},
-				{
-					"Crimson_Rose",
-					32302
-				},
-				{
-					"Master_Soul_Rifle",
-					28255
-				},
-				{
-					"Demon_S_Shot",
-					28256
-				},
-				{
-					"Golden_L_Launcher",
-					28257
-				},
-				{
-					"The_Black_Gatling",
-					28258
-				},
-				{
-					"Sharp_Wind_Sword",
-					28763
-				},
-				{
-					"Fog_Dew_Sword",
-					28764
-				},
-				{
-					"Humma_Clear",
-					13345
-				},
-				{
-					"Dragonic_Slayer",
-					600004
-				},
-				{
-					"Light_Blade",
-					500003
-				},
-				{
-					"Slate_Sword",
-					500004
-				},
-				{
-					"Trumpet_Shell_K",
-					570002
-				},
-				{
-					"Barb_Wire_K",
-					580002
-				},
-				{
-					"Meteor_Striker",
-					590002
-				},
-				{
-					"Blade_Katar",
-					610003
-				},
-				{
-					"Scalet_Dragon_L_Bow",
-					700003
-				},
-				{"Fatalist", 510006},
-				{
-					"Ray_Knuckle",
-					560002
-				},
-				{"Saint_Hall", 590003},
-				{
-					"Blue_Crystal_Staff",
-					640004
-				},
-				{
-					"Freezing_Rod",
-					550007
-				},
-				{
-					"Freedom_Stick",
-					550080
-				},
-				{
-					"Blessed_Knife",
-					510070
 				}
 			}
 		},
@@ -16162,80 +15470,6 @@ tblLapineUpgradeBox_data = {
 				{"Estal", 32351}
 			}
 		},
-		Ex_Status_Shadow_Up = {
-			ItemID = 101180,
-			NeedRefineMin = 0,
-			NeedRefineMax = 10,
-			NeedOptionNumMin = 0,
-			NotSocketEnchantItem = true,
-			TargetItems = {
-				{
-					"S_P_Power_Weapon",
-					24751
-				},
-				{
-					"S_P_Power_Shield",
-					24752
-				},
-				{
-					"S_M_Spell_Weapon",
-					24753
-				},
-				{
-					"S_M_Spell_Shield",
-					24754
-				},
-				{
-					"S_Concentration_Weapon",
-					24755
-				},
-				{
-					"S_Concentration_Shield",
-					24756
-				},
-				{
-					"S_Wisdom_Weapon",
-					24757
-				},
-				{
-					"S_Wisdom_Shield",
-					24758
-				},
-				{
-					"S_Stamina_Weapon",
-					24759
-				},
-				{
-					"S_Stamina_Shield",
-					24760
-				},
-				{
-					"S_Creative_Weapon",
-					24761
-				},
-				{
-					"S_Creative_Shield",
-					24762
-				}
-			}
-		},
-		AllMighty_Up = {
-			ItemID = 101564,
-			NeedRefineMin = 0,
-			NeedRefineMax = 10,
-			NeedOptionNumMin = 0,
-			NotSocketEnchantItem = true,
-			TargetItems = {
-				{
-					"S_AllMighty_Pendant",
-					24340
-				},
-				{
-					"S_AllMighty_Earring",
-					24339
-				}
-			}
-		},
 		Loki_Coin = {
 			ItemID = 102278,
 			NeedRefineMin = 0,
@@ -17708,23 +16942,6 @@ tblLapineUpgradeBox_data = {
 				}
 			}
 		},
-		M_Blitz_Shadow_Up = {
-			ItemID = 101261,
-			NeedRefineMin = 0,
-			NeedRefineMax = 10,
-			NeedOptionNumMin = 0,
-			NotSocketEnchantItem = true,
-			TargetItems = {
-				{
-					"S_Mega_Blitz_Shield",
-					24767
-				},
-				{
-					"S_Mega_Blitz_Weapon",
-					24768
-				}
-			}
-		},
 		Absorb_Shadow_Up = {
 			ItemID = 101262,
 			NeedRefineMin = 0,
@@ -17739,40 +16956,6 @@ tblLapineUpgradeBox_data = {
 				{
 					"S_Absorb_Weapon",
 					24686
-				}
-			}
-		},
-		EXPShadow_Up = {
-			ItemID = 101309,
-			NeedRefineMin = 0,
-			NeedRefineMax = 10,
-			NeedOptionNumMin = 0,
-			NotSocketEnchantItem = true,
-			TargetItems = {
-				{
-					"S_EXP_Shield",
-					24683
-				},
-				{
-					"S_EXP_Weapon",
-					24770
-				}
-			}
-		},
-		InfinityShadow_Up = {
-			ItemID = 101311,
-			NeedRefineMin = 0,
-			NeedRefineMax = 10,
-			NeedOptionNumMin = 0,
-			NotSocketEnchantItem = true,
-			TargetItems = {
-				{
-					"S_Infinity_Shield",
-					24733
-				},
-				{
-					"S_Infinity_Weapon",
-					24386
 				}
 			}
 		},

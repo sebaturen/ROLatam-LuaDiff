@@ -7020,5 +7020,113 @@ ReformInfo_string = {
 			"3) Card and enchant : Maintained",
 			"4) Grade : Maintained"
 		}
+	},
+	[766] = {
+		InformationString = {
+			"<B>Reform Results</B>",
+			"1) Refinement: Preserved",
+			"2) Random Options: Preserved",
+			"3) Cards and Enchantments: Preserved",
+			"4) Grade: Preserved"
+		}
+	},
+	[767] = {
+		InformationString = {
+			"<B>Reform Results</B>",
+			"1) Refinement: Preserved",
+			"2) Random Options: Preserved",
+			"3) Cards and Enchantments: Preserved",
+			"4) Grade: Preserved"
+		}
+	},
+	[768] = {
+		InformationString = {
+			"<B>Reform Results</B>",
+			"1) Refinement: Preserved",
+			"2) Random Options: Preserved",
+			"3) Cards and Enchantments: Preserved",
+			"4) Grade: Preserved"
+		}
+	},
+	[769] = {
+		InformationString = {
+			"<B>Reform Results</B>",
+			"1) Refinement: Preserved",
+			"2) Random Options: Preserved",
+			"3) Cards and Enchantments: Preserved",
+			"4) Grade: Preserved"
+		}
+	},
+	[770] = {
+		InformationString = {
+			"<B>Reform Results</B>",
+			"1) Refinement: Preserved",
+			"2) Random Options: Preserved",
+			"3) Cards and Enchantments: Preserved",
+			"4) Grade: Preserved"
+		}
+	},
+	[771] = {
+		InformationString = {
+			"<B>Reform Results</B>",
+			"1) Refinement: Preserved",
+			"2) Random Options: Preserved",
+			"3) Cards and Enchantments: Preserved",
+			"4) Grade: Preserved"
+		}
+	},
+	[772] = {
+		InformationString = {
+			"<B>Reform Results</B>",
+			"1) Refinement: Preserved",
+			"2) Random Options: Preserved",
+			"3) Cards and Enchantments: Preserved",
+			"4) Grade: Preserved"
+		}
+	},
+	[773] = {
+		InformationString = {
+			"<B>Reform Results</B>",
+			"1) Refinement: Preserved",
+			"2) Random Options: Preserved",
+			"3) Cards and Enchantments: Preserved",
+			"4) Grade: Preserved"
+		}
+	},
+	[774] = {
+		InformationString = {
+			"<B>Reform Results</B>",
+			"1) Refinement: Preserved",
+			"2) Random Options: Preserved",
+			"3) Cards and Enchantments: Preserved",
+			"4) Grade: Preserved"
+		}
+	},
+	[775] = {
+		InformationString = {
+			"<B>Reform Results</B>",
+			"1) Refinement: Preserved",
+			"2) Random Options: Preserved",
+			"3) Cards and Enchantments: Preserved",
+			"4) Grade: Preserved"
+		}
+	},
+	[776] = {
+		InformationString = {
+			"<B>Reform Results</B>",
+			"1) Refinement: Preserved",
+			"2) Random Options: Preserved",
+			"3) Cards and Enchantments: Preserved",
+			"4) Grade: Preserved"
+		}
+	},
+	[777] = {
+		InformationString = {
+			"<B>Reform Results</B>",
+			"1) Refinement: Preserved",
+			"2) Random Options: Preserved",
+			"3) Cards and Enchantments: Preserved",
+			"4) Grade: Preserved"
+		}
 	}
 }

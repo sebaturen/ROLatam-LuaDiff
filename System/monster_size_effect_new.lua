@@ -4330,6 +4330,12 @@ tbl = {
 			EFFECT.EF_REDLIGHTBODY
 		}
 	},
+	[21301] = {
+		MonsterSize = 1,
+		MonsterEff = {
+			EFFECT.EF_LEVEL99_RED
+		}
+	},
 	[21537] = {
 		MonsterSize = 1.5,
 		MonsterEff = {

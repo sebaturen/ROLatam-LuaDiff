@@ -25580,84 +25580,84 @@ QuestInfoList = {
 		Summary = ""
 	},
 	[8806] = {
-		Title = "Grew a Plant",
+		Title = "Growing a Plant",
 		Description = {
-			"Somehow managed to grow a plant from start to finish. Checked upon completing Fantasy Book Plant Practicum 1 time."
+			"You should try growing a plant from start to finish at least once. Required to complete the Fantasy Book: How to Grow and Take Care of Indoor Plants (Advanced)."
 		},
 		Summary = ""
 	},
 	[8807] = {
-		Title = "Fantasy Book: Plant Practicum - Cooldown",
+		Title = "[Wait] Fantasy Book: Plant Practicum",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"This is a daily quest. Once the cooldown expires, you can read <NAVI>[the book]<INFO>prt_elib,59,53,0,101,0</INFO></NAVI> again."
+			"This is a daily quest. Once the cooldown expires, you can read <NAVI>[the respective book]<INFO>prt_elib,59,53,0,101,0</INFO></NAVI> again."
 		},
 		Summary = "Resets at 04:00",
 		CoolTimeQuest = 1
 	},
 	[8808] = {
-		Title = "To Make Fertilizer",
+		Title = "Preparing the Fertilizer",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"Debris says there's a book that briefly explains things that would take too long to describe, so I should read it."
+			"Devries says there is a book that summarizes the longer explanations and recommends reading it."
 		},
-		Summary = "Read Fertilizer Making for Beginners"
+		Summary = "Read 'Fertilizer Making for Beginners'."
 	},
 	[8809] = {
 		Title = "Let's Make Fertilizer (1)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"Combine the fertilizer ingredients at the prepared laboratory table according to Debris's instructions."
+			"Combine the fertilizer ingredients at the prepared laboratory table according to Devries' instructions."
 		},
-		Summary = "Work at the Laboratory Table"
+		Summary = "Work at the laboratory table."
 	},
 	[8810] = {
 		Title = "Let's Make Fertilizer (2)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"Show the beaker to Debris. It's fascinating to see familiar things being used in such different ways."
+			"Show the beaker to Devries. It's fascinating to see familiar things being used in such different ways."
 		},
-		Summary = "Talk to Debris"
+		Summary = "Talk to Devries."
 	},
 	[8811] = {
-		Title = "Apply the Fertilizer",
+		Title = "Applying the Fertilizer",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"Mix the fertilizer into the potting soil in the middle of Debris's laboratory. Working with soil feels better than I expected."
+			"Mix the fertilizer into the potting soil in the middle of Devries's laboratory. Working with soil will feel better than you expect."
 		},
-		Summary = "Apply Fertilizer to the Potting Soil"
+		Summary = "Apply Fertilizer to the soil."
 	},
 	[8812] = {
 		Title = "A Sprout Has Grown!",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"The seed I just planted sprouted in an instant! Let's take good care of it until it's fully grown. I need to prepare a nutrient solution at the laboratory table."
+			"The seed you just planted sprouted in an instant! You have to take care of it until it's fully grown. Also, prepare a nutrient solution at the laboratory table."
 		},
-		Summary = "Work at the Laboratory Table"
+		Summary = "Work at the laboratory table."
 	},
 	[8813] = {
 		Title = "Apply the Nutrient Solution",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"I need to apply the nutrient solution to the sprouted plant or mushroom. Let's harvest the plants in the laboratory to make the nutrient solution."
+			"You have to apply the nutrient solution to the sprouted plant or mushroom. Harvest the plants in the laboratory to prepare it."
 		},
-		Summary = "Apply Nutrient Solution to the Potting Soil"
+		Summary = "Apply the nutrient solution to the soil."
 	},
 	[8814] = {
 		Title = "Cultivation Successful!",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"I've successfully grown a healthy plant! Let's have Debris evaluate it."
+			"I've successfully grown a healthy plant! Let's have Devries evaluate it."
 		},
-		Summary = "Talk to Debris"
+		Summary = "Talk to Devries."
 	},
 	[8815] = {
 		Title = "Ink's Gift",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"Claim a completion gift from Ink. You can receive EXP directly or convert it into a <ITEM>[Potion]<INFO>101404</INFO></ITEM>, though some efficiency will be lost."
+			"Claim a completion gift from Ink. You can receive EXP directly or convert it into a <ITEM>[Fantasy Growth Potion]<INFO>101404</INFO></ITEM>, even though some efficiency will be lost."
 		},
-		Summary = "Talk to Ink"
+		Summary = "Talk to Ink, the Book Fairy."
 	},
 	[8816] = {
 		Title = "The World's Easiest Alchemy",
@@ -25665,7 +25665,7 @@ QuestInfoList = {
 		Description = {
 			"If alchemy were that easy, wouldn't everyone be an Alchemist? But today, a skilled Alchemist is doing everything except making the choices. And... the book makes it sound easy, too... See? Easy, right?"
 		},
-		Summary = "Read The World's Easiest Alchemy"
+		Summary = "Read 'The World's Easiest Alchemy'."
 	},
 	[8817] = {
 		Title = "Choose a Plant",
@@ -25673,7 +25673,7 @@ QuestInfoList = {
 		Description = {
 			"Anyway, I need to choose a plant. The book, which wasn't easy to understand at all, had detailed information about the plants, so let's refer to it."
 		},
-		Summary = "Choose a Plant Based on the Book"
+		Summary = "Choose a Plant Based on the Book."
 	},
 	[8859] = {
 		Title = "Recovered 5 trapped things",
@@ -47862,27 +47862,27 @@ QuestInfoList = {
 		CoolTimeQuest = 1
 	},
 	[16664] = {
-		Title = "Elena Bolkova, The Great Flame - First Read",
+		Title = "Elena Volkova, The Great Flame (Read)",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"You have begun reading [Elena Bolkova, The Great Flame] from <NAVI>[Fantasy Book]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> for the first time. Finish reading it and meet Ink, the Table of Contents Fairy."
+			"You have begun reading the <NAVI>[Fantasy Book]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> [Elena Volkova, The Great Flame] for the first time. Finish reading it and meet Ink, the Book Fairy."
 		},
 		Summary = "Fantasy Book First Read Complete"
 	},
 	[16665] = {
-		Title = "Elena Bolkova, The Great Flame - Waiting",
+		Title = "[Wait] Elena Volkova, The Great Flame",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"[Elena Bolkova, The Great Flame] from <NAVI>[Fantasy Book]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> can only be read once per day. Even if you want to read it again, wait a little longer."
+			"[Elena Volkova, The Great Flame] from <NAVI>[Fantasy Book]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> can only be read once per day. Even if you want to read it again, wait a little longer."
 		},
 		Summary = "Resets at 04:00",
 		CoolTimeQuest = 1
 	},
 	[16666] = {
-		Title = "Elena Bolkova, The Great Flame",
+		Title = "Elena Volkova, The Great Flame",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"You have begun reading [Elena Bolkova, The Great Flame] from <NAVI>[Fantasy Book]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI>. Finish reading it and meet Ink, the Table of Contents Fairy."
+			"You have begun reading the <NAVI>[Fantasy Book]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> [Elena Volkova, The Great Flame]. Finish reading it and meet Ink, the Book Fairy."
 		},
 		Summary = "Fantasy Book Reading Complete"
 	},
@@ -50670,26 +50670,26 @@ QuestInfoList = {
 		CoolTimeQuest = 1
 	},
 	[17663] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 1",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"Currently experiencing <NAVI>[Fantasy Book-001]<INFO>prt_elib,54,61,0,101,0</INFO></NAVI> 'The Golden-Spoon Young Lady Wants to Live Quietly'!"
+			"You are currently experiencing the <NAVI>[Fantasy Book-001]<INFO>prt_elib,54,61,0,101,0</INFO></NAVI> [The Gold Spoon: Lady Wants to Live Quietly]."
 		},
 		Summary = "VR Experience"
 	},
 	[17664] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 2",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"Currently experiencing <NAVI>[Fantasy Book-001]<INFO>prt_elib,54,61,0,101,0</INFO></NAVI> 'The Golden-Spoon Young Lady Wants to Live Quietly'!"
+			"You are currently experiencing the <NAVI>[Fantasy Book-001]<INFO>prt_elib,54,61,0,101,0</INFO></NAVI> [The Gold Spoon: Lady Wants to Live Quietly]."
 		},
 		Summary = "VR Experience"
 	},
 	[17665] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly - Waiting",
+		Title = "[Wait] The Gold Spoon",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"You can reread <NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI> 'The Golden-Spoon Young Lady Wants to Live Quietly' after dawn. Please come back then."
+			"After the cooldown, you can reread <NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI> [The Gold Spoon: Lady Wants to Live Quietly]. Please come back then."
 		},
 		Summary = "Resets at 04:00",
 		CoolTimeQuest = 1
@@ -50760,15 +50760,15 @@ QuestInfoList = {
 		Summary = ""
 	},
 	[17956] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly -3",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"You have started the <NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI> experience 'The Golden-Spoon Young Lady Wants to Live Quietly'. Meet <NAVI>[Ink]<INFO>vr_cas,83,73,0,101,0</INFO></NAVI> in the garden and listen to the guidance."
+			"You have started the <NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI> experience 'The Gold Spoon: Lady Wants to Live Quietly'. Meet <NAVI>[Ink]<INFO>vr_cas,83,73,0,101,0</INFO></NAVI> in the garden and listen to the guidance."
 		},
-		Summary = "Talk to Agnes"
+		Summary = "Find Ink"
 	},
 	[17957] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 4",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
@@ -50777,7 +50777,7 @@ QuestInfoList = {
 		Summary = "Talk to Agnes"
 	},
 	[17958] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 5",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
@@ -50786,16 +50786,16 @@ QuestInfoList = {
 		Summary = "Talk to Seraphina"
 	},
 	[17959] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 6",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"The King is looking for Agnes. Let's follow <NAVI>[Seraphina]<INFO>vr_cas,51,335,0,101,0</INFO></NAVI>'s guidance."
+			"The King is looking for Agnes. Follow <NAVI>[Seraphina]<INFO>vr_cas,51,335,0,101,0</INFO></NAVI>'s guidance."
 		},
 		Summary = "Seraphina's Guidance"
 	},
 	[17960] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 7",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
@@ -50804,25 +50804,25 @@ QuestInfoList = {
 		Summary = "Audience with the King"
 	},
 	[17961] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 8",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"<NAVI>[Blue]<INFO>vr_cas,236,223,0,101,0</INFO></NAVI>, who arrived in the middle of the audience, reports an urgent matter to the King. It sounds like ominous news..."
+			"<NAVI>[Blue]<INFO>vr_cas,236,223,0,101,0</INFO></NAVI> arrived in the middle of the audience, and reports an urgent matter to the King. It sounds like ominous news..."
 		},
 		Summary = "Ominous News"
 	},
 	[17962] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 9",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"<NAVI>[Agnes]<INFO>vr_cas,240,222,0,101,0</INFO></NAVI>, who heard the King's story, has a gleam in her eyes. What is she thinking?"
+			"<NAVI>[Agnes]<INFO>vr_cas,240,222,0,101,0</INFO></NAVI> heard the King's story, and her eyes started to glow. What is she thinking?"
 		},
 		Summary = "Talk to Agnes"
 	},
 	[17963] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 10",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
@@ -50831,7 +50831,7 @@ QuestInfoList = {
 		Summary = "To Selkine"
 	},
 	[17964] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 11",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
@@ -50840,16 +50840,16 @@ QuestInfoList = {
 		Summary = "To the Library"
 	},
 	[17965] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 12",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"You met <NAVI>[Blue]<INFO>vr_cas,341,51,0,101,0</INFO></NAVI>, who was investigating the incident in the library. Something seems to have made Blue angry..."
+			"You found <NAVI>[Blue]<INFO>vr_cas,341,51,0,101,0</INFO></NAVI> investigating the incident in the library. But something seems to have made Blue angry..."
 		},
 		Summary = "Talk to Blue"
 	},
 	[17966] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 13",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
@@ -50858,52 +50858,52 @@ QuestInfoList = {
 		Summary = "To the Banquet Hall"
 	},
 	[17967] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 14",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"Agnes wants to gather information from <NAVI>[Other People]<INFO>vr_cas,104,232,0,101,0</INFO></NAVI>."
+			"Agnes wants to gather information from <NAVI>[other people]<INFO>vr_cas,104,232,0,101,0</INFO></NAVI>."
 		},
 		Summary = "Eavesdrop on Conversation 01"
 	},
 	[17968] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 15",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"Agnes wants to gather information from <NAVI>[Other People]<INFO>vr_cas,79,242,0,101,0</INFO></NAVI>."
+			"Agnes wants to gather information from <NAVI>[other people]<INFO>vr_cas,79,242,0,101,0</INFO></NAVI>."
 		},
 		Summary = "Eavesdrop on Conversation 02"
 	},
 	[17969] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 16",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"Agnes wants to gather information from <NAVI>[Other People]<INFO>vr_cas,85,227,0,101,0</INFO></NAVI>."
+			"Agnes wants to gather information from <NAVI>[other people]<INFO>vr_cas,85,227,0,101,0</INFO></NAVI>."
 		},
 		Summary = "Eavesdrop on Conversation 03"
 	},
 	[17970] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 17",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"The <NAVI>[King]<INFO>vr_cas,94,247,0,101,0</INFO></NAVI> has joined the banquet. Agnes goes to meet the King."
+			"The <NAVI>[King]<INFO>vr_cas,94,247,0,101,0</INFO></NAVI> has joined the banquet. Agnes seeks him out."
 		},
 		Summary = "To the King"
 	},
 	[17971] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 18",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"A suspicious intruder appeared during the banquet. <NAVI>[Agnes]<INFO>vr_cas,92,245,0,101,0</INFO></NAVI> shows her curiosity."
+			"A suspicious intruder appeared during the banquet. <NAVI>[Agnes]<INFO>vr_cas,92,245,0,101,0</INFO></NAVI> seemed curious about it."
 		},
 		Summary = "Talk to Agnes"
 	},
 	[17972] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 19",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
@@ -50912,43 +50912,43 @@ QuestInfoList = {
 		Summary = "To the Knights' Chamber"
 	},
 	[17973] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 20",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"To investigate the incident, Agnes decides to ask the <NAVI>[King]<INFO>vr_cas,261,93,0,101,0</INFO></NAVI> about what she is curious about."
+			"To investigate the incident, Agnes decides to ask the <NAVI>[King]<INFO>vr_cas,261,93,0,101,0</INFO></NAVI> about what had sparked her curiosity."
 		},
 		Summary = "Talk to the King"
 	},
 	[17974] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 21",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"To investigate the incident, Agnes decides to ask <NAVI>[Other People]<INFO>vr_cas,251,77,0,101,0</INFO></NAVI> about what she is curious about."
+			"To investigate the incident, Agnes decides to ask <NAVI>[other people]<INFO>vr_cas,251,77,0,101,0</INFO></NAVI> about what had sparked her curiosity."
 		},
 		Summary = "Investigation 01"
 	},
 	[17975] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 22",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"To investigate the incident, Agnes decides to ask <NAVI>[Other People]<INFO>vr_cas,243,100,0,101,0</INFO></NAVI> about what she is curious about."
+			"To investigate the incident, Agnes decides to ask <NAVI>[other people]<INFO>vr_cas,243,100,0,101,0</INFO></NAVI> about what had sparked her curiosity."
 		},
 		Summary = "Investigation 02"
 	},
 	[17976] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 23",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"To investigate the incident, Agnes decides to ask <NAVI>[Other People]<INFO>vr_cas,251,94,0,101,0</INFO></NAVI> about what she is curious about."
+			"To investigate the incident, Agnes decides to ask <NAVI>[other people]<INFO>vr_cas,251,94,0,101,0</INFO></NAVI> about what had sparked her curiosity."
 		},
 		Summary = "Investigation 03"
 	},
 	[17977] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 24",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
@@ -50957,79 +50957,79 @@ QuestInfoList = {
 		Summary = "To the Banquet Hall"
 	},
 	[17978] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 25",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"To investigate the incident, Agnes decides to ask <NAVI>[Other People]<INFO>vr_cas,88,238,0,101,0</INFO></NAVI> about what she is curious about."
+			"To investigate the incident, Agnes decides to ask <NAVI>[other people]<INFO>vr_cas,88,238,0,101,0</INFO></NAVI> about what had sparked her curiosity."
 		},
 		Summary = "Investigation 04"
 	},
 	[17979] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 26",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"To investigate the incident, Agnes decides to ask <NAVI>[Other People]<INFO>vr_cas,76,234,0,101,0</INFO></NAVI> about what she is curious about."
+			"To investigate the incident, Agnes decides to ask <NAVI>[Other People]<INFO>vr_cas,76,234,0,101,0</INFO></NAVI> about what had sparked her curiosity."
 		},
 		Summary = "Investigation 05"
 	},
 	[17980] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 27",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"To investigate the incident, Agnes decides to ask <NAVI>[Other People]<INFO>vr_cas,87,218,0,101,0</INFO></NAVI> about what she is curious about."
+			"To investigate the incident, Agnes decides to ask <NAVI>[other people]<INFO>vr_cas,87,218,0,101,0</INFO></NAVI> about what had sparked her curiosity."
 		},
 		Summary = "Investigation 06"
 	},
 	[17981] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 28",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"To investigate the incident, Agnes wants to go to the <NAVI>[Dining Hall]<INFO>vr_cas,385,138,0,101,0</INFO></NAVI>. Let's escort Agnes to the dining hall."
+			"To investigate the incident, Agnes wants to go to the <NAVI>[Dining Hall]<INFO>vr_cas,385,138,0,101,0</INFO></NAVI>. Escort Agnes there."
 		},
 		Summary = "To the Dining Hall"
 	},
 	[17982] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 29",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"To investigate the incident, Agnes decides to ask <NAVI>[Other People]<INFO>vr_cas,368,149,0,101,0</INFO></NAVI> about what she is curious about."
+			"To investigate the incident, Agnes decides to ask <NAVI>[other people]<INFO>vr_cas,368,149,0,101,0</INFO></NAVI> about what had sparked her curiosity."
 		},
 		Summary = "Investigation 07"
 	},
 	[17983] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 30",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"To investigate the incident, Agnes decides to ask <NAVI>[Other People]<INFO>vr_cas,380,152,0,101,0</INFO></NAVI> about what she is curious about."
+			"To investigate the incident, Agnes decides to ask <NAVI>[other people]<INFO>vr_cas,380,152,0,101,0</INFO></NAVI> about what had sparked her curiosity."
 		},
 		Summary = "Investigation 08"
 	},
 	[17984] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 31",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"To investigate the incident, Agnes decides to ask <NAVI>[Other People]<INFO>vr_cas,377,130,0,101,0</INFO></NAVI> about what she is curious about."
+			"To investigate the incident, Agnes decides to ask <NAVI>[other people]<INFO>vr_cas,377,130,0,101,0</INFO></NAVI> about what had sparked her curiosity."
 		},
 		Summary = "Investigation 09"
 	},
 	[17985] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 32",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
-			"To investigate the incident, Agnes decides to ask <NAVI>[Other People]<INFO>vr_cas,361,124,0,101,0</INFO></NAVI> about what she is curious about."
+			"To investigate the incident, Agnes decides to ask <NAVI>[other people]<INFO>vr_cas,361,124,0,101,0</INFO></NAVI> about what had sparked her curiosity."
 		},
 		Summary = "Investigation 10"
 	},
 	[17986] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 33",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
@@ -51038,7 +51038,7 @@ QuestInfoList = {
 		Summary = "To the Private Chamber"
 	},
 	[17987] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 34",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
@@ -51047,7 +51047,7 @@ QuestInfoList = {
 		Summary = "Investigate Private Chamber"
 	},
 	[17988] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 35",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
@@ -51056,7 +51056,7 @@ QuestInfoList = {
 		Summary = "Talk to Agnes"
 	},
 	[17989] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 36",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
@@ -51065,7 +51065,7 @@ QuestInfoList = {
 		Summary = "Talk to Selkine"
 	},
 	[17990] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 37",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
@@ -51074,7 +51074,7 @@ QuestInfoList = {
 		Summary = "Attend Court Meeting"
 	},
 	[17991] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 38",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
@@ -51083,7 +51083,7 @@ QuestInfoList = {
 		Summary = "Agnes's Statement"
 	},
 	[17992] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 39",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
@@ -51092,7 +51092,7 @@ QuestInfoList = {
 		Summary = "Seraphina's Statement"
 	},
 	[17993] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 40",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
@@ -51101,7 +51101,7 @@ QuestInfoList = {
 		Summary = "Talk to Agnes"
 	},
 	[17994] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 41",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
@@ -51110,7 +51110,7 @@ QuestInfoList = {
 		Summary = "To the Garden"
 	},
 	[17995] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 42",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
@@ -51119,19 +51119,19 @@ QuestInfoList = {
 		Summary = "Levy Captured"
 	},
 	[17996] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly - Waiting",
+		Title = "[Wait] The Gold Spoon",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"You can reread <NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI> 'The Golden-Spoon Young Lady Wants to Live Quietly' after dawn. Please come back then."
+			"You can reread <NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI> 'The Gold Spoon: Lady Wants to Live Quietly' after dawn. Please come back then."
 		},
 		Summary = "Resets at 04:00",
 		CoolTimeQuest = 1
 	},
 	[17997] = {
-		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		Title = "The Gold Spoon: Lady Wants to Live Quietly - 43",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"Fantasy Book 'The Golden-Spoon Young Lady Wants to Live Quietly' experience complete!"
+			"Fantasy Book 'The Gold Spoon: Lady Wants to Live Quietly' experience complete!"
 		},
 		Summary = "Experience Complete"
 	},
@@ -51394,7 +51394,7 @@ QuestInfoList = {
 		Description = {
 			"You can accept this quest again through the repeat quest NPC in the main city if you wish to complete the 'Hunt Request' once more."
 		},
-		Summary = "Resets 4 A.M.",
+		Summary = "Resets at 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18031] = {
@@ -51411,7 +51411,7 @@ QuestInfoList = {
 		Description = {
 			"You can accept this quest again through the repeat quest NPC in the main city if you wish to complete the 'Hunt Request' once more."
 		},
-		Summary = "Resets 4 A.M.",
+		Summary = "Resets at 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18033] = {
@@ -51428,7 +51428,7 @@ QuestInfoList = {
 		Description = {
 			"You can accept this quest again through the repeat quest NPC in the main city if you wish to complete the 'Hunt Request' once more."
 		},
-		Summary = "Resets 4 A.M.",
+		Summary = "Resets at 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18035] = {
@@ -51445,7 +51445,7 @@ QuestInfoList = {
 		Description = {
 			"You can accept this quest again through the repeat quest NPC in the main city if you wish to complete the 'Hunt Request' once more."
 		},
-		Summary = "Resets 4 A.M.",
+		Summary = "Resets at 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18037] = {
@@ -51462,7 +51462,7 @@ QuestInfoList = {
 		Description = {
 			"You can accept this quest again through the repeat quest NPC in the main city if you wish to complete the 'Hunt Request' once more."
 		},
-		Summary = "Resets 4 A.M.",
+		Summary = "Resets at 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18039] = {
@@ -51479,7 +51479,7 @@ QuestInfoList = {
 		Description = {
 			"You can accept this quest again through the repeat quest NPC in the main city if you wish to complete the 'Hunt Request' once more."
 		},
-		Summary = "Resets 4 A.M.",
+		Summary = "Resets at 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18041] = {
@@ -51496,7 +51496,7 @@ QuestInfoList = {
 		Description = {
 			"You can accept this quest again through the repeat quest NPC in the main city if you wish to complete the 'Hunt Request' once more."
 		},
-		Summary = "Resets 4 A.M.",
+		Summary = "Resets at 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18043] = {
@@ -51513,7 +51513,7 @@ QuestInfoList = {
 		Description = {
 			"You can accept this quest again through the repeat quest NPC in the main city if you wish to complete the 'Hunt Request' once more."
 		},
-		Summary = "Resets 4 A.M.",
+		Summary = "Resets at 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18045] = {
@@ -51530,7 +51530,7 @@ QuestInfoList = {
 		Description = {
 			"You can accept this quest again through the repeat quest NPC in the main city if you wish to complete the 'Hunt Request' once more."
 		},
-		Summary = "Resets 4 A.M.",
+		Summary = "Resets at 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18047] = {
@@ -51547,7 +51547,7 @@ QuestInfoList = {
 		Description = {
 			"You can accept this quest again through the repeat quest NPC in the main city if you wish to complete the 'Hunt Request' once more."
 		},
-		Summary = "Resets 4 A.M.",
+		Summary = "Resets at 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18049] = {
@@ -51564,7 +51564,7 @@ QuestInfoList = {
 		Description = {
 			"You can accept this quest again through the repeat quest NPC in the main city if you wish to complete the 'Hunt Request' once more."
 		},
-		Summary = "Resets 4 A.M.",
+		Summary = "Resets at 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18051] = {
@@ -51581,7 +51581,7 @@ QuestInfoList = {
 		Description = {
 			"You can accept this quest again through the repeat quest NPC in the main city if you wish to complete the 'Hunt Request' once more."
 		},
-		Summary = "Resets 4 A.M.",
+		Summary = "Resets at 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18053] = {
@@ -51602,7 +51602,7 @@ QuestInfoList = {
 		Description = {
 			"You can accept this quest again through the repeat quest NPC in the main city if you wish to complete the 'Hunt Request' once more."
 		},
-		Summary = "Resets 4 A.M.",
+		Summary = "Resets at 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18055] = {
@@ -51623,7 +51623,7 @@ QuestInfoList = {
 		Description = {
 			"You can accept this quest again through the repeat quest NPC in the main city if you wish to complete the 'Hunt Request' once more."
 		},
-		Summary = "Resets 4 A.M.",
+		Summary = "Resets at 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18057] = {
@@ -51640,7 +51640,7 @@ QuestInfoList = {
 		Description = {
 			"You can accept this quest again through the repeat quest NPC in the main city if you wish to complete the 'Hunt Request' once more."
 		},
-		Summary = "Resets 4 A.M.",
+		Summary = "Resets at 4 a.m.",
 		CoolTimeQuest = 1
 	},
 	[18059] = {
@@ -52224,7 +52224,7 @@ QuestInfoList = {
 		CoolTimeQuest = 1
 	},
 	[18145] = {
-		Title = "A Scientist's Escape Record - In Progress",
+		Title = "A Scientist's Escape Record",
 		IconName = "ico_vr.bmp",
 		Description = {
 			"You are currently experiencing Fantasy Book \"A Scientist's Escape Record\". To receive guidance, activate the borrowed book. (How to activate: Double-click)"
@@ -52347,7 +52347,7 @@ QuestInfoList = {
 		Title = "A Scientist's Escape Record - End",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"You have completed the entire experience of A Scientist's Escape Record. Return to Prontera East Library, return the book to the <NAVI>[Display Stand]<INFO>prt_elib,59,60,0,101,0</INFO></NAVI> for 'A Scientist's Escape Record', and receive your completion reward from Ink, the Table of Contents Fairy!"
+			"You have completed the entire experience of A Scientist's Escape Record. Return to Prontera East Library, return the book to the <NAVI>[Display Stand]<INFO>prt_elib,59,60,0,101,0</INFO></NAVI> for 'A Scientist's Escape Record', and receive your completion reward from Ink, the Book Fairy!"
 		},
 		Summary = "Return the Book at the Library",
 		NpcSpr = "4_VR_BOOK_BLUE",
@@ -52356,10 +52356,10 @@ QuestInfoList = {
 		NpcPosY = 60
 	},
 	[18161] = {
-		Title = "A Scientist's Escape Record - Waiting",
+		Title = "[Wait] A Scientist's Escape Record",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"A borrowing record remains for Fantasy Book 'A Scientist's Escape Record'. Magical power must be recharged, so if you wish to experience it again, wait until the recharge time has passed, then use the book's <NAVI>[Display Stand]<INFO>prt_elib,59,60,0,101,0</INFO></NAVI> at Prontera East Library."
+			"A borrowing record remains for Fantasy Book 'A Scientist's Escape Record'. Magical power must be recharged, so if you wish to experience it again, wait until the cooldown time has passed, then go to the book's <NAVI>[Display Stand]<INFO>prt_elib,59,60,0,101,0</INFO></NAVI> at Prontera East Library."
 		},
 		Summary = "Resets at 04:00",
 		CoolTimeQuest = 1,
@@ -52406,7 +52406,7 @@ QuestInfoList = {
 		Description = {
 			"Hugel Field <NAVI>[Checkpoint 9-3]<INFO>hu_fild04,170,114,0,101,0</INFO></NAVI> There are many Novus in the fields and mountains surrounding Abyss Lake. Very many. Through Navi's detection range, Eisen Werner can be seen far away, panting heavily as he climbs the mountain on all fours. As a capable AI assistant, Navi decided to clear out the Novus to make its master's journey more comfortable."
 		},
-		Summary = "Reach Checkpoint 9-3 Safely"
+		Summary = "Reach Checkpoint 9-3 safely."
 	},
 	[18167] = {
 		Title = "A Scientist's Escape Record - 13-1",
@@ -52414,7 +52414,7 @@ QuestInfoList = {
 		Description = {
 			"Yuno Field <NAVI>[Checkpoint 13-1]<INFO>yuno_fild06,126,334,0,101,0</INFO></NAVI> Encouraged by the words that people were just a little farther ahead, he kept walking, but the Sleepers of El Mes Plateau were no easy opponents. Whether it was the sand they kicked up or his exhausted body screaming for rest, Eisen Werner trudged onward with a body that felt heavier by the step, following Navi's guidance."
 		},
-		Summary = "Reach Checkpoint 13-1"
+		Summary = "Reach Checkpoint 13-1."
 	},
 	[18168] = {
 		Title = "A Scientist's Escape Record - 13-2",
@@ -52422,7 +52422,7 @@ QuestInfoList = {
 		Description = {
 			"Yuno Field <NAVI>[Checkpoint 13-2]<INFO>yuno_fild06,224,261,0,101,0</INFO></NAVI> His mouth was completely dry, and he had to drag his stiff legs behind him. Another sandstorm blew beyond his blurred vision. Overcome by a sudden surge of anger, Eisen Werner began kicking anything in his path until his strength gave out and he collapsed. \"Master, a Sleeper has appeared ahead.\" At the emotionless report, Eisen Werner let out a silent scream and angrily flung off his shoe."
 		},
-		Summary = "Reach Checkpoint 13-2 Safely"
+		Summary = "Reach Checkpoint 13-3 safely."
 	},
 	[18169] = {
 		Title = "A Scientist's Escape Record - 13-3",
@@ -52430,7 +52430,7 @@ QuestInfoList = {
 		Description = {
 			"Yuno Field <NAVI>[Checkpoint 13-3]<INFO>yuno_fild06,301,224,0,101,0</INFO></NAVI> The shoe Eisen Werner had thrown provoked a nearby Sleeper, and while Navi dealt with it, he had to move forward almost on all fours. \"Where exactly are these people supposed to be? Navi! Navi!!!!\""
 		},
-		Summary = "Reach Checkpoint 13-3 Safely"
+		Summary = "Reach Checkpoint 13-3 safely."
 	},
 	[18171] = {
 		Title = "Mission 1 - EDDA The Half Moon in the Day (Easy)",

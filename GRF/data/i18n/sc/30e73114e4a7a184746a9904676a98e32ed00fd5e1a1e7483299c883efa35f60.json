@@ -1,37 +1,37 @@
 {
     "YCs0Dg": {
         "en-US": "Booster Enchanter (Illusion)",
-        "pt-BR": "Encantador de Evolução (Ilusión)",
+        "pt-BR": "Encantador de Ilusión",
         "es-ES": "Encantador del Booster (Ilusión)"
     },
     "YSs0Dg": {
         "en-US": "<Mega Booster>",
-        "pt-BR": "<Mega Evolução>",
+        "pt-BR": "[Evento de Evolução]",
         "es-ES": "<Mega Evolución>"
     },
     "Yis0Dg": {
         "en-US": "[Mega Booster Enchanter]\nHello.\nAre you using the Mega Booster Pack?\nI provide enchanting services for the [Booster] Illusion Equipment of those who have received the Episode 17.1 reward.\nThe supported adventurer level is 130 or higher.",
-        "pt-BR": "[Encantador de Mega Evolução]\nOlá.\nVocê está usando o Pacote de Mega Evolução?\nEstou oferecendo serviços de encantamento para os Equipamentos Ilusión de Apoio daqueles que receberam a recompensa por conclusão do Episódio 17.1.\nO nível de aventureiro suportado é 130 ou superior.",
+        "pt-BR": "[Encantador Ilusión]\nOlá.\nVocê está usando o Pacote de Mega Evolução?\nEstou oferecendo serviços de encantamento para os Equipamentos Ilusión de Apoio daqueles que receberam a recompensa por conclusão do Episódio 17.1.\nO nível acessível é 130 ou superior.",
         "es-ES": "[Encantador de Mega Evolución]\nHola.\n¿Estás usando el Paquete de Mega Evolución?\nEstoy proporcionando servicios de encantamiento para los Equipos Ilusión de Apoyo de aquellos que han recibido la recompensa por completar el Episodio 17.1.\nEl nivel de aventurero soportado es 130 o superior."
     },
     "Yys0Dg": {
         "en-US": "[Mega Booster Enchanter]\nDon't you have [Booster] Illusion Equipment?\nIt seems you haven't completed Episode 17.1 and received the reward yet.",
-        "pt-BR": "[Encantador de Mega Evolução]\nVocê não tem um Equipamento Ilusión de Apoio?\nParece que você ainda não concluiu o Episódio 17.1 e recebeu a recompensa.",
+        "pt-BR": "[Encantador Ilusión]\nVocê não tem um Equipamento Ilusión de Apoio?\nParece que você ainda não concluiu o Episódio 17.1 e recebeu a recompensa.",
         "es-ES": "[Encantador de Mega Evolución]\n¿No tienes un Equipo Ilusión de Apoyo?\nParece que aún no has completado el Episodio 17.1 y recibido la recompensa."
     },
     "ZCs0Dg": {
         "en-US": "[Mega Booster Enchanter]\nComplete the main scenario of <TIPBOX>▶EP 17.1: Illusion<INFO>7055</INFO></TIPBOX> and summon the ^4D4DFFBooster Bell^000000 to receive the episode completion reward.\nIf you haven't progressed in the episode yet, how about doing it now?",
-        "pt-BR": "[Encantador de Mega Evolução]\nComplete o cenário principal de <TIPBOX>Episódio 17.1, O Aparecimento da Ilusão<INFO>7055</INFO></TIPBOX> e utilize o ^4D4DFFSino de Apoio^000000 para receber a recompensa por conclusão do episódio.\nSe você ainda não progrediu no episódio, que tal fazer isso agora?",
+        "pt-BR": "[Encantador Ilusión]\nCompleteo <TIPBOX>Episódio 17.1<INFO>7055</INFO></TIPBOX>. Use o ^4D4DFFSino de Apoio^000000 para receber a recompensa por conclusão do episódio.\nSe você ainda não progrediu no episódio, que tal fazer isso agora?",
         "es-ES": "[Encantador de Mega Evolución]\nCompleta el escenario principal de <TIPBOX>Episodio 17.1: Ilusión<INFO>7055</INFO></TIPBOX> y usa la ^4D4DFFCampana de Apoyo^000000 para recibir la recompensa por completar el episodio.\nSi aún no has progresado en el episodio, ¿qué tal hacerlo ahora?"
     },
     "ZSs0Dg": {
         "en-US": "[Mega Booster Enchanter]\n[Booster] Illusion Equipment enchants are provided to adventurers who are Level 130 or higher.\nHang in there a little more and try to level up!",
-        "pt-BR": "[Encantador de Mega Evolução]\nO encantamento de Equipamentos Ilusión de Apoio é fornecido para aventureiros de Nível 130 ou superior.\nEsforce-se mais um pouco e tente subir de nível!",
+        "pt-BR": "[Encantador Ilusión]\nO encantamento de Equipamentos Ilusión de Apoio é fornecido para aventureiros de Nível 130 ou superior.\nEsforce-se mais um pouco e tente subir de nível!",
         "es-ES": "[Encantador de Mega Evolución]\nEl encantamiento de Equipos Ilusión de Apoyo se proporciona a aventureros de Nivel 130 o superior.\n¡Esfuérzate un poco más e intenta subir de nivel!"
     },
     "Zis0Dg": {
         "en-US": "[Mega Booster Enchanter]\nWould you like to receive [Booster] Illusion Equipment enchants?\nIn addition to the equipment, enchants use Mysterious Component and Cor Core as materials.",
-        "pt-BR": "[Encantador de Mega Evolução]\nDeseja receber o encantamento de Equipamentos Ilusión de Apoio?\nAlém do equipamento, o encantamento usa Chip Misterioso e Núcleo COR como materiais.",
+        "pt-BR": "[Encantador Ilusión]\nDeseja receber o encantamento de Equipamentos Ilusión de Apoio?\nAlém do equipamento, o encantamento usa Chip Misterioso e Núcleo COR como materiais.",
         "es-ES": "[Encantador de Mega Evolución]\n¿Deseas recibir el encantamiento de Equipos Ilusión de Apoyo?\nAdemás del equipo, el encantamiento usa Chip Misterioso y Núcleo Core como materiales."
     },
     "Zys0Dg": {
@@ -61,62 +61,62 @@
     },
     "bCs0Dg": {
         "en-US": "[Mega Booster Enchanter]\nI will enchant the Illusion Armor.",
-        "pt-BR": "[Encantador de Mega Evolução]\nVou encantar o [Apoio] Colete Ilusión.",
+        "pt-BR": "[Encantador Ilusión]\nVou encantar o [Apoio] Colete Ilusión.",
         "es-ES": "[Encantador de Mega Evolución]\nVoy a encantar la [Apoyo] Armadura Ilusión."
     },
     "bSs0Dg": {
         "en-US": "[Mega Booster Enchanter]\nI will enchant the [Booster] Illusion Engine Wing.",
-        "pt-BR": "[Encantador de Mega Evolução]\nVou encantar o [Apoio] Motor Ilusión.",
+        "pt-BR": "[Encantador Ilusión]\nVou encantar o [Apoio] Motor Ilusión.",
         "es-ES": "[Encantador de Mega Evolución]\nVoy a encantar el [Apoyo] Motor Ilusión."
     },
     "bis0Dg": {
         "en-US": "[Mega Booster Enchanter]\nI will enchant the [Booster] Illusion Leg.",
-        "pt-BR": "[Encantador de Mega Evolução]\nVou encantar a [Apoio] Perna Ilusión.",
+        "pt-BR": "[Encantador Ilusión]\nVou encantar a [Apoio] Perna Ilusión.",
         "es-ES": "[Encantador de Mega Evolución]\nVoy a encantar la la [Apoyo] Pierna Ilusión."
     },
     "bys0Dg": {
         "en-US": "[Mega Booster Enchanter]\nI will enchant the [Booster] Illusion Booster B or the [Booster] Illusion Battle Chip B.",
-        "pt-BR": "[Encantador de Mega Evolução]\nVou encantar o [Apoio] Turbina Ilusión A ou [Apoio] Soquete Ilusión A.",
+        "pt-BR": "[Encantador Ilusión]\nVou encantar a [Apoio] Turbina Ilusión A ou [Apoio] Soquete Ilusión A.",
         "es-ES": "[Encantador de Mega Evolución]\nVoy a encantar la [Apoyo] Turbina Ilusión A o el [Apoyo] Chip Ilusión A."
     },
     "cCs0Dg": {
         "en-US": "[Mega Booster Enchanter]\nI will enchant the [Booster] Illusion Booster B or [Booster] Illusion Battle Chip B.",
-        "pt-BR": "[Encantador de Mega Evolução]\nVou encantar o [Apoio] Turbina Ilusión B ou [Apoio] Soquete Ilusión B.",
+        "pt-BR": "[Encantador Ilusión]\nVou encantar a [Apoio] Turbina Ilusión B ou [Apoio] Soquete Ilusión B.",
         "es-ES": "[Encantador de Mega Evolución]\nVoy a encantar la [Apoyo] Turbina Ilusión B o el [Apoyo] Chip Ilusión B."
     },
     "cSs0Dg": {
         "en-US": "[Mega Booster Enchanter]\nHello?\nThis is the enchanting service for adventurers using the Mega Booster.\nYou can use it if you have a Booster Bell or Premium Booster Bell.",
-        "pt-BR": "[Encantador de Mega Evolução]\nOlá?\nEste é o serviço de encantamento para aventureiros que fazem uso da Mega Evolução.\nVocê pode se benefciar dele se tiver um Sino de Apoio ou Sino de Apoio Premium.",
+        "pt-BR": "[Encantador Ilusión]\nOlá?\nEste é o serviço de encantamento para aventureiros que participam da promoção de evolução.\nVocê pode se benefciar dele se tiver um Sino de Apoio ou Sino de Apoio Premium.",
         "es-ES": "[Encantador de Mega Evolución]\n¿Hola?\nEste es el servicio de encantamiento para aventureros que usan la Mega Evolución.\nPuedes usar el servicio si tienes una Campana de Apoyo o una Campana de Apoyo Premium."
     },
     "cis0Dg": {
         "en-US": "Booster Enchanter (Automatron)",
-        "pt-BR": "Encantador de Evolução (Automatron)",
+        "pt-BR": "Encantador de Automatron",
         "es-ES": "Encantador del Booster (Automatron)"
     },
     "cys0Dg": {
         "en-US": "[Mega Booster Enchanter]\nHello.\nAre you using the Mega Booster Pack?\nI provide enchanting services for the [Booster] Automatron Equipment of those who have received the Episode 17.2 clear perk.\nThe supported adventurer level is 160 or higher.",
-        "pt-BR": "[Encantador de Mega Evolução]\nOlá.\nVocê está usando o Pacote de Mega Evolução?\nEstou oferecendo serviços de encantamento para os Equipamentos Automatron de Apoio àqueles que receberam a recompensa pela conclusão do Episódio 17.2.\nO nível de aventureiro requerido é 160 ou mais.",
+        "pt-BR": "[Encantador de Automatron]\nOlá.\nVocê está usando o Pacote de Mega Evolução?\nEstou oferecendo serviços de encantamento para os Equipamentos Automatron de Apoio àqueles que receberam a recompensa pela conclusão do Episódio 17.2.\nO nível requerido é 160 ou mais.",
         "es-ES": "[Encantador de Mega Evolución]\nHola.\n¿Estás usando el Paquete de Mega Evolución?\nEstoy proporcionando servicios de encantamiento para los Equipos Automatron de Apoyo de aquellos que han recibido la recompensa por completar el Episodio 17.2.\nEl nivel de aventurero soportado es 160 o superior."
     },
     "dCs0Dg": {
         "en-US": "[Mega Booster Enchanter]\nYou don't have [Booster] Automatron Equipment?\nIt seems you haven't cleared Episode 17.2 and received the perk yet.",
-        "pt-BR": "[Encantador de Mega Evolução]\nVocê não tem um Equipamento Automatron de Apoio?\nParece que você ainda não concluiu o Episódio 17.2 para receber a recompensa.",
+        "pt-BR": "[Encantador de Automatron]\nVocê não tem um Equipamento Automatron de Apoio?\nParece que você ainda não concluiu o Episódio 17.2 para receber a recompensa.",
         "es-ES": "[Encantador de Mega Evolución]\n¿No tienes Equipo Automatron de Apoyo?\nParece que aún no has completado el Episodio 17.2 y recibido la recompensa."
     },
     "dSs0Dg": {
         "en-US": "[Mega Booster Enchanter]\nComplete the main scenario of <TIPBOX>Episode 17.2 Legacy of the Wise One<INFO>7068</INFO></TIPBOX> and summon the ^4D4DFFPremium Booster Bell^000000 to receive the episode clear perk.\nIf you haven't progressed through the episode yet, how about doing it now?",
-        "pt-BR": "[Encantador de Mega Evolução]\nComplete o cenário principal de <TIPBOX>Episódio 17.2 Legado do Sábio<INFO>7068</INFO></TIPBOX> e utilize o ^4D4DFFSino de Apoio Premium^000000 para receber a recompensa pela conclusão do episódio.\nSe você ainda não progrediu no episódio, que tal fazer isso agora?",
+        "pt-BR": "[Encantador de Automatron]\nComplete o <TIPBOX>Episódio 17.2<INFO>7068</INFO></TIPBOX>. Use o ^4D4DFFSino de Apoio Premium^000000 para receber a recompensa pela conclusão do episódio.\nSe você ainda não progrediu no episódio, que tal fazer isso agora?",
         "es-ES": "[Encantador de Mega Evolución]\nCompleta el escenario principal de <TIPBOX>▶Episodio 17.2: Legado del Sabio<INFO>7068</INFO></TIPBOX> e invoca el ^4D4DFFCampana de Apoyo Premium^000000 para recibir la recompensa por completar el episodio.\nSi aún no has progresado en el episodio, ¿qué tal hacerlo ahora?"
     },
     "dis0Dg": {
         "en-US": "[Mega Booster Enchanter]\n[Booster] Automatron Equipment enchanting is provided to adventurers who are Level 160 or higher.\nHang in there a little more and try to level up!",
-        "pt-BR": "[Encantador de Mega Evolução]\nO encantamento de equipamento Equipamento Automatron de Apoio é fornecido para aventureiros de Nível 160 ou superior.\nEsforce-se mais um pouco e tente subir de nível!",
+        "pt-BR": "[Encantador de Automatron]\nO encantamento de equipamento Equipamento Automatron de Apoio é fornecido para aventureiros de Nível 160 ou superior.\nEsforce-se mais um pouco e tente subir de nível!",
         "es-ES": "[Encantador de Mega Evolución]\nEl encantamiento de Equipo Automatron de Apoyo se proporciona a aventureros de Nivel 160 o superior.\n¡Esfuérzate un poco más e intenta subir de nivel!"
     },
     "dys0Dg": {
         "en-US": "[Mega Booster Enchanter]\nWould you like to receive [Booster] Automatron Equipment enchanting?\nVarmeal Tickets are used as enchanting materials.",
-        "pt-BR": "[Encantador de Mega Evolução]\nDeseja receber o encantamento de Equipamento Automatron de Apoio?\nVales Varmida são usados como materiais de encantamento.",
+        "pt-BR": "[Encantador de Automatron]\nDeseja receber o encantamento de Equipamento Automatron de Apoio?\nVales Varmida são usados como materiais de encantamento.",
         "es-ES": "[Encantador de Mega Evolución]\n¿Deseas recibir el encantamiento de Equipo Automatron de Apoyo?\nSe usan Vales Varmida como materiales de encantamiento."
     },
     "eCs0Dg": {
@@ -146,32 +146,32 @@
     },
     "fSs0Dg": {
         "en-US": "[Mega Booster Enchanter]\nI will enchant the [Booster] Automatron Armor.",
-        "pt-BR": "[Encantador de Mega Evolução]\nVou encantar o [Apoio] Colete Automatron.",
+        "pt-BR": "[Encantador de Automatron]\nVou encantar o [Apoio] Colete Automatron.",
         "es-ES": "[Encantador de Mega Evolución]\nVoy a encantar la [Apoyo] Armadura Automatron."
     },
     "fis0Dg": {
         "en-US": "[Mega Booster Enchanter]\nI will enchant the [Booster] Automatron Engine Wing.",
-        "pt-BR": "[Encantador de Mega Evolução]\nVou encantar o [Apoio] Motor Automatron.",
+        "pt-BR": "[Encantador de Automatron]\nVou encantar o [Apoio] Motor Automatron.",
         "es-ES": "[Encantador de Mega Evolución]\nVoy a encantar el [Apoyo] Motor Automatron."
     },
     "fys0Dg": {
         "en-US": "[Mega Booster Enchanter]\nI will enchant the [Booster] Automatron Leg.",
-        "pt-BR": "[Encantador de Mega Evolução]\nVou encantar a [Apoio] Perna Automatron.",
+        "pt-BR": "[Encantador de Automatron]\nVou encantar a [Apoio] Perna Automatron.",
         "es-ES": "[Encantador de Mega Evolución]\nVoy a encantar la [Apoyo] Pierna Automatron."
     },
     "gCs0Dg": {
         "en-US": "[Mega Booster Enchanter]\nI will enchant the [Booster] Automatron Turbine A or [Booster] Automatron Battle Chip A.",
-        "pt-BR": "[Encantador de Mega Evolução]\nVou encantar o [Apoio] Soquete Automatron A ou a [Apoio] Turbina Automatron A.",
+        "pt-BR": "[Encantador de Automatron]\nVou encantar o [Apoio] Soquete Automatron A ou a [Apoio] Turbina Automatron A.",
         "es-ES": "[Encantador de Mega Evolución]\nVoy a encantar el [Apoyo] Chip Automatron A o la [Apoyo] Turbina Automatron A."
     },
     "gSs0Dg": {
         "en-US": "[Mega Booster Enchanter]\nI will enchant the [Booster] Automatron Turbine B or [Booster] Automatron Battle Chip B.",
-        "pt-BR": "[Encantador de Mega Evolução]\nVou encantar o [Apoio] Soquete Automatron B ou a [Apoio] Turbina Automatron B.",
+        "pt-BR": "[Encantador de Automatron]\nVou encantar o [Apoio] Soquete Automatron B ou a [Apoio] Turbina Automatron B.",
         "es-ES": "[Encantador de Mega Evolución]\nVoy a encantar el [Apoyo] Chip Automatron B o la [Apoyo] Turbina Automatron B."
     },
     "gis0Dg": {
         "en-US": "[Mega Booster Enchanter]\nHello?\nThis is the enchanting service for adventurers using the Mega Booster.\nYou can use it if you have a ^4D4DFFPremium Booster Bell^000000.",
-        "pt-BR": "[Encantador de Mega Evolução]\nOlá?\nEste é o serviço de encantamento para aventureiros que utilizam a Mega Evolução.\nVocê pode usá-lo se tiver um ^4D4DFFChamado do Booster Premium^000000.",
+        "pt-BR": "[Encantador de Automatron]\nOlá?\nEste é o serviço de encantamento para aventureiros que participam da promoção de evolução.\nVocê pode usá-lo se tiver um ^4D4DFFSino de Apoio Premium^000000.",
         "es-ES": "[Encantador de Mega Evolución]\n¿Hola?\nEste es el servicio de encantamiento para aventureros que usan el Booster Mega.\nPuedes usarlo si tienes una ^4D4DFFCampana de Apoyo Premium^000000."
     }
 }

@@ -16903,6 +16903,10 @@ SKILL_DELAY_LIST = {
 		SkillCastFixedDelay = {1000},
 		SkillSinglePostDelay = {300000}
 	},
+	[SKID.ALL_LIGHTHALZEN_RECALL] = {
+		SkillCastFixedDelay = {1000},
+		SkillSinglePostDelay = {300000}
+	},
 	[SKID.IQ_FIRST_FAITH_POWER] = {
 		SkillGlobalPostDelay = {
 			500,

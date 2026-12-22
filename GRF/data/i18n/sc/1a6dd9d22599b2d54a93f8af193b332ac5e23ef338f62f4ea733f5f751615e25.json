@@ -166,13 +166,13 @@
     },
     "ocJn": {
         "en-US": "Slot Expert Nattuer",
-        "pt-BR": "Especialista em Espaços Nattuer",
-        "es-ES": "Especialista en Espacios Nattuer"
+        "pt-BR": "Especialista Nattuer",
+        "es-ES": "Especialista Nattuer"
     },
     "osJn": {
         "en-US": "[Slot Expert]\nI am Slot Expert Nattuer.\nIf you bring me an item from my little brother Naphara along with 5 Splendide Coins, I will open up one Slot for you.",
-        "pt-BR": "[Especialista em Espaços]\nSou o especialista em espaços Nattuer.\nSe você me trouxer um item do meu irmão mais novo, Naphara, junto com 5 Moedas de Esplendor, abrirei um espaço para você.",
-        "es-ES": "[Experto en ranuras]\nSoy Nattuer, experto en ranuras.\nSi me traes un objeto de mi hermano menor, Naphara, y 5 monedas de Splendide, te abriré una Ranura."
+        "pt-BR": "[Especialista em Espaços]\nSou a especialista em espaços Nattuer.\nSe você me trouxer um item do meu irmão mais novo, Naphara, junto com 5 Moedas de Esplendor, abrirei um espaço para você.",
+        "es-ES": "[Experto en ranuras]\nSoy Nattuer, experta en ranuras.\nSi me traes un objeto de mi hermano menor, Naphara, y 5 monedas de Splendide, te abriré una Ranura."
     },
     "o8Jn": {
         "en-US": "Activate a Slot.",

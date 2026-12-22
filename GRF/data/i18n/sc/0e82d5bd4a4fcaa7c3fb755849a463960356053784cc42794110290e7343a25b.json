@@ -133,5 +133,75 @@
         "en-US": "[Admin Beta]\nUnderstood. I will enchant it immediately.",
         "pt-BR": "[Autômata Beta]\nEntendido. Farei o encantamento agora mesmo.",
         "es-ES": "[Beta]\nEntendido. Le ayudaré con el encantamiento de inmediato."
+    },
+    "W+LKDQ": {
+        "en-US": "<Varmunt Equipment Modification>",
+        "pt-BR": "<Modificação de Equipamentos de Varmunt>",
+        "es-ES": "<Modificación de equipo de Varmunt>"
+    },
+    "XOLKDQ": {
+        "en-US": "<Varmunt Equipment Modification>",
+        "pt-BR": "Gostaria de tornar ainda mais poderosos os equipamentos gravados por Varmunt?",
+        "es-ES": "¿Quiere hacer aún más poderoso el equipo grabado del señor Varmunt?"
+    },
+    "XeLKDQ": {
+        "en-US": "[Beta]\nDo you have any of Lord Varmunt's Engraved Equipment? Wouldn't you like to make it even more powerful?If you bring it to me at ^0000CDRefine Level 7^000000, I'll see what I can do.",
+        "pt-BR": "[Beta]\nVocê possui equipamentos gravados por Varmunt? Não gostaria de torná-los ainda mais poderosos?\nSe os trouxer ^0000CDrefinados até +7^000000, posso dar uma ajudinha.",
+        "es-ES": "[Beta]\n¿Tiene equipo grabado del señor Varmunt? ¿No le gustaría hacerlo aún más poderoso?\nSi me lo trae ^0000CDrefinado hasta +7^000000, haré lo que pueda."
+    },
+    "XuLKDQ": {
+        "en-US": "[Beta]\nRest assured, your equipment's current refine level, cards, enchants, and grade will all be preserved.So, shall we proceed?",
+        "pt-BR": "[Beta]\nPode ficar tranquilo, pois o nível de refino, as cartas, os encantamentos e a classificação dos equipamentos que você possui serão mantidos como estão.\nEntão, vamos executar?",
+        "es-ES": "[Beta]\nPuede estar tranquilo, ya que se conservarán el nivel de refinamiento, las cartas, los encantamientos y el grado del equipo que posee actualmente.\nEntonces, ¿procedemos?"
+    },
+    "X+LKDQ": {
+        "en-US": "Upgrade Grass Equipment",
+        "pt-BR": "Aprimorar Equipamentos Pradaria",
+        "es-ES": "Mejorar Equipo Pradera"
+    },
+    "YOLKDQ": {
+        "en-US": "Upgrade Fire Equipment",
+        "pt-BR": "Aprimorar Equipamentos Vulcão",
+        "es-ES": "Mejorar Equipo Volcán"
+    },
+    "YeLKDQ": {
+        "en-US": "Upgrade Ice Equipment",
+        "pt-BR": "Aprimorar Equipamentos Geleira",
+        "es-ES": "Mejorar Equipo de Glaciar"
+    },
+    "YuLKDQ": {
+        "en-US": "Upgrade Death Equipment",
+        "pt-BR": "Aprimorar Equipamentos Cemitério",
+        "es-ES": "Mejorar Equipo Cementerio"
+    },
+    "Y+LKDQ": {
+        "en-US": "[Beta]\nUnderstood. I'll help you right away.",
+        "pt-BR": "[Beta]\nEntendido. Vou ajudá-lo agora mesmo.",
+        "es-ES": "[Beta]\nEntendido. Le ayudaré de inmediato."
+    },
+    "ZOLKDQ": {
+        "en-US": "<Modified Equipment Enchantment>",
+        "pt-BR": "<Encantamento de Equipamentos Modificados>",
+        "es-ES": "<Encantamiento de equipo modificado>"
+    },
+    "ZeLKDQ": {
+        "en-US": "Do you have any of Lord Varmunt's upgraded equipment? If so, let me take a look.",
+        "pt-BR": "Você possui equipamentos aprimorados de Varmunt? Nesse caso, posso dar uma olhada.",
+        "es-ES": "¿Tiene consigo equipo mejorado del señor Varmunt? Si es así, déjeme echarle un vistazo."
+    },
+    "ZuLKDQ": {
+        "en-US": "[Beta]\nIf you have any of Lord Varmunt's upgraded equipment at ^0000CDRefine Level 7^000000, I can enchant it for you. Interested?",
+        "pt-BR": "[Beta]\nSe você possuir ^0000CDequipamentos aprimorados de Varmunt refinados até +7^000000, posso encantá-los para você. O que acha?",
+        "es-ES": "[Beta]\nSi tiene ^0000CDequipo mejorado del señor Varmunt refinado hasta +7^000000, puedo encantarlo. ¿Qué le parece?"
+    },
+    "Z+LKDQ": {
+        "en-US": "[Beta]\nOf course, you'll need a few materials as well. Runes and essences matching each equipment's property, Varmeal Ticket, and a small fee.Bring everything you need, and I can enchant your equipment up to three times. I can also reset the enchants.",
+        "pt-BR": "[Beta]\nÉ claro que também serão necessários alguns materiais. Runas e essências correspondentes à propriedade de cada equipamento, Vale Varmida e uma pequena taxa, mais ou menos.\nSe trouxer tudo, posso ajudá-lo a realizar até três encantamentos. Também é possível redefini-los.",
+        "es-ES": "[Beta]\nPor supuesto, también se necesitan algunos materiales. Runas y esencias que correspondan al atributo de cada pieza de equipo, Vale Varmida y una pequeña tarifa.\nSi trae todo lo necesario, podré ayudarle a encantarlo hasta tres veces. También es posible restablecer los encantamientos."
+    },
+    "aOLKDQ": {
+        "en-US": "[Beta]\nAn excellent choice. I'll help you right away.",
+        "pt-BR": "[Beta]\nExcelente escolha. Vou ajudá-lo agora mesmo.",
+        "es-ES": "[Beta]\nExcelente elección. Le ayudaré de inmediato."
     }
 }

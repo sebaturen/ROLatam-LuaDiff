@@ -14280,10 +14280,6 @@ Table[71].Slot[2]:AddPerfectEnchant("DK_Soul_DB", 0, {
 	"S_Enchant_Essence",
 	5
 })
-Table[71].Slot[2]:AddPerfectEnchant("DK_Soul_DP", 0, {
-	"S_Enchant_Essence",
-	5
-})
 Table[72] = CreateEnchantInfo()
 Table[72]:SetSlotOrder(3, 2)
 Table[72]:AddTargetItem("S_IG_Armor")
@@ -14514,10 +14510,6 @@ Table[74].Slot[2]:AddPerfectEnchant("ABC_Soul_CS", 0, {
 	"S_Enchant_Essence",
 	5
 })
-Table[74].Slot[2]:AddPerfectEnchant("ABC_Soul_AF", 0, {
-	"S_Enchant_Essence",
-	5
-})
 Table[75] = CreateEnchantInfo()
 Table[75]:SetSlotOrder(3, 2)
 Table[75]:AddTargetItem("S_CD_Armor")
@@ -14651,10 +14643,6 @@ Table[76].Slot[2]:AddPerfectEnchant("IQ_Soul_EX", 0, {
 	5
 })
 Table[76].Slot[2]:AddPerfectEnchant("IQ_Soul_FL", 0, {
-	"S_Enchant_Essence",
-	5
-})
-Table[76].Slot[2]:AddPerfectEnchant("IQ_Soul_BFB", 0, {
 	"S_Enchant_Essence",
 	5
 })
@@ -15290,14 +15278,6 @@ Table[84].Slot[2]:AddPerfectEnchant("SH_Soul_HS", 0, {
 	"S_Enchant_Essence",
 	5
 })
-Table[84].Slot[2]:AddPerfectEnchant("SH_Soul_CHB", 0, {
-	"S_Enchant_Essence",
-	5
-})
-Table[84].Slot[2]:AddPerfectEnchant("SH_Soul_HRSP", 0, {
-	"S_Enchant_Essence",
-	5
-})
 Table[85] = CreateEnchantInfo()
 Table[85]:SetSlotOrder(3, 2)
 Table[85]:AddTargetItem("S_SS_Armor")
@@ -15471,18 +15451,6 @@ Table[86].Slot[2]:AddPerfectEnchant("SKE_Soul_TG", 0, {
 	5
 })
 Table[86].Slot[2]:AddPerfectEnchant("SKE_Soul_SC", 0, {
-	"S_Enchant_Essence",
-	5
-})
-Table[86].Slot[2]:AddPerfectEnchant("SKE_Soul_SS", 0, {
-	"S_Enchant_Essence",
-	5
-})
-Table[86].Slot[2]:AddPerfectEnchant("SKE_Soul_SM", 0, {
-	"S_Enchant_Essence",
-	5
-})
-Table[86].Slot[2]:AddPerfectEnchant("SKE_Soul_SLK", 0, {
 	"S_Enchant_Essence",
 	5
 })
@@ -17002,6 +16970,330 @@ Table[126].Slot[2]:AddPerfectEnchant("Justice_Vigor_SHC", 5000000, {
 	1
 })
 Table[126].Slot[2]:AddPerfectEnchant("Injustice_Vigor_SHC", 5000000, {
+	"GH_Cursed_Crystal",
+	50
+}, {
+	"Enchant_Ticket",
+	1
+})
+Table[115] = CreateEnchantInfo()
+Table[115]:SetSlotOrder(3, 2)
+Table[115]:AddTargetItem("FateSin_Boots_WH")
+Table[115]:SetCondition(0, 0)
+Table[115]:ApproveRandomOption(true)
+Table[115]:SetReset(true, 90000, 1500000, {
+	"GH_Cursed_Crystal",
+	30
+}, {
+	"GH_Cursed_Gemstone",
+	30
+})
+Table[115]:SetCaution("Encantamiento de Botas Ambivalentes (Windhawk)\nProbabilidad de éxito del encantamiento: 100%\nProbabilidad de éxito del reinicio de encantamientos: 90%")
+Table[115].Slot[3]:AddPerfectEnchant("Attack_Delay_2", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[115].Slot[3]:AddPerfectEnchant("Spell5", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[115].Slot[3]:AddPerfectEnchant("Expert_Archer3", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[115].Slot[3]:AddPerfectEnchant("Expert_Magician3", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[115].Slot[3]:AddPerfectEnchant("Expert_Fighter3", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[115].Slot[3]:AddUpgradeEnchant("Attack_Delay_2", "Attack_Delay_3", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[115].Slot[3]:AddUpgradeEnchant("Spell5", "Spell6", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[115].Slot[3]:AddUpgradeEnchant("Expert_Archer3", "Expert_Archer4", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[115].Slot[3]:AddUpgradeEnchant("Expert_Magician3", "Expert_Magician4", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[115].Slot[3]:AddUpgradeEnchant("Expert_Fighter3", "Expert_Fighter4", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[115].Slot[3]:AddUpgradeEnchant("Attack_Delay_3", "Attack_Delay_4", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[115].Slot[3]:AddUpgradeEnchant("Spell6", "Spell7", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[115].Slot[3]:AddUpgradeEnchant("Expert_Archer4", "Expert_Archer5", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[115].Slot[3]:AddUpgradeEnchant("Expert_Magician4", "Expert_Magician5", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[115].Slot[3]:AddUpgradeEnchant("Expert_Fighter4", "Expert_Fighter5", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[115].Slot[2]:AddPerfectEnchant("Justice_Vigor_WH", 5000000, {
+	"GH_Cursed_Crystal",
+	50
+}, {
+	"Enchant_Ticket",
+	1
+})
+Table[115].Slot[2]:AddPerfectEnchant("Injustice_Vigor_WH", 5000000, {
+	"GH_Cursed_Crystal",
+	50
+}, {
+	"Enchant_Ticket",
+	1
+})
+Table[130] = CreateEnchantInfo()
+Table[130]:SetSlotOrder(3, 2)
+Table[130]:AddTargetItem("FateSin_Boots_TR")
+Table[130]:SetCondition(0, 0)
+Table[130]:ApproveRandomOption(true)
+Table[130]:SetReset(true, 90000, 1500000, {
+	"GH_Cursed_Crystal",
+	30
+}, {
+	"GH_Cursed_Gemstone",
+	30
+})
+Table[130]:SetCaution("Encantamiento de Botas Ambivalentes (Trovador/Musa)\nProbabilidad de éxito del encantamiento: 100%\nProbabilidad de éxito del reinicio de encantamientos: 90%")
+Table[130].Slot[3]:AddPerfectEnchant("Attack_Delay_2", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[130].Slot[3]:AddPerfectEnchant("Spell5", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[130].Slot[3]:AddPerfectEnchant("Expert_Archer3", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[130].Slot[3]:AddPerfectEnchant("Expert_Magician3", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[130].Slot[3]:AddPerfectEnchant("Expert_Fighter3", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[130].Slot[3]:AddUpgradeEnchant("Attack_Delay_2", "Attack_Delay_3", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[130].Slot[3]:AddUpgradeEnchant("Spell5", "Spell6", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[130].Slot[3]:AddUpgradeEnchant("Expert_Archer3", "Expert_Archer4", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[130].Slot[3]:AddUpgradeEnchant("Expert_Magician3", "Expert_Magician4", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[130].Slot[3]:AddUpgradeEnchant("Expert_Fighter3", "Expert_Fighter4", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[130].Slot[3]:AddUpgradeEnchant("Attack_Delay_3", "Attack_Delay_4", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[130].Slot[3]:AddUpgradeEnchant("Spell6", "Spell7", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[130].Slot[3]:AddUpgradeEnchant("Expert_Archer4", "Expert_Archer5", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[130].Slot[3]:AddUpgradeEnchant("Expert_Magician4", "Expert_Magician5", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[130].Slot[3]:AddUpgradeEnchant("Expert_Fighter4", "Expert_Fighter5", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[130].Slot[2]:AddPerfectEnchant("Justice_Vigor_TR", 5000000, {
+	"GH_Cursed_Crystal",
+	50
+}, {
+	"Enchant_Ticket",
+	1
+})
+Table[130].Slot[2]:AddPerfectEnchant("Injustice_Vigor_TR", 5000000, {
 	"GH_Cursed_Crystal",
 	50
 }, {
